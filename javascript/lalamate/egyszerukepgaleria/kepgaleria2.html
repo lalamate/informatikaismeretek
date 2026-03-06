@@ -1,0 +1,43 @@
+<head>
+<script language=javascript>
+
+   var sorszam = 1;
+   
+
+    function frissitbal(){
+     sorszam=sorszam-1;
+	 if (sorszam<1)
+     {sorszam=9;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    
+    }
+ function frissitjobb(){
+     sorszam=sorszam+1;
+	 if (sorszam>9)
+     {sorszam=1;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    
+    }
+   
+
+  </script>
+</head>
+
+<body>
+  <p align=center>
+    <b>
+      <font face="Arial" size=3 color="#0000FF">Képgaléria Készítette: Borsos Lajos</font>
+    </b>
+  </p>
+  <p align=center>
+<a href="javascript:frissitbal();"><img src="bal_on.jpg" name=kepbal border=0>
+    </a>
+	<a href="javascript:frissitjobb()"><img src="jobb_on.jpg" name=kepjobb border=0>
+    </a><br>
+   
+    <br>
+    <img src="1.jpg" width=90% name=kep>
+  </p>
+</body>

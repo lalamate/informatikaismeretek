@@ -1,0 +1,100 @@
+<!DOCTYPE html>  
+<html lang="hu">
+<head>
+<title>Másodfokú egyenlet megoldása</title>
+<meta charset="utf-8">
+   <style>
+       .kiemelt{
+           font-weight: bold;
+           font-size: 20px;
+       }
+    </style>
+    <script>
+    function szamol()
+    {
+        var a1=document.getElementById("a").value;
+        var b1=document.getElementById("b").value;
+        var c1=document.getElementById("c").value;
+        var gysz;//gyökök száma
+        if(isNaN(a1)||isNaN(b1)||isNaN(c1)||a1==""||b1==""||c1==""){
+            gysz="hiba";
+             document.getElementById("gyokokszama").innerHTML=gysz;  
+             document.getElementById("x1x2").innerHTML="";  
+        }
+        else{
+            var a=parseFloat(a1);
+            var b=parseFloat(b1);
+            var c=parseFloat(c1);
+            if(a==0)
+                {
+                    if(b==0)
+                        {
+                            if(c==0)
+                                {
+                                   document.getElementById("gyokokszama").innerHTML="Azonosság. Az egyenletnek bármelyik szám a megoldása.";  
+                                }
+                            else
+                                {
+                                  document.getElementById("gyokokszama").innerHTML="Ellentmondás. Nincs megoldás.";    
+                                }
+                        }
+                     else
+                                {
+                                    var x1=-c/b;                                     
+                                    document.getElementById("gyokokszama").innerHTML="Az egyenletnek egy megoldása van";
+                                     document.getElementById("x1x2").innerHTML="x="+x1;
+                                }
+                }
+            else
+                {
+                   var d=b*b-4*a*c;
+                    if(d<0)
+                    {
+                        document.getElementById("gyokokszama").innerHTML="Az egyenletnek nincs megoldása a valós számok halmazán";
+                        document.getElementById("x1x2").innerHTML="?";
+                        
+                    }
+                    if(d==0)
+                        {
+                           document.getElementById("gyokokszama").innerHTML="Az egyenletnek egy megoldása van. x1=x2";
+                            x1=-b/2/a;
+                            document.getElementById("x1x2").innerHTML="x1=x2= "+x1;
+                        }
+                    if(d>0)
+                        {
+                           document.getElementById("gyokokszama").innerHTML="Az egyenletnek két megoldása van. x1 x2"; 
+                            x1=(-b+Math.sqrt(d))/2/a;
+                            var x2=(-b-Math.sqrt(d))/2/a;
+                            document.getElementById("x1x2").innerHTML="x1= "+x1+"  x2=  "+x2;
+                        }
+                }
+            
+        }
+        
+    }
+    function torol()
+    {
+        document.getElementById("gyokokszama").innerHTML=" ";
+        document.getElementById("x1x2").innerHTML="?";
+    }
+    </script>
+</head>
+<body>
+<h1>Másodfokú egyenlet megoldása</h1>
+
+  
+    <p>A másodfokú egyenlet általános alakja ax<sup>2</sup>+bx+c=0. </p>
+    <p>Ahol a gyök alatt álló kifejezés a diszkrimináns (D), ami meghatározza a valós gyökök számát.</p> 
+    <p>Ha D&lt;0, akkor nincs megoldás, ha D=0, akkor egy megoldás, ha D&gt;0, akkor két megoldás van.</p>
+    <p>Megoldó képlet:</p>
+    <p class="keplet"><img src="megoldokeplet.png"></p>
+    <form>
+    <p>a=<input type="number" size="5" id="a" oninput="torol()">
+        b=<input type="number" size="5" id="b" oninput="torol()">
+        c=<input type="number" size="5" id="c" oninput="torol()">
+        <input type="button" value="Számol" onclick="szamol();"></p>
+    </form>
+  <p class="kiemelt">A valós gyökök száma: <span id="gyokokszama">Az egyenletnek nincs megoldása a valós számok halmazán</span></p>
+  <p class="kiemelt">Megoldás: <span id="x1x2">?</span></p>
+
+</body></html>

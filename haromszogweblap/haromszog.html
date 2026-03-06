@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Háromszög oldalai</title>
+    <link rel="stylesheet" href="haromszog.css">
+    <script src="haromszog.js"></script>
+</head>
+<body onload="rajzol();">
+<div id="keret">
+    <form id="urlap">
+        <h1>Háromszög oldalai</h1>
+        <div class="zold">
+            <label for="x11">A pont x1</label><input type="number" id="x11" value="-5" oninput="rajzol()">
+            <label for="y11">y1</label><input type="number" id="y11" value="6" oninput="rajzol()">
+        </div>
+        <br>
+        <div class="cian">
+            <label for="x22">B pont x2</label><input type="number" id="x22" value="-9" oninput="rajzol()">
+            <label for="y22">y2</label><input type="number" id="y22" value="-7" oninput="rajzol()">
+        </div>
+        <br>
+        <div class="red">
+            <label for="x33">C pont x3</label><input type="number" id="x33" value="5" oninput="rajzol()">
+            <label for="y33">y3</label><input type="number" id="y33" value="4" oninput="rajzol()">
+        </div>
+        <br>
+        <span id="uzenet">Háromszög oldalai</span>
+    </form>
+    <canvas id="rajzvaszon" width="500" height="500">
+    </canvas>
+</div>
+
+        
+</body>
+</html>

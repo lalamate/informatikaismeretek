@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+<title>Eurofoci feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       
+      
+       
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+      <a href="index.html"> vissza a kezdőlapra</a>   
+    
+    <h1>Eurofoci feladat</h1>
+         <a href="adatbazis/eurofoci2017.zip">adatbázis letöltése</a><br>
+         
+        <img src="adatbazis/eurofocikapcsolatok.png" alt="Eurofoci feladat" title="Eurofoci feladat">
+        <h1>Lekérdezések</h1>
+        <p>1 feladat: Neymar adatai</p>
+        <img src="adatbazis/eurofoci1.png" alt="Eurofoci feladat" title="Eurofoci feladat">
+        <p>SELECT jatekos.nev,jatekos.poszt,jatekos.mez_szam FROM jatekos WHERE jatekos.nev LIKE "%Neymar%"</p>
+        <p>2 feladat: 10-es mezszámú játékosok</p>
+         <img src="adatbazis/eurofoci2.png" alt="Eurofoci feladat" title="Eurofoci feladat">
+        <p>SELECT jatekos.nev,jatekos.poszt,jatekos.mez_szam FROM jatekos WHERE jatekos.mez_szam=10 ORDER BY jatekos.nev DESC</p>
+        <p>3. feladat:legértékesebb játékosok adatai</p>
+         <img src="adatbazis/eurofoci3.png" alt="Eurofoci feladat" title="Eurofoci feladat">
+        <p>SELECT jatekos.nev,jatekos.poszt,jatekos.mez_szam,jatekos.ertek FROM jatekos  ORDER BY jatekos.ertek DESC LIMIT 10</p>
+        <p>4. feladat hátvédek száma</p>
+         <img src="adatbazis/eurofoci4.png" alt="Eurofoci feladat" title="Eurofoci feladat">
+<p>SELECT jatekos.poszt,COUNT(jatekos.nev) AS "játékosok száma" FROM jatekos WHERE jatekos.poszt LIKE "%hátvéd%" GROUP BY jatekos.poszt 
+    ORDER BY `játékosok száma`  DESC</p>
+      
+    
+         
+    </body>
+</html>

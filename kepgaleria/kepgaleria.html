@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Képgaléria</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="kepgaleria.css">
+</head>
+<body>
+   <h1 class="text-center">Képgaléria</h1>
+   <div class="container">
+    <div class="row" id="doboz">
+
+    </div>
+    <div class="row">
+        <div class="col-12 text-center">
+            <img class="lekerekit" src="kepek/banki_to1.jpg" id="kep" alt="kép" title="Tavak Magyarországon">
+            <input type="button" value="|<<" title="első kép" onclick="elso();">
+            <input type="button" value="<<" title="előző kép" onclick="elozo();">
+            <input type="button" value="start" id="vetitgomb" title="vetítés" onclick="vetit();">
+            <input type="button" value=">>" title="következő kép" onclick="kovetkezo();">
+            <input type="button" value=">>|" title="utolsó kép" onclick="utolso();">
+        </div>
+
+    </div>
+   </div>
+
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="kepgaleria.js"></script>
+</body>
+</html>

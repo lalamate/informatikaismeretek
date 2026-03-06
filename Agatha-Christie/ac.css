@@ -1,0 +1,45 @@
+body{
+    background-image: url(hatter.png);
+    background-repeat:repeat-y;
+    background-position: center;
+    color:#504033; 
+    font-family: "Lucida Console", Monaco, monospace;
+    font-size: large;
+    margin-right: 250px;
+    margin-left: 250px;
+    line-height: 1.5;
+}
+.keret{
+    background-color: rgba(255,255,255,.8);
+    padding: 15px;
+}
+.konyv{
+    height: 300px;
+    float: left;
+    
+}
+h1,h2{
+    font-size: xx-large;
+    text-align: center;
+    text-decoration: underline;
+}
+p{
+    text-indent: 25px;
+}
+#emlek{
+    width: 180px;
+    float: left;
+    margin-right: 15px;
+    border-style: groove;
+    border-width: 15px;
+    border-color: #504033;
+}
+li{
+    list-style-image: url(dot.png);
+}
+hr{
+    width: 90%;
+    height: 5px;    
+    background-color:#504033; 
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,.5);    
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magyar kutyafajták</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="stilus.css">
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    
+</head>
+<body>
+    <nav>
+        <div class="d-flex flex-wrap" id="menuk">
+
+        </div>
+    </nav>
+    <div class="container">
+        <h1 class="text-center">Magyar kutyafajták bemutatása</h1>
+        <div class="row">
+            <div class="col-sm-12 col-lg-4">
+                <img class="img-fluid img-thumbnail lekerekit" src="" alt="kep" id="kep">
+            </div>
+            <div class="col-sm-12 col-lg-8">
+                <div class="col-12" id="kutyaleirasok"></div>
+            </div>
+
+        </div>
+        <div class="row" id="doboz">
+
+        </div>
+        
+            <div class="text-center" id="kepgaleria">
+                <input class="gomb" type="button" value="<" onclick="elozo()" title="előző kép">
+                <img class="img-fluid img-thumbnail" src="img/puli.jpg" alt="kutyakép" id="kutyakep">
+                <input class="gomb" type="button" value=">" onclick="kovetkezo()" title="következő kép">
+                <div id="kutyaleirasa"></div>
+            </div>
+        
+
+    </div>
+    
+    <script src="main.js"></script>
+    <script>mutat(0);</script>
+</body>
+</html>

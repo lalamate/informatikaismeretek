@@ -1,0 +1,104 @@
+body{
+    background-image: url(Green-grass.jpg);
+    color:#ffffff; 
+}
+h1
+	{
+		text-align: center;		
+	}
+#vonal{
+    height: 10px;
+    background-color: aliceblue;
+    margin: 10px;
+}
+h1#focim{
+    width: 420px;
+    margin: auto;padding: 32px;
+    border-radius: 30px;
+    font-size: 24px;
+    
+}
+h1#focim,div.nagydoboz{
+    background-color: #08f;
+    background-image: url(splash.png);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    box-shadow: 0 0 30px #048;
+}
+div.nagydoboz{
+    padding: 40px;
+    border-radius: 50px;
+    text-align: justify;
+    font-size: 14px;
+    margin: 20px;
+    min-width: 300px;
+    min-height: 450px;    
+}
+div.kiskep{
+    float: left;
+    width: 140px;
+    height: 140px;
+     margin: 4px;
+    border-radius: 6px;
+    background-color: white;
+    text-align: center;
+    line-height: 136px;
+    
+}
+div.kiskep img{
+    max-width: 128px;
+    max-height: 128px;
+    border-radius: 2px;
+    vertical-align:middle;
+    
+}
+div.kiskep:hover{
+    background-color: #ff0;
+}
+table.adatok{
+    float: right;
+    border: solid 1px white;
+    border-radius: 6px;
+    box-shadow: 4px 4px 8px #048;
+    margin: 0 0 12px 18px;
+    
+}
+table.adatok tr td{
+    background-color: white;
+    color: #048;
+    padding: 4px 8px;
+    vertical-align: top;
+}
+table.adatok tr td:nth-child(1){
+    font-weight: bold;
+}
+table.adatok tr td:nth-child(2){
+    width: 210px;
+}
+blockquote{
+    margin-left: 4px;
+    padding: 4px 16px;
+    border-left: double 6px white;
+    border-radius: 8px;
+    background-color: #09f;
+    width: 250px;
+    box-shadow: 2px 2px 2px #048;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+a:hover{
+    background-color: #ff0;
+    color: #048;
+}
+table.adatok a{
+    color: #048;
+}
+li{
+    list-style-image: url(sun.jpg);
+}
+li:hover{
+     list-style-image: url(sun2.jpg);
+}

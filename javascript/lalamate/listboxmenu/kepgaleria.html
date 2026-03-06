@@ -1,0 +1,110 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Képgaléria Készítette: Borsos Lajos</title>
+<script language="JavaScript" type="text/javascript">
+var ind=0;
+var vetit=1;
+var k;
+	var Kepek=new Array("pic_large_allosaurus.gif","pic_large_ankylosaurus.gif","pic_large_brachiosaurus.gif","pic_large_liliensternus.gif","pic_large_ornithocheirus.gif","pic_large_plateosaurus.gif","pic_large_stegosaurus.gif","pic_large_torosaurus.gif","pic_large_trex.gif");
+function frissitjobb(){
+     ind++;if (ind==9) ind=0; 
+    document.imgs.kep.src=Kepek[ind];
+   document.imgs.mutat.value=Kepek[ind];
+   k=ind;document.kep1.src=Kepek[k];
+   k=ind+1;if (k>8) k=k-9;document.kep2.src=Kepek[k];
+   k=ind+2;if (k>8) k=k-9;document.kep3.src=Kepek[k];
+   k=ind+3;if (k>8) k=k-9;document.kep4.src=Kepek[k];
+   k=ind+4;if (k>8) k=k-9;document.kep5.src=Kepek[k];
+    }
+function frissitelozo(){
+     ind--;if (ind<0) ind=8; 
+    document.imgs.kep.src=Kepek[ind];
+   document.imgs.mutat.value=Kepek[ind];
+   k=ind;document.kep1.src=Kepek[k];
+   k=ind+1;if (k>8) k=k-9;document.kep2.src=Kepek[k];
+   k=ind+2;if (k>8) k=k-9;document.kep3.src=Kepek[k];
+   k=ind+3;if (k>8) k=k-9;document.kep4.src=Kepek[k];
+   k=ind+4;if (k>8) k=k-9;document.kep5.src=Kepek[k];
+    }
+function frissitutolso(){
+     ind=8;
+    document.imgs.kep.src=Kepek[ind];
+   document.imgs.mutat.value=Kepek[ind];
+   k=ind;document.kep1.src=Kepek[k];
+   k=ind+1;if (k>8) k=k-9;document.kep2.src=Kepek[k];
+   k=ind+2;if (k>8) k=k-9;document.kep3.src=Kepek[k];
+   k=ind+3;if (k>8) k=k-9;document.kep4.src=Kepek[k];
+   k=ind+4;if (k>8) k=k-9;document.kep5.src=Kepek[k];
+    }
+function frissitelso(){
+     ind=0;
+    document.imgs.kep.src=Kepek[ind];
+   document.imgs.mutat.value=Kepek[ind];
+   k=ind;document.kep1.src=Kepek[k];
+   k=ind+1;if (k>8) k=k-9;document.kep2.src=Kepek[k];
+   k=ind+2;if (k>8) k=k-9;document.kep3.src=Kepek[k];
+   k=ind+3;if (k>8) k=k-9;document.kep4.src=Kepek[k];
+   k=ind+4;if (k>8) k=k-9;document.kep5.src=Kepek[k];
+    }
+function vetitek() {
+
+vetit=1;
+kepfrissit()
+}
+function vege() {
+
+vetit=0;
+kepfrissit()
+}
+function kepfrissit() {
+if (vetit!=0) {
+   document.imgs.kep.src=Kepek[ind];
+   document.imgs.mutat.value=Kepek[ind];
+   k=ind;document.kep1.src=Kepek[k];
+   k=ind+1;if (k>8) k=k-9;document.kep2.src=Kepek[k];
+   k=ind+2;if (k>8) k=k-9;document.kep3.src=Kepek[k];
+   k=ind+3;if (k>8) k=k-9;document.kep4.src=Kepek[k];
+   k=ind+4;if (k>8) k=k-9;document.kep5.src=Kepek[k];
+   ind++;
+  if (ind==9) ind=0; 
+      
+ 
+   window.setTimeout("kepfrissit()", 2000); }   
+ }    
+
+
+</script>
+
+
+<style type="text/css">
+<!--
+body {
+	background-image: url(hatter.jpg);
+	background-repeat: repeat;
+}
+-->
+</style></head>
+
+<body>
+<form id="imgs" name="imgs" method="post" action="">
+  <p align="center"><img src="pic_large_allosaurus.gif" name="kep1" width="80" height="60" border="3" id="kep1" />
+    <img src="pic_large_ankylosaurus.gif" name="kep2" width="80" height="60" id="kep2" />
+    <img src="pic_large_brachiosaurus.gif" name="kep3" width="80" height="60" id="kep3" />
+    <img src="pic_large_liliensternus.gif" name="kep4" width="80" height="60" id="kep4" /><img src="pic_large_ornithocheirus.gif" name="kep5" width="80" height="60" id="kep5" /></p>
+  <p align="center"><img src="pic_large_allosaurus.gif" name="kep" width="60%" id="kep" /> </p>
+  <p align="center">
+    <input name="mutat" type="text" value="pic_large_allosaurus.gif" size="30" />
+  </p>
+  <p align="center">
+    <input type="button" name="elso" value="&lt;&lt;||" onclick="frissitelso()" title="elso kép"/>
+    <input type="button" name="elo" value="&lt;&lt;" onclick="frissitelozo()" title="elozo kép"/>
+    <input type="button" name="vet" value="start" onclick="vetitek()" title="vetítés" />
+    <input name="pause" type="button" title="vet&iacute;t&eacute;s v&eacute;ge" onclick="vege()" value="stop" />
+    <input type="button" name="kov" value="&gt;&gt;" onclick="frissitjobb()" title="következo kép" />
+    <input type="button" name="ut" value="&gt;&gt;||" onclick="frissitutolso()" title="utolsó kép" />
+  </p>
+</form>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egyenes ábrázolása</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body onload="rajzol();">
+    <p>Az adott P0(x0;y0) ponton átmenő adott  v(v1;v2)​   irányvektorú egyenes egyenlete: v2*x-v1*y=v2*x0-v1*y0.</p>
+    <form id="urlap">
+        <label for="p0x0">P0(x0</label><input type="number" id="p0x0" value="6" oninput="rajzol()">
+        <label for="p0y0">;y0 </label><input type="number" id="p0y0" value="-3" oninput="rajzol()">)<br>
+        <label for="vv1">irányvektor(v1</label><input type="number" id="vv1" value="3" oninput="rajzol()">
+        <label for="vv2">;v2 </label><input type="number" id="vv2" value="1" oninput="rajzol()">)<br>
+    </form>
+    <canvas id="rajzvaszon" width="500" height="500">
+    </canvas>
+  
+   <script src="egyenes.js"></script>     
+</body>
+</html>

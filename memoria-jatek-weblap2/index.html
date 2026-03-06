@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memória Játék</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="memoria.css">
+    
+</head>
+<body onload="kever();">
+    <div class="container">
+        <div class="col-12">
+            <form name="urlap" action="index.html" method="post">
+                <h1>Memória Játék</h1>
+                <label for="lepesszam">Lépések száma: </label><input type="text" readonly id="lepesszam">
+                <label for="clock">Idő: </label><input type="text" readonly id="clock">
+                <label for="kirakottdb">Kirakott képek száma: </label><input type="text" readonly id="kirakottdb">
+                <div id="vegeredmeny"></div>
+                <input type="submit" name="submit" id="kuld" value="Új játék">
+            </form>
+        </div>
+        <div class="row" id="doboz">
+           
+
+        </div>
+    </div>
+    <script src="memoria.js"></script>
+</body>
+</html>
+

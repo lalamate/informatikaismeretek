@@ -1,0 +1,43 @@
+﻿body{
+    width: 1000px;
+    margin: 0 auto;
+}
+.cimkep{
+    width: 1000px;
+}
+h1,h2{
+    color: rgb(150,100,50);
+}
+.balra{
+    float: left;
+    margin-right: 20px;
+}
+p{
+    text-align: justify;
+}
+li{
+    list-style-image: url(jel.png);
+}
+table{
+    width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+td{
+    border: 1px solid black;
+}
+.oszlop1{
+    width: 150px;
+    text-align: center;
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+}
+.oszlop2{
+    background-color: rgb(150,100,50);
+    color: white;
+}
+.kozepre{
+    text-align: center;
+}

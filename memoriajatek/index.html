@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memória Játék</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="memoria.css">
+    <script src="memoria.js"></script>
+</head>
+<body onload="kever()">
+    <div class="container">
+        <div class="col-12">
+            <form name="urlap" action="index.html" method="post">
+                <h1>Memória Játék</h1><hr>
+                <label for="szam">Lépések száma:</label>
+                <input type="text" readonly id="szam">
+                <label for="clock">Idő:</label>
+                <input type="text" readonly id="clock">
+                <div id="eredmeny"></div>
+                <input type="submit" name="submit" id="kuld" value="Új játék">
+            </form>
+        </div>
+        <div class="row" id="doboz">
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a1" onclick="mutat(1)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a2" onclick="mutat(2)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a3" onclick="mutat(3)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a4" onclick="mutat(4)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a5" onclick="mutat(5)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a6" onclick="mutat(6)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a7" onclick="mutat(7)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a8" onclick="mutat(8)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a9" onclick="mutat(9)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a10" onclick="mutat(10)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a11" onclick="mutat(11)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a12" onclick="mutat(12)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a13" onclick="mutat(13)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a14" onclick="mutat(14)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a15" onclick="mutat(15)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a16" onclick="mutat(16)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a17" onclick="mutat(17)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a18" onclick="mutat(18)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a19" onclick="mutat(19)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a20" onclick="mutat(20)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a21" onclick="mutat(21)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a22" onclick="mutat(22)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a23" onclick="mutat(23)">
+            </div>
+            <div class="col-sm-4 col-lg-2">
+                <img class="img-fluid img-thumbnail" src="kep/0.png" id="a24" onclick="mutat(24)">
+            </div>
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
+

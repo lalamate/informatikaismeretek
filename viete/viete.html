@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>  
+<html lang="hu">
+<head>
+<title>Francois Viéte és a másodfokú egyenlet</title>
+<meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="viete.css">
+    <script>
+    function szamol(){
+        var a1=document.getElementById("a").value;
+        var b1=document.getElementById("b").value;
+        var c1=document.getElementById("c").value;
+        var gysz;//gyökök száma
+        if(isNaN(a1)||isNaN(b1)||isNaN(c1)||a1==""||b1==""||c1==""){
+            gysz="hiba";
+             document.getElementById("gyokokszama").innerHTML=gysz;  
+             document.getElementById("x1x2").innerHTML="";  
+        }
+        else{
+            var a=parseFloat(a1);
+            var b=parseFloat(b1);
+            var c=parseFloat(c1);
+            if(a==0)
+                {
+                    if(b==0)
+                        {
+                            if(c==0)
+                                {
+                                   document.getElementById("gyokokszama").innerHTML="Azonosság. Az egyenletnek bármelyik szám a megoldása.";  
+                                }
+                            else
+                                {
+                                  document.getElementById("gyokokszama").innerHTML="Ellentmondás. Nincs megoldás.";    
+                                }
+                        }
+                     else
+                                {
+                                    var x1=-c/b;                                     
+                                    document.getElementById("gyokokszama").innerHTML="Az egyenletnek egy megoldása van";
+                                     document.getElementById("x1x2").innerHTML="x="+x1;
+                                }
+                }
+            else
+                {
+                   var d=b*b-4*a*c;
+                    if(d<0)
+                    {
+                        document.getElementById("gyokokszama").innerHTML="Az egyenletnek nincs megoldása a valós számok halmazán";
+                        document.getElementById("x1x2").innerHTML="?";
+                        
+                    }
+                    if(d==0)
+                        {
+                           document.getElementById("gyokokszama").innerHTML="Az egyenletnek egy megoldása van. x1=x2";
+                            x1=-b/2/a;
+                            document.getElementById("x1x2").innerHTML="x1=x2= "+x1;
+                        }
+                    if(d>0)
+                        {
+                           document.getElementById("gyokokszama").innerHTML="Az egyenletnek két megoldása van. x1 x2"; 
+                            x1=(-b+Math.sqrt(d))/2/a;
+                            var x2=(-b-Math.sqrt(d))/2/a;
+                            document.getElementById("x1x2").innerHTML="x1= "+x1+"  x2=  "+x2;
+                        }
+                }
+            
+        }
+        
+    }
+    </script>
+</head>
+<body>
+<h1>Francois Viéte</h1>
+<h2>(1540-1603)</h2>
+    <h2>francia matematikus</h2>
+    <div class="jobbra"><img src="viete.png"></div>
+    <h3>Életéről</h3>
+    <p>Foglalkozását tekintve jogász volt. Fiatal korában támadt egy ötlete új csillagászati elmélethez, amely a kopernikuszi rendszert fejlesztette volna tovább. Ennek érdekében kezdett el a matematikával foglalkozni. Tehetséges emberként kezdetben jogászként is sikeres pályája volt. III. Henrik, majd IV. Henrik francia király ügyésze és tanácsosa volt. Később kegyvesztett lett.</p>
+  <h3>Munkásságáról</h3>
+Kezdetben elsősorban trigonometriával foglalkozott.
+1584 és 1589 között, kegyvesztettsége idején írta meg fő művét az In artem analyticam isagoge-t. (Bevezetés az analízis tudományába).
+Ez egy befejezetlensége ellenére is hatalmas munka, benne új algebrai megoldásokkal. Az egyenletmegoldás általános módszereit kereste. Ezért a Diophantosz által megkezdett úton az algebrai jelölésrendszert fejlesztette tovább.
+Igyekezett szimbólumokkal dolgozni, az együtthatók helyett is betűket használt. Ezek segítségével formulát tudott felírni a másodfokú egyenletek megoldására.
+A harmadfokú egyenletek megoldásával is foglalkozott.
+Igen jelentős eredménye a végtelen sorozatok felfedezése.
+Másodfokú egyenletek gyökök és együtthatók kapcsolatát megadó képletek, a Viete-formulák is őrzik a nevét.
+   <h3>A másodfokú egyenlet</h3>
+    <p>A másodfokú egyenlet általános alakja ax<sup>2</sup>+bx+c=0. Megoldó képlet:</p>
+    <p>Ahol a gyök alatt álló kifejezés a diszkrimináns (D), ami meghatározza a valós gyökök számát.</p> 
+    <p>Ha D&lt;0, akkor nincs megoldás, ha D=0, akkor egy megoldás, ha D&gt;0, akkor két megoldás van.</p>
+    <p class="keplet"><img src="megoldokeplet.png"></p>
+    <form>
+    <p>a=<input type="text" size="5" id="a">b=<input type="text" size="5" id="b">c=<input type="text" size="5" id="c"><input type="button" value="Számol" onclick="szamol();"></p>
+    </form>
+  <h3>A valós gyökök száma: <label id="gyokokszama">?</label></h3>
+  <h3>Megoldás: <label id="x1x2">?</label></h3>
+</body>
+</html>

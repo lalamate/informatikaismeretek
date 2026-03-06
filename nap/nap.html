@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<title>A Föld keringése</title>
+    <meta charset="utf-8">
+    <style>
+         body
+    {
+        background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+    }
+    #nap, #fold, #hold, #merkur, #venusz
+    {
+        position            : absolute             ;
+        z-index             : 0                    ;
+    } 
+       
+    </style>
+</head>
+<body id='lap'  onLoad=' a=b=c=d=0; bgX=bgY=0; kering(); '>
+    <div id = 'nap'>
+        <img src='sun.gif' width=200 height=200 alt="nap" title="nap">
+        <div id="merkur">
+                    <img src="merkur.gif" width=40 height=40 alt="merkur" title="merkur">
+        </div>
+         <div id="venusz">
+                    <img src="venus.gif" width=40 height=40 alt="venusz" title="venusz">
+        </div>
+        <div id = 'fold'>
+            <img src='earth.gif' width=68 height=68 alt="föld" title="föld">
+            
+            <div id = 'hold'>
+                <img src='moon.gif' width=20 height=20 alt="hold" title="hold">
+              
+                </div>
+            </div>
+          
+    </div>
+<script>
+    function kering() 
+    {
+      szelesseg = window.innerWidth                                 //  aktuális ablakszélessége
+      magassag  = window.innerHeight                                //  aktuális ablakmagasság
+      nap.style.left= szelesseg / 2  - 100+'px'                     //  a Nap középre helyezése
+      nap.style.top = magassag  / 2  - 100+'px'
+
+      fold.style.left = 250*Math.cos(a)+66+'px'                     // (200-68)/2 = 66 
+      fold.style.top  = 150*Math.sin(a)+66+'px'
+        
+        merkur.style.left = 150*Math.cos(c)+80+'px'                     // (200-40)/2 = 80 
+      merkur.style.top  = 85*Math.sin(c)+80+'px'
+        
+         venusz.style.left = 200*Math.cos(d)+80+'px'                     // (200-40)/2 = 80 
+      venusz.style.top  = 120*Math.sin(d)+80+'px'
+
+      hold.style.left =  50*Math.cos(b)+24+'px'                     // ( 68-20)/2 = 24 
+      hold.style.top  =  30*Math.sin(b)+24+'px'
+      if (parseInt(hold.style.left)<-48+24) hold.style.zIndex=+1    // a Hold a Föld előtt
+      if (parseInt(hold.style.left)>+48+24) hold.style.zIndex=-1    // a Hold a Föld mögött
+    
+
+      a=a-.002                                                      // a Föld keringésének sebessége
+      b=b-.024                                                      // a Hold keringésének sebessége
+        c=c-.01
+        d=d-.015
+
+      document.body.style.backgroundPosition = bgX + 'px ' + bgY + 'px'
+
+      bgX=bgX+.25                                                   // háttér mozgatása jobbra
+      bgY=bgY-.125                                                  // háttér mozgatása felfele
+
+      setTimeout('kering()',15);                                    // a keringés sebessége itt állítható
+
+    }
+
+  </script>
+
+
+</body>
+</html>

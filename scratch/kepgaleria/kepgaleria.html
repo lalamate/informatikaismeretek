@@ -1,0 +1,364 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head><meta content="text/html; charset=ISO-8859-2" http-equiv="content-type"><title>Diavetít&#337; program készítése</title></head><body>
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Diavetít&#337;<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Fényképvetít&#337;
+programot (vagy népszer&#369;bb idegen nevén: slideshow-t) fogunk készíteni, amely
+két okból is különleges lesz. Amellett ugyanis, hogy egyedi felületet
+tervezünk, mi írjuk meg a vetítést végz&#337; programot is. <o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Az így
+elkészült slideshow-t kés&#337;bb könnyen átalakíthatod, és más fényképekkel is
+használhatod.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 483px; height: 539px;" alt="Fényképvetít&#337; program minta" src="1.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shapetype id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter">
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0">
+  <v:f eqn="sum @0 1 0">
+  <v:f eqn="sum 0 0 @1">
+  <v:f eqn="prod @2 1 2">
+  <v:f eqn="prod @3 21600 pixelWidth">
+  <v:f eqn="prod @3 21600 pixelHeight">
+  <v:f eqn="sum @0 0 1">
+  <v:f eqn="prod @6 1 2">
+  <v:f eqn="prod @7 21600 pixelWidth">
+  <v:f eqn="sum @8 21600 0">
+  <v:f eqn="prod @7 21600 pixelHeight">
+  <v:f eqn="sum @10 21600 0">
+ </v:f>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect">
+ <o:lock v:ext="edit" aspectratio="t">
+</o:lock><v:shape id="Kép_x0020_1" o:spid="_x0000_i1051" type="#_x0000_t75" style="width: 362.25pt; height: 404.25pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png" o:title="">
+</v:imagedata></v:shape></v:path></v:f></v:f></v:f></v:f></v:f></v:f></v:f></v:f></v:f></v:f></v:f></v:formulas></v:stroke></v:shapetype></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">1. Bevezetés<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A játéktér
+hátterei lesznek a vetítésre kerül&#337; képek. </span><b style=""><u><span style="font-size: 18pt; font-family: &quot;Times New Roman&quot;,serif;">Nevezd át
+&#337;ket!</span></u></b></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 330px; height: 662px;" alt="Játéktér háttérképei" src="2.png"><br>
+<b style=""><u><span style="font-size: 18pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></u></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_2" o:spid="_x0000_i1050" type="#_x0000_t75" style="width: 247.5pt; height: 496.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b style=""><u><span style="font-size: 16pt; font-family: &quot;Times New Roman&quot;,serif;">Szükséges változó: </span></u></b><span style=""><v:shape id="Kép_x0020_8" o:spid="_x0000_i1049" type="#_x0000_t75" style="width: 113.25pt; height: 71.25pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image003.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span>&nbsp;<img style="width: 151px; height: 95px;" alt="változó" src="3.png"> </span>az aktuális kép sorszámát jelenti<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Készítünk
+egy <b>tovább ill el&#337;z&#337;-gombot </b></span><span style=""><v:shape id="Kép_x0020_4" o:spid="_x0000_i1048" type="#_x0000_t75" style="width: 36.75pt; height: 49.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image004.png" o:title="">
+</v:imagedata><v:shape id="Kép_x0020_5" o:spid="_x0000_i1047" type="#_x0000_t75" style="width: 32.25pt; height: 48.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png" o:title="">
+</v:imagedata></v:shape></v:shape></span><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><img style="width: 49px; height: 66px;" alt="tovább gomb" src="tovabb.png"> <img style="width: 43px; height: 65px;" alt="el&#337;z&#337; kép gomb" src="elozo.png">,</span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"> amellyel a képek között lapozni
+lehet. Végül pedig, hogy bármikor újra lehessen kezdeni a fotónézegetést, egy <b>elejére-gombot
+<img style="width: 45px; height: 60px;" alt="els&#337; kép" src="elso.png"></b></span><span style=""><v:shape id="Kép_x0020_6" o:spid="_x0000_i1046" type="#_x0000_t75" style="width: 33.75pt; height: 45pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image006.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span style="">&nbsp;</span>is elhelyezünk a képerny&#337;n. Ha a </span><span style=""><v:shape id="Kép_x0020_3" o:spid="_x0000_i1045" type="#_x0000_t75" style="width: 36.75pt; height: 51.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image007.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span><img style="width: 49px; height: 69px;" alt="utolsó kép" src="utolso.png">&nbsp;</span>gombra kattintunk az utolsó képre lehet
+ugrani.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">2. A fényképek összeválogatása<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Válaszd ki a
+<b>Játékteret</b> a szerepl&#337;listában, majd válaszd a <i>Hátterek</i> fület.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A megjelen&#337;
+ablakrészben a <i>Betöltés</i> gombra kattintva töltheted be a fényképeket.
+El&#337;ször érdemes pár képpel kísérletezned.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Kés&#337;bb a
+képek sorrendjét úgy változtathatod meg, ha valamelyiket ráhúzod egy másik
+képre (azok akkor helyet cserélnek).<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Gondolj
+arra, hogy az els&#337; képet f&#337;címlapnak, az utolsót pedig záró képnek fogjuk
+használni. <o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Az
+alapértelmezett (fehér) hátteret ki is törölheted a mellette lév&#337; <i>X (törlés)</i>
+gombbal.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">3. A tovább-gomb elkészítése<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Töröld ki a
+kezd&#337; macska szerepl&#337;t.</span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Fess egy új
+szerepl&#337;t.</span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"> Azt a
+gombot kell megfestened, amelyre kattintva a következ&#337; fényképre lehet majd
+ugrani. <o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A szerepl&#337;t
+nevezd át <b>Tovább</b>-ra, és helyezd el valahová a játéktérben.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A <i>Tovább</i>
+szerepl&#337; egy <i>tovább</i> üzenetet fog küldeni a Játéktérnek. Azért kell a
+Játéktérnek üzenni, mert csak &#337; tudja átváltani a hátteret.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 228px; height: 200px;" alt="továbbgomb feladata" src="tovabbfel.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"> <o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_7" o:spid="_x0000_i1044" type="#_x0000_t75" style="width: 171pt; height: 150pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">4. A háttérváltás megvalósítása<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A játéktér
+fogadja tehát a <i>tovább</i> üzenetet, és cselekszik átmenet lesz a
+képváltásnál. (nálam 17 kép volt)</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 265px; height: 482px;" alt="játéktér feladatai tovább üzenet érkezésekor" src="tovabbfeladat.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_10" o:spid="_x0000_i1043" type="#_x0000_t75" style="width: 198.75pt; height: 361.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image009.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span style="">&nbsp;</span>ha az utolsó képre érünk az els&#337; képpel
+folytatódjon a vetítés.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Persze
+fontos, hogy minden indításnál az els&#337; képt&#337;l induljon a vetítés, ezért a
+következ&#337;képpen kell kiegészíteni a Játéktér feladatait:<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><span>&nbsp;<img style="width: 230px; height: 185px;" alt="játéktér feladatai kattintáskor" src="jatekterkatt.png"></span><v:shape id="Kép_x0020_9" o:spid="_x0000_i1042" type="#_x0000_t75" style="width: 172.5pt; height: 138.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image010.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Többféle
+grafikus hatást lehet alkalmazni egy szerepl&#337;n vagy a Játéktéren. Mindegyik
+grafikus hatás különböz&#337; mértékben érvényesülhet. Például a <i>képpont</i>
+(mozaik) hatás kis mértékben alkalmazva kevésbé, nagyobb mértékben használva
+jobban kockázza fel a képet. A hatások mértékét számmal lehet kifejezni: a
+nagyobb szám nagyobb torzításnak felel meg.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 565px; height: 150px;" alt="Képponthatások" src="kepponthatas.jpg"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><v:shape id="Kép_x0020_42" o:spid="_x0000_i1041" type="#_x0000_t75" alt="http://scratch.inf.elte.hu/img/lessons/diavetito/pixelate.jpg" style="width: 423.75pt; height: 112.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image011.jpg" o:title="pixelate">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Kipróbálhatod,
+hogyan módosul a képváltás, ha a <i>képpont</i> hatást lecseréled valamelyik
+másik hatásra! (A grafikus hatásokat, így az éppen alkalmazott hatást azért töröljük
+el a képváltás legvégén, hogy a túl gyors lapozás során a hatások ne
+adódhassanak össze, torz képet hagyva meg.)<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b style=""><u><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Ha van kedved, valamilyen hangot is lejátszhatsz
+váltás közben.<o:p></o:p></span></u></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A keret megrajzolása<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Fess egy új
+szerepl&#337;t.</span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"> A megjelen&#337;
+Fest&#337;ablakban el&#337;ször is kattints a mínuszjeles nagyítóra, hogy a teljes
+vásznat lásd egyben! Ilyenkor el kell t&#369;nnie a vászon melletti gördít&#337;sávoknak.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 96px; height: 33px;" alt="nagyítás" src="nagyitas.jpg"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><v:shape id="Kép_x0020_41" o:spid="_x0000_i1040" type="#_x0000_t75" alt="http://scratch.inf.elte.hu/img/lessons/diavetito/tavolitas.jpg" style="width: 1in; height: 24.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image012.jpg" o:title="tavolitas">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Úgy kell
+megrajzolnod a keretet, hogy a középs&#337; rész átlátszó maradjon. Ahol a rajz átlátszó,
+ott egy fehér-szürke kockás felületet látni.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 480px; height: 360px;" alt="keret" src="keret.jpg"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><v:shape id="Kép_x0020_40" o:spid="_x0000_i1039" type="#_x0000_t75" alt="http://scratch.inf.elte.hu/img/lessons/diavetito/border.jpg" style="width: 173.25pt; height: 129.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image013.jpg" o:title="border">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_11" o:spid="_x0000_i1038" type="#_x0000_t75" style="width: 32.25pt; height: 48.75pt; visibility: visible;">&nbsp;
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span style=""></span></span><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><img style="width: 43px; height: 65px;" alt="el&#337;z&#337; kép gomb" src="elozo.png"> </span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span style=""></span>gomb elkészítése</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 206px; height: 169px;" alt="El&#337;z&#337; gomb feladata" src="elozofeladat.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_12" o:spid="_x0000_i1037" type="#_x0000_t75" style="width: 154.5pt; height: 126.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image014.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A játéktéren
+készítsd el az el&#337;z&#337; üzenet érkezésekor lefutó parancsokat (<b style=""><u>másolással</u></b>)</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 258px; height: 492px;" alt="Játéktér feladatai az el&#337;z&#337; gombra kattintáskor" src="elozofeladatok.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_13" o:spid="_x0000_i1036" type="#_x0000_t75" style="width: 193.5pt; height: 369pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image015.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Az elejére-gomb elkészítése<o:p></o:p></span></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Fess egy új
+szerepl&#337;t.</span></b><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"> Azt a
+gombot kell megfestened, amelyre kattintva mindig a legels&#337; képre lehet majd
+ugrani.<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">A szerepl&#337;t
+nevezd át: legyen a neve <b>els&#337; </b><span style="">-re<b>.</b></span><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Illeszd
+össze neki az alábbi feladatot:</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 206px; height: 175px;" alt="Feladat az els&#337; gombra kattintáskor" src="elsofeladat.png"><br>
+<span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_14" o:spid="_x0000_i1035" type="#_x0000_t75" style="width: 154.5pt; height: 131.25pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image016.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Az <b style=""><u>els&#337;</u></b> üzenetet a Játéktér fogja
+fogadni. Ezért válaszd a szerepl&#337;listában a Játékteret, és add hozzá a
+következ&#337; feladatokat:<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_15" o:spid="_x0000_i1034" type="#_x0000_t75" style="width: 183.75pt; height: 173.25pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image017.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt;"><o:p>&nbsp;<img style="width: 245px; height: 231px;" alt="A játéktér feladatai az els&#337; gombra kattintáskor" src="elsofeladatok.png"></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_17" o:spid="_x0000_i1033" type="#_x0000_t75" style="width: 36.75pt; height: 51.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image007.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><span><img style="width: 49px; height: 69px;" alt="utolsó kép" src="utolso.png"></span></span><span style="font-size: 12pt;"><span style=""> gomb</span></span><span style="font-size: 12pt;"> és feladata</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 219px; height: 173px;" alt="Utolsó gomb feladata" src="utolsofeladat.png"><br>
+<span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_16" o:spid="_x0000_i1032" type="#_x0000_t75" style="width: 164.25pt; height: 129.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image018.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;">Az <b style=""><u>utolsó</u></b> üzenetet a Játéktér fogja
+fogadni. Ezért válaszd a szerepl&#337;listában a Játékteret, és add hozzá a
+következ&#337; feladatokat:<o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_18" o:spid="_x0000_i1031" type="#_x0000_t75" style="width: 181.5pt; height: 183.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image019.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<span style="font-size: 12pt; line-height: 107%; font-family: &quot;Calibri&quot;,sans-serif;"><img style="width: 242px; height: 245px;" alt="A játéktér feladatai az utolsó gombra kattintáskor" src="utolsofeladatok.png"><br style="page-break-before: always;" clear="all">
+</span>
+
+<p class="MsoNormal"><span style="font-size: 12pt; line-height: 107%;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><b style=""><u><span style="font-size: 12pt;">Súgó
+készítése: (amikor a kurzor a gombok fölött van jelenjen meg a megfelel&#337;
+üzenet)<o:p></o:p></span></u></b></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style="font-size: 12pt;">A <img style="width: 60px; height: 75px;" alt="Kurzor szerepl&#337; követi az egér mozgását" src="kurzor.png"></span><span style=""><v:shape id="Kép_x0020_19" o:spid="_x0000_i1030" type="#_x0000_t75" style="width: 45pt; height: 56.25pt; visibility: visible;">&nbsp;
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image020.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><span style=""></span></span><span style="font-size: 12pt;"><span style="">szerepl&#337;</span></span><span style="font-size: 12pt;"><span style=""></span> feladatai:</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 326px; height: 433px;" alt="A kurzor szerepl&#337; feladatai" src="kurzorfeladat.png"><br>
+<span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_20" o:spid="_x0000_i1029" type="#_x0000_t75" style="width: 244.5pt; height: 324.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image021.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_21" o:spid="_x0000_i1028" type="#_x0000_t75" style="width: 46.5pt; height: 57pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image022.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><span style="">&nbsp;<img style="width: 62px; height: 76px;" alt="következ&#337; kép felirat szerepl&#337;" src="kovkep.png"> </span></span><span style="font-size: 12pt;"><span style="">szerepl&#337; </span></span><span style="font-size: 12pt;">feladatai:</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 430px; height: 230px;" alt="A következ&#337; kép felirat megjelenítése és eltüntetése" src="kovkepfeladat.png"><br>
+<span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_22" o:spid="_x0000_i1027" type="#_x0000_t75" style="width: 322.5pt; height: 172.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image023.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<span style="font-size: 12pt; line-height: 107%; font-family: &quot;Calibri&quot;,sans-serif;"><br style="page-break-before: always;" clear="all">
+</span>
+
+<p class="MsoNormal"><span style="font-size: 12pt; line-height: 107%;"><o:p>&nbsp;</o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_23" o:spid="_x0000_i1026" type="#_x0000_t75" style="width: 41.25pt; height: 52.5pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image024.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><span style="">&nbsp;<img style="width: 55px; height: 70px;" alt="El&#337;z&#337; kép felirat szerepl&#337;" src="elokep.png"> szerepl&#337; </span>feladatai</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><img style="width: 368px; height: 249px;" alt="Az el&#337;z&#337; kép felirat megjelenítése és eltüntetése" src="elokepfeladatok.png"><br>
+<span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: normal;"><span style=""><v:shape id="Kép_x0020_24" o:spid="_x0000_i1025" type="#_x0000_t75" style="width: 276pt; height: 186.75pt; visibility: visible;">
+ <v:imagedata src="file:///C:/Users/Lajos/AppData/Local/Temp/msohtmlclip1/01/clip_image025.png" o:title="">
+</v:imagedata></v:shape></span><span style="font-size: 12pt;"><o:p></o:p></span></p>
+
+
+
+  
+
+</body></html>

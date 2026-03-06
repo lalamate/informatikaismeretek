@@ -1,0 +1,32 @@
+form{
+      
+    color: aliceblue;
+}
+body{
+    background-color:cadetblue ; 
+    width: 500px;
+    margin: 0 auto;
+}
+.bal{
+    float: left;
+    text-align: right;
+    margin-right: 10px;
+    min-height: 40px;
+    width: 240px;
+}
+.jobb{
+    float: right;
+    min-height: 40px;
+     width: 220px;
+}
+.doboz{
+     background-color:darkblue; 
+    display: inline-block;
+}
+.kep{
+    width: 500px;
+}
+input[type=number]{
+    width: 80px;
+  
+} 

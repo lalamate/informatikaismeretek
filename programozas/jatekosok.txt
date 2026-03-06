@@ -1,0 +1,1585 @@
+﻿1;13;Thibaut Courtois;kapus;1992-05-11;1,99;bal;2019-06-30;40000000
+2;1;Willy Caballero;kapus;1981-09-28;1,86;jobb;2018-06-30;1500000
+3;37;Eduardo;kapus;1982-09-19;1,88;jobb;2018-06-30;1500000
+4;11;Matej Delac;kapus;1992-08-20;1,9;jobb;2018-06-30;900000
+5;30;David Luiz;középhátvéd;1987-04-22;1,89;kétlábas;2019-06-30;30000000
+6;2;Antonio Rüdiger;középhátvéd;1993-03-03;1,91;jobb;2022-06-30;25000000
+7;27;Andreas Christensen;középhátvéd;1996-04-10;1,88;jobb;2020-06-30;18000000
+8;24;Gary Cahill;középhátvéd;1985-12-19;1,93;jobb;2019-06-30;16000000
+9;3;Marcos Alonso;balhátvéd;1990-12-28;1,88;bal;2021-06-30;25000000
+10;11;Abdul Rahman Baba;balhátvéd;1994-07-02;1,79;bal;2020-06-30;8000000
+11;16;Kenedy;balhátvéd;1996-02-08;1,82;bal;2020-06-30;7000000
+12;28;César Azpilicueta;jobbhátvéd;1989-08-28;1,78;jobb;2020-06-30;30000000
+13;21;Davide Zappacosta;jobbhátvéd;1992-06-11;1,82;jobb;2021-06-30;15000000
+14;11;Wallace Oliveira;jobbhátvéd;1994-05-01;1,75;jobb;2019-06-30;1000000
+15;7;N11Golo Kanté;védekező középpályás;1991-03-29;1,68;jobb;2021-06-30;50000000
+16;14;Tiemoué Bakayoko;védekező középpályás;1994-08-17;1,89;jobb;2022-06-30;30000000
+17;4;Cesc Fabregas;középső középpályás;1987-05-04;1,79;jobb;2019-06-30;35000000
+18;6;Danny Drinkwater;középső középpályás;1990-03-05;1,77;jobb;2022-06-30;15000000
+19;10;Eden Hazard;bal szélső;1991-01-07;1,73;kétlábas;2020-06-30;75000000
+20;17;Charly Musonda Jr,;bal szélső;1996-10-15;1,73;jobb;2019-06-30;5000000
+21;22;Willian;jobb szélső;1988-08-09;1,75;jobb;2020-06-30;32000000
+22;11;Pedro;jobb szélső;1987-07-28;1,67;kétlábas;2019-06-30;28000000
+23;15;Victor Moses;jobb szélső;1990-12-12;1,77;jobb;2021-06-30;18000000
+24;9;Álvaro Morata;középcsatár;1992-10-23;1,89;jobb;2022-06-30;50000000
+25;19;Diego Costa;középcsatár;1988-10-07;1,86;jobb;2019-06-30;50000000
+26;23;Michy Batshuayi;középcsatár;1993-10-02;1,85;kétlábas;2021-06-30;25000000
+27;31;Ederson;kapus;1993-08-17;1,88;bal;2022-06-30;25000000
+28;1;Claudio Bravo;kapus;1983-04-13;1,84;jobb;2020-06-30;8000000
+29;5;John Stones;középhátvéd;1994-05-28;1,88;jobb;2022-06-30;35000000
+30;30;Nicolás Otamendi;középhátvéd;1988-02-12;1,83;jobb;2020-06-30;30000000
+31;4;Vincent Kompany;középhátvéd;1986-04-10;1,93;jobb;2019-06-30;15000000
+32;15;Eliaquim Mangala;középhátvéd;1991-02-13;1,87;bal;2019-06-30;15000000
+33;22;Benjamin Mendy;balhátvéd;1994-07-17;1,85;bal;2023-06-30;30000000
+34;2;Kyle Walker;jobbhátvéd;1990-05-28;1,81;jobb;2022-06-30;35000000
+35;3;Danilo;jobbhátvéd;1991-07-15;1,84;jobb;2022-06-30;18000000
+36;25;Fernandinho;védekező középpályás;1985-05-04;1,77;jobb;2018-06-30;18000000
+37;8;Ilkay Gündogan;középső középpályás;1990-10-24;1,8;jobb;2020-06-30;30000000
+38;18;Fabian Delph;középső középpályás;1989-11-21;1,74;bal;2020-06-30;8000000
+39;42;Yaya Touré;középső középpályás;1983-05-13;1,88;jobb;2018-06-30;8000000
+40;17;Kevin De Bruyne;támadó középpályás;1991-06-28;1,81;jobb;2021-06-30;75000000
+41;21;David Silva;támadó középpályás;1986-01-08;1,7;bal;2019-06-30;30000000
+42;35;Oleksandr Zinchenko;támadó középpályás;1996-12-15;1,75;bal;2021-06-30;4500000
+43;19;Leroy Sané;bal szélső;1996-01-11;1,84;bal;2021-06-30;45000000
+44;7;Raheem Sterling;jobb szélső;1994-12-08;1,7;jobb;2020-06-30;50000000
+45;20;Bernardo Silva;jobb szélső;1994-08-10;1,73;bal;2022-06-30;40000000
+46;10;Sergio Agüero;középcsatár;1988-06-02;1,73;jobb;2019-06-30;65000000
+47;33;Gabriel Jesus;középcsatár;1997-04-03;1,75;jobb;2021-06-30;45000000
+48;1;David de Gea;kapus;1990-11-07;1,89;jobb;2019-06-30;40000000
+49;20;Sergio Romero;kapus;1987-02-22;1,92;jobb;2021-06-30;6000000
+50;40;Joel Pereira;kapus;1996-06-28;1,88;jobb;2021-06-30;250000
+51;3;Eric Bailly;középhátvéd;1994-04-12;1,87;jobb;2020-06-30;30000000
+52;2;Victor Lindelöf;középhátvéd;1994-07-17;1,87;jobb;2021-06-30;22000000
+53;4;Phil Jones;középhátvéd;1992-02-21;1,85;jobb;2019-06-30;18000000
+54;5;Marcos Rojo;középhátvéd;1990-03-20;1,86;bal;2019-06-30;18000000
+55;12;Chris Smalling;középhátvéd;1989-11-22;1,94;jobb;2019-06-30;18000000
+56;17;Daley Blind;balhátvéd;1990-03-09;1,8;bal;2018-06-30;22000000
+57;23;Luke Shaw;balhátvéd;1995-07-12;1,81;bal;2018-06-30;18000000
+58;36;Matteo Darmian;jobbhátvéd;1989-12-02;1,83;jobb;2019-06-30;12000000
+59;25;Antonio Valencia;jobbhátvéd;1985-08-04;1,79;jobb;2019-06-30;10000000
+60;31;Nemanja Matic;védekező középpályás;1988-08-01;1,94;bal;2020-06-30;35000000
+61;16;Michael Carrick;védekező középpályás;1981-07-28;1,89;kétlábas;2018-06-30;1500000
+62;6;Paul Pogba;középső középpályás;1993-03-15;1,91;kétlábas;2021-06-30;75000000
+63;21;Ander Herrera;középső középpályás;1989-08-14;1,82;jobb;2018-06-30;30000000
+64;27;Marouane Fellaini;középső középpályás;1987-11-22;1,94;jobb;2018-06-30;12000000
+65;18;Ashley Young;baloldali középpályás;1985-07-09;1,76;kétlábas;2018-06-30;5000000
+66;22;Henrikh Mkhitaryan;támadó középpályás;1989-01-21;1,77;kétlábas;2020-06-30;35000000
+67;8;Juan Mata;támadó középpályás;1988-04-28;1,7;bal;2018-06-30;30000000
+68;11;Anthony Martial;bal szélső;1995-12-05;1,83;jobb;2019-06-30;35000000
+69;14;Jesse Lingard;bal szélső;1992-12-15;1,74;jobb;2021-06-30;12000000
+70;9;Romelu Lukaku;középcsatár;1993-05-13;1,91;bal;2022-06-30;70000000
+71;19;Marcus Rashford;középcsatár;1997-10-31;1,85;jobb;2020-06-30;30000000
+72;10;Zlatan Ibrahimovic;középcsatár;1981-10-03;1,95;kétlábas;2018-06-30;8000000
+73;1;Hugo Lloris;kapus;1986-12-26;1,88;bal;2022-06-30;24000000
+74;13;Michel Vorm;kapus;1983-10-20;1,83;jobb;2018-06-30;4000000
+75;22;Paulo Gazzaniga;kapus;1992-01-02;1,95;jobb;2022-06-30;1000000
+76;4;Toby Alderweireld;középhátvéd;1989-03-02;1,86;jobb;2020-06-30;35000000
+77;5;Jan Vertonghen;középhátvéd;1987-04-24;1,89;bal;2019-06-30;28000000
+78;6;Davinson Sánchez;középhátvéd;1996-06-12;1,87;jobb;2023-06-30;25000000
+79;21;Juan Foyth;középhátvéd;1998-01-12;1,87;jobb;2022-06-30;5000000
+80;3;Danny Rose;balhátvéd;1990-07-02;1,73;bal;2021-06-30;28000000
+81;33;Ben Davies;balhátvéd;1993-04-24;1,81;bal;2021-06-30;15000000
+82;24;Serge Aurier;jobbhátvéd;1992-12-24;1,76;jobb;2022-06-30;15000000
+83;2;Kieran Trippier;jobbhátvéd;1990-09-19;1,74;jobb;2022-06-30;12000000
+84;37;Kyle Walker-Peters;jobbhátvéd;1997-04-13;1,73;jobb;2020-06-30;1000000
+85;15;Eric Dier;védekező középpályás;1994-01-15;1,89;jobb;2021-06-30;30000000
+86;12;Victor Wanyama;védekező középpályás;1991-06-25;1,84;jobb;2021-06-30;25000000
+87;17;Moussa Sissoko;középső középpályás;1989-08-16;1,87;jobb;2021-06-30;20000000
+88;19;Mousa Dembélé;középső középpályás;1987-07-16;1,85;bal;2019-06-30;18000000
+89;29;Harry Winks;középső középpályás;1996-02-02;1,78;jobb;2022-06-30;5000000
+90;20;Dele Alli;támadó középpályás;1996-04-11;1,88;jobb;2022-06-30;60000000
+91;23;Christian Eriksen;támadó középpályás;1992-02-14;1,77;jobb;2020-06-30;50000000
+92;7;Heung-Min Son;bal szélső;1992-07-08;1,84;kétlábas;2020-06-30;30000000
+93;14;Georges-Kevin N11Koudou;bal szélső;1995-02-13;1,74;jobb;2021-06-30;7000000
+94;11;Érik Lamela;jobb szélső;1992-03-04;1,84;bal;2020-06-30;25000000
+95;10;Harry Kane;középcsatár;1993-07-28;1,88;jobb;2022-06-30;80000000
+96;18;Fernando Llorente;középcsatár;1985-02-26;1,95;jobb;2019-06-30;8000000
+97;22;Simon Mignolet;kapus;1988-03-06;1,93;jobb;2021-06-30;12000000
+98;1;Loris Karius;kapus;1993-06-22;1,9;jobb;2021-06-30;8000000
+99;52;Danny Ward;kapus;1993-06-22;1,91;jobb;2021-06-30;2500000
+100;34;Ádám Bogdán;kapus;1987-09-27;1,94;jobb;2019-06-30;1000000
+101;32;Joel Matip;középhátvéd;1991-08-08;1,95;jobb;2020-06-30;25000000
+102;6;Dejan Lovren;középhátvéd;1989-07-05;1,88;kétlábas;2021-06-30;17000000
+103;12;Joe Gomez;középhátvéd;1997-05-23;1,88;jobb;2022-06-30;8000000
+104;17;Ragnar Klavan;középhátvéd;1985-10-30;1,87;bal;2019-06-30;3500000
+105;18;Alberto Moreno;balhátvéd;1992-07-05;1,71;bal;2019-06-30;10000000
+106;26;Andrew Robertson;balhátvéd;1994-03-11;1,78;bal;11;7000000
+107;2;Nathaniel Clyne;jobbhátvéd;1991-04-05;1,75;jobb;2020-06-30;21000000
+108;66;Trent Alexander-Arnold;jobbhátvéd;1998-10-07;1,75;jobb;2021-06-30;5000000
+109;38;Jon Flanagan;jobbhátvéd;1993-01-01;1,81;jobb;2019-06-30;3500000
+110;23;Emre Can;védekező középpályás;1994-01-12;1,84;jobb;2018-06-30;22000000
+111;5;Georginio Wijnaldum;középső középpályás;1990-11-11;1,75;jobb;2021-06-30;28000000
+112;14;Jordan Henderson;középső középpályás;1990-06-17;1,87;jobb;2020-06-30;28000000
+113;7;James Milner;középső középpályás;1986-01-04;1,76;jobb;2019-06-30;12000000
+114;16;Marko Grujic;középső középpályás;1996-04-13;1,91;jobb;2020-06-30;5000000
+115;21;Alex Oxlade-Chamberlain;jobboldali középpályás;1993-08-15;1,75;jobb;2022-06-30;30000000
+116;10;Philippe Coutinho;támadó középpályás;1992-06-12;1,71;jobb;2022-06-30;65000000
+117;20;Adam Lallana;támadó középpályás;1988-05-10;1,72;kétlábas;2020-06-30;25000000
+118;19;Sadio Mané;bal szélső;1992-04-10;1,75;jobb;2021-06-30;50000000
+119;58;Ben Woodburn;bal szélső;1999-10-15;1,74;jobb;2022-06-30;5000000
+120;11;Mohamed Salah;jobb szélső;1992-06-15;1,75;bal;2022-06-30;40000000
+121;50;Lazar Markovic;jobb szélső;1994-03-02;1,75;jobb;2019-06-30;10000000
+122;9;Roberto Firmino;hátravont ék;1991-10-02;1,81;jobb;2020-06-30;38000000
+123;15;Daniel Sturridge;középcsatár;1989-09-01;1,8;bal;2019-06-30;20000000
+124;28;Danny Ings;középcsatár;1992-07-23;1,78;jobb;2020-06-30;8000000
+125;29;Dominic Solanke;középcsatár;1997-09-14;1,86;jobb;2022-06-30;5000000
+126;13;David Ospina;kapus;1988-08-31;1,83;jobb;2019-06-30;7000000
+127;33;Petr Cech;kapus;1982-05-20;1,96;bal;2019-06-30;7000000
+128;54;Matt Macey;kapus;1994-09-09;1,99;jobb;2018-06-30;50000
+129;20;Shkodran Mustafi;középhátvéd;1992-04-17;1,84;jobb;2021-06-30;28000000
+130;6;Laurent Koscielny;középhátvéd;1985-09-10;1,86;jobb;2020-06-30;22000000
+131;16;Rob Holding;középhátvéd;1995-09-20;1,89;jobb;2020-06-30;7000000
+132;4;Per Mertesacker;középhátvéd;1984-09-29;1,98;jobb;2018-06-30;6000000
+133;31;Sead Kolasinac;balhátvéd;1993-06-20;1,83;bal;2022-06-30;15000000
+134;18;Nacho Monreal;balhátvéd;1986-02-26;1,79;bal;2019-06-30;13000000
+135;24;Héctor Bellerín;jobbhátvéd;1995-03-19;1,78;jobb;2023-06-30;30000000
+136;21;Calum Chambers;jobbhátvéd;1995-01-20;1,83;jobb;2021-06-30;14000000
+137;2;Mathieu Debuchy;jobbhátvéd;1985-07-28;1,77;jobb;2019-06-30;3500000
+138;29;Granit Xhaka;védekező középpályás;1992-09-27;1,85;bal;2021-06-30;35000000
+139;34;Francis Coquelin;védekező középpályás;1991-05-13;1,78;jobb;2021-06-30;15000000
+140;35;Mohamed Elneny;védekező középpályás;1992-07-11;1,8;jobb;2020-06-30;10000000
+141;8;Aaron Ramsey;középső középpályás;1990-12-26;1,82;kétlábas;2019-06-30;35000000
+142;10;Jack Wilshere;középső középpályás;1992-01-01;1,72;bal;2018-06-30;15000000
+143;19;Santi Cazorla;középső középpályás;1984-12-13;1,68;kétlábas;2018-06-30;12000000
+144;11;Mesut Özil;támadó középpályás;1988-10-15;1,8;bal;2018-06-30;50000000
+145;7;Alexis Sánchez;bal szélső;1988-12-19;1,69;jobb;2018-06-30;65000000
+146;17;Alex Iwobi;bal szélső;1996-05-03;1,8;jobb;2020-06-30;10000000
+147;14;Theo Walcott;jobb szélső;1989-03-16;1,76;kétlábas;2019-06-30;20000000
+148;9;Alexandre Lacazette;középcsatár;1991-05-28;1,75;jobb;2022-06-30;50000000
+149;12;Olivier Giroud;középcsatár;1986-09-30;1,92;bal;2019-06-30;22000000
+150;23;Danny Welbeck;középcsatár;1990-11-26;1,83;jobb;2019-06-30;15000000
+151;32;Chuba Akpom;középcsatár;1995-10-09;1,86;jobb;2019-06-30;1000000
+152;1;Keylor Navas;kapus;1986-12-15;1,85;jobb;2020-06-30;18000000
+153;13;Kiko Casilla;kapus;1986-10-02;1,9;jobb;2020-06-30;6000000
+154;4;Sergio Ramos;középhátvéd;1986-03-30;1,84;jobb;2020-06-30;40000000
+155;5;Raphaël Varane;középhátvéd;1993-04-25;1,91;jobb;2022-06-30;35000000
+156;3;Jesús Vallejo;középhátvéd;1997-01-05;1,84;jobb;2021-06-30;15000000
+157;6;Nacho Fernández;középhátvéd;1990-01-18;1,8;jobb;2020-06-30;15000000
+158;12;Marcelo;balhátvéd;1988-05-12;1,74;bal;2022-06-30;38000000
+159;15;Theo Hernández;balhátvéd;1997-10-06;1,84;bal;2023-06-30;20000000
+160;2;Daniel Carvajal;jobbhátvéd;1992-01-11;1,73;jobb;2022-06-30;32000000
+161;19;Achraf Hakimi;jobbhátvéd;1998-11-04;1,79;jobb;2018-06-30;300000
+162;14;Casemiro;védekező középpályás;1992-02-23;1,85;jobb;2021-06-30;30000000
+163;18;Marcos Llorente;védekező középpályás;1995-01-30;1,84;jobb;2021-06-30;15000000
+164;8;Toni Kroos;középső középpályás;1990-01-04;1,83;kétlábas;2022-06-30;70000000
+165;10;Luka Modric;középső középpályás;1985-09-09;1,72;kétlábas;2020-06-30;40000000
+166;23;Mateo Kovacic;középső középpályás;1994-05-06;1,78;jobb;2021-06-30;25000000
+167;24;Dani Ceballos;középső középpályás;1996-08-07;1,79;jobb;2023-06-30;17000000
+168;22;Isco;támadó középpályás;1992-04-21;1,76;jobb;2022-06-30;40000000
+169;20;Marco Asensio;bal szélső;1996-01-21;1,82;bal;2023-06-30;30000000
+170;11;Gareth Bale;jobb szélső;1989-07-16;1,85;bal;2022-06-30;80000000
+171;17;Lucas Vázquez;jobb szélső;1991-07-01;1,73;jobb;2021-06-30;15000000
+172;7;Cristiano Ronaldo;középcsatár;1985-02-05;1,87;kétlábas;2021-06-30;100000000
+173;9;Karim Benzema;középcsatár;1987-12-19;1,85;kétlábas;2021-06-30;60000000
+174;21;Borja Mayoral;középcsatár;1997-04-05;1,82;jobb;2021-06-30;2500000
+175;1;Marc-André ter Stegen;kapus;1992-04-30;1,87;jobb;2022-06-30;25000000
+176;13;Jasper Cillessen;kapus;1989-04-22;1,85;jobb;2021-06-30;9000000
+177;3;Gerard Piqué;középhátvéd;1987-02-02;1,93;jobb;2019-06-30;40000000
+178;23;Samuel Umtiti;középhátvéd;1993-11-14;1,82;bal;2021-06-30;30000000
+179;14;Javier Mascherano;középhátvéd;1984-06-08;1,74;jobb;2019-06-30;8000000
+180;25;Thomas Vermaelen;középhátvéd;1985-11-14;1,83;bal;2019-06-30;3000000
+181;18;Jordi Alba;balhátvéd;1989-03-21;1,7;bal;2020-06-30;32000000
+182;19;Lucas Digne;balhátvéd;1993-07-20;1,78;bal;2021-06-30;16000000
+183;2;Nélson Semedo;jobbhátvéd;1993-11-16;1,78;jobb;2022-06-30;20000000
+184;22;Aleix Vidal;jobbhátvéd;1989-08-21;1,77;jobb;2020-06-30;7500000
+185;5;Sergio Busquets;védekező középpályás;1988-07-16;1,89;jobb;2021-06-30;60000000
+186;4;Ivan Rakitic;középső középpályás;1988-03-10;1,84;jobb;2021-06-30;45000000
+187;20;Sergi Roberto;középső középpályás;1992-02-07;1,78;jobb;2019-06-30;25000000
+188;21;André Gomes;középső középpályás;1993-07-30;1,88;jobb;2021-06-30;25000000
+189;8;Andrés Iniesta;középső középpályás;1984-05-11;1,71;kétlábas;11;20000000
+190;15;Paulinho;középső középpályás;1988-07-25;1,81;jobb;2021-06-30;20000000
+191;6;Denis Suárez;középső középpályás;1994-01-06;1,76;jobb;2020-06-30;18000000
+192;12;Rafinha;középső középpályás;1993-02-12;1,74;bal;2020-06-30;15000000
+193;11;Ousmane Dembélé;bal szélső;1997-05-15;1,78;kétlábas;2022-06-30;33000000
+194;7;Arda Turan;bal szélső;1987-01-30;1,75;jobb;2020-06-30;15000000
+195;10;Lionel Messi;jobb szélső;1987-06-24;1,7;bal;2018-06-30;120000000
+196;16;Gerard Deulofeu;jobb szélső;1994-03-13;1,77;jobb;2019-06-30;12000000
+197;9;Luis Suárez;középcsatár;1987-01-24;1,82;jobb;2021-06-30;90000000
+198;17;Paco Alcácer;középcsatár;1993-08-30;1,75;jobb;2021-06-30;18000000
+199;13;Jan Oblak;kapus;1993-01-07;1,89;jobb;2021-06-30;40000000
+200;1;Miguel Ángel Moya;kapus;1984-04-02;1,88;jobb;2018-06-30;2000000
+201;25;Axel Werner;kapus;1996-02-28;1,92;jobb;2021-06-30;1000000
+202;2;Diego Godín;középhátvéd;1986-02-16;1,87;jobb;2019-06-30;38000000
+203;15;Stefan Savic;középhátvéd;1991-01-08;1,87;jobb;2020-06-30;30000000
+204;24;José Giménez;középhátvéd;1995-01-20;1,85;jobb;2018-06-30;28000000
+205;19;Lucas Hernández;középhátvéd;1996-02-14;1,84;bal;2022-06-30;15000000
+206;3;Filipe Luís;balhátvéd;1985-08-09;1,82;bal;2019-06-30;18000000
+207;16;Sime Vrsaljko;jobbhátvéd;1992-01-10;1,81;jobb;2021-06-30;16000000
+208;20;Juanfran;jobbhátvéd;1985-01-09;1,8;jobb;2018-06-30;12000000
+209;5;Thomas;védekező középpályás;1993-06-13;1,85;jobb;2022-06-30;4500000
+210;6;Koke;középső középpályás;1992-01-08;1,77;jobb;2024-06-30;60000000
+211;8;Saúl Níguez;középső középpályás;1994-11-21;1,84;bal;2026-06-30;40000000
+212;12;Augusto Fernández;középső középpályás;1986-04-10;1,77;jobb;2019-06-30;4000000
+213;14;Gabi;középső középpályás;1983-07-10;1,81;jobb;2018-06-30;3000000
+214;10;Yannick Carrasco;bal szélső;1993-09-04;1,81;kétlábas;2022-06-30;40000000
+215;22;Nico Gaitán;jobb szélső;1988-02-23;1,73;bal;2020-06-30;20000000
+216;11;Ángel Correa;jobb szélső;1995-03-09;1,72;jobb;2019-06-30;18000000
+217;7;Antoine Griezmann;középcsatár;1991-03-21;1,75;bal;2022-06-30;80000000
+218;21;Kévin Gameiro;középcsatár;1987-05-09;1,72;jobb;2020-06-30;24000000
+219;17;Luciano Vietto;középcsatár;1993-12-05;1,73;jobb;2020-06-30;12000000
+220;9;Fernando Torres;középcsatár;1984-03-20;1,86;jobb;2018-06-30;4000000
+221;1;Sergio Rico;kapus;1993-09-01;1,94;jobb;2021-06-30;20000000
+222;13;David Soria;kapus;1993-04-04;1,92;jobb;2019-06-30;1500000
+223;4;Simon Kjaer;középhátvéd;1989-03-26;1,89;jobb;2021-06-30;12500000
+224;5;Clément Lenglet;középhátvéd;1995-06-17;1,86;bal;2021-06-30;7500000
+225;6;Daniel Carriço;középhátvéd;1988-08-04;1,82;jobb;2020-06-30;2000000
+226;21;Nicolás Pareja;középhátvéd;1984-01-19;1,81;jobb;2019-06-30;1000000
+227;18;Sergio Escudero;balhátvéd;1989-09-02;1,76;bal;2021-06-30;7500000
+228;3;Lionel Carole;balhátvéd;1991-04-12;1,82;bal;2018-06-30;3250000
+229;2;Sébastien Corchia;jobbhátvéd;1990-11-01;1,75;jobb;2021-06-30;7500000
+230;25;Gabriel Mercado;jobbhátvéd;1987-03-18;1,81;jobb;2019-06-30;5000000
+231;15;Steven N11Zonzi;védekező középpályás;1988-12-15;1,96;jobb;2020-06-30;30000000
+232;12;Johannes Geis;védekező középpályás;1993-08-17;1,81;jobb;2018-06-30;10000000
+233;14;Guido Pizarro;védekező középpályás;1990-02-26;1,86;jobb;2021-06-30;6000000
+234;10;Éver Banega;középső középpályás;1988-06-29;1,74;jobb;2020-06-30;9000000
+235;7;Michael Krohn-Dehli;középső középpályás;1983-06-06;1,71;kétlábas;2018-06-30;1500000
+236;22;Franco Vázquez;támadó középpályás;1989-02-22;1,86;bal;2021-06-30;18000000
+237;19;Ganso;támadó középpályás;1989-10-12;1,84;bal;2021-06-30;5000000
+238;17;Pablo Sarabia;bal szélső;1992-05-11;1,78;bal;2020-06-30;15000000
+239;11;Joaquín Correa;bal szélső;1994-08-13;1,88;jobb;2021-06-30;10000000
+240;24;Nolito;bal szélső;1986-10-15;1,75;jobb;2020-06-30;9000000
+241;23;Borja Lasso;bal szélső;1994-01-01;1,76;jobb;2019-06-30;1500000
+242;16;Jesús Navas;jobb szélső;1985-11-21;1,7;jobb;2021-06-30;9000000
+243;8;Walter Montoya;jobb szélső;1993-07-21;1,72;jobb;2021-06-30;3000000
+244;20;Luis Muriel;középcsatár;1991-04-16;1,79;jobb;2022-06-30;20000000
+245;9;Wissam Ben Yedder;középcsatár;1990-08-12;1,7;jobb;2021-06-30;15000000
+246;1;Sergio Asenjo;kapus;1989-06-28;1,89;jobb;2022-06-30;7500000
+247;13;Andrés Fernández;kapus;1986-12-17;1,85;jobb;2021-06-30;1500000
+248;25;Mariano Barbosa;kapus;1984-07-27;1,88;jobb;2018-06-30;600000
+249;4;Rúben Semedo;középhátvéd;1994-04-04;1,89;jobb;2022-06-30;14000000
+250;6;Víctor Ruiz;középhátvéd;1989-01-25;1,85;bal;2019-06-30;14000000
+251;3;Álvaro González;középhátvéd;1990-01-08;1,82;jobb;2020-06-30;6000000
+252;23;Daniele Bonera;középhátvéd;1981-05-31;1,83;jobb;2018-06-30;200000
+253;11;Jaume Costa;balhátvéd;1988-03-18;1,71;bal;2021-06-30;9000000
+254;5;Adrián Marín;balhátvéd;1997-01-09;1,84;bal;2021-06-30;1000000
+255;2;Mario Gaspar;jobbhátvéd;1990-11-24;1,82;jobb;2023-06-30;16000000
+256;22;Antonio Rukavina;jobbhátvéd;1984-01-26;1,77;jobb;2018-06-30;1500000
+257;21;Bruno Soriano;védekező középpályás;1984-06-12;1,84;bal;2020-06-30;5000000
+258;16;Rodrigo Hernández;védekező középpályás;1996-06-22;1,9;jobb;2018-06-30;2500000
+259;14;Manu Trigueros;középső középpályás;1991-10-17;1,78;jobb;2022-06-30;15000000
+260;8;Pablo Fornals;középső középpályás;1996-02-22;1,78;jobb;2022-06-30;12000000
+261;20;Roberto Soriano;baloldali középpályás;1991-02-08;1,82;kétlábas;2021-06-30;16000000
+262;7;Denis Cheryshev;bal szélső;1990-12-26;1,79;bal;2021-06-30;3000000
+263;10;Samu Castillejo;jobb szélső;1995-01-18;1,82;bal;2020-06-30;7000000
+264;9;Carlos Bacca;középcsatár;1986-09-08;1,81;jobb;2018-06-30;18000000
+265;17;Cédric Bakambu;középcsatár;1991-04-11;1,82;jobb;2022-06-30;16000000
+266;18;Nicola Sansone;középcsatár;1991-09-10;1,73;jobb;2021-06-30;16000000
+267;13;Neto;kapus;1989-07-19;1,9;jobb;2021-06-30;6000000
+268;1;Jaume Doménech;kapus;1990-11-05;1,85;jobb;2022-06-30;2500000
+269;24;Ezequiel Garay;középhátvéd;1986-10-10;1,88;jobb;2020-06-30;15000000
+270;4;Jeison Murillo;középhátvéd;1992-05-27;1,82;jobb;2019-06-30;13000000
+271;5;Gabriel Paulista;középhátvéd;1990-11-26;1,87;jobb;2022-06-30;13000000
+272;3;Rúben Vezo;középhátvéd;1994-04-25;1,82;jobb;2018-06-30;1500000
+273;14;José Gayá;balhátvéd;1995-05-25;1,72;bal;2020-06-30;18000000
+274;26;Toni Lato;balhátvéd;1997-11-21;1,71;bal;2021-06-30;3000000
+275;21;Martín Montoya;jobbhátvéd;1991-04-14;1,75;jobb;2020-06-30;10000000
+276;30;Nacho Vidal;jobbhátvéd;1995-01-24;1,8;jobb;2020-06-30;300000
+277;16;Geoffrey Kondogbia;középső középpályás;1993-02-15;1,88;bal;2018-06-30;18000000
+278;10;Dani Parejo;középső középpályás;1989-04-16;1,82;jobb;2020-06-30;15000000
+279;18;Carlos Soler;középső középpályás;1997-01-02;1,8;jobb;2021-06-30;7500000
+280;6;Nemanja Maksimovic;középső középpályás;1995-01-26;1,84;jobb;2022-06-30;3000000
+281;11;Andreas Pereira;bal szélső;1996-01-01;1,78;jobb;2018-06-30;5000000
+282;7;Gonçalo Guedes;jobb szélső;1996-11-29;1,79;jobb;2018-06-30;17000000
+283;15;Fabián Orellana;jobb szélső;1986-01-27;1,71;jobb;2019-06-30;3000000
+284;20;Robert Ibánez;jobb szélső;1993-03-22;1,78;jobb;2018-06-30;1500000
+285;9;Simone Zaza;középcsatár;1991-06-25;1,86;bal;2021-06-30;16000000
+286;19;Rodrigo;középcsatár;1991-03-06;1,82;bal;2019-06-30;7500000
+287;22;Santi Mina;középcsatár;1995-12-07;1,81;jobb;2021-06-30;6000000
+288;23;Wojciech Szczesny;kapus;1990-04-18;1,96;jobb;2021-06-30;17000000
+289;1;Gianluigi Buffon;kapus;1978-01-28;1,92;jobb;2018-06-30;2000000
+290;16;Carlo Pinsoglio;kapus;1990-03-16;1,94;bal;2018-06-30;800000
+291;21;Benedikt Höwedes;középhátvéd;1988-02-29;1,87;jobb;2018-06-30;18000000
+292;24;Daniele Rugani;középhátvéd;1994-07-29;1,9;jobb;2021-06-30;17000000
+293;4;Medhi Benatia;középhátvéd;1987-04-17;1,9;jobb;2020-06-30;15000000
+294;3;Giorgio Chiellini;középhátvéd;1984-08-14;1,87;bal;2018-06-30;10000000
+295;15;Andrea Barzagli;középhátvéd;1981-05-08;1,87;jobb;2018-06-30;1000000
+296;12;Alex Sandro;balhátvéd;1991-01-26;1,81;bal;2020-06-30;35000000
+297;2;Mattia De Sciglio;jobbhátvéd;1992-10-20;1,83;jobb;2022-06-30;8500000
+298;26;Stephan Lichtsteiner;jobbhátvéd;1984-01-16;1,82;jobb;2018-06-30;3000000
+299;5;Miralem Pjanic;középső középpályás;1990-04-02;1,8;jobb;2021-06-30;40000000
+300;14;Blaise Matuidi;középső középpályás;1987-04-09;1,8;bal;2020-06-30;30000000
+301;6;Sami Khedira;középső középpályás;1987-04-04;1,89;jobb;2019-06-30;28000000
+302;8;Claudio Marchisio;középső középpályás;1986-01-19;1,8;jobb;2020-06-30;25000000
+303;22;Kwadwo Asamoah;középső középpályás;1988-12-09;1,73;bal;2018-06-30;11000000
+304;27;Stefano Sturaro;középső középpályás;1993-03-09;1,81;jobb;2021-06-30;10000000
+305;30;Rodrigo Bentancur;középső középpályás;1997-06-25;1,87;jobb;2022-06-30;9000000
+306;11;Douglas Costa;bal szélső;1990-09-14;1,72;bal;2018-06-30;30000000
+307;20;Marko Pjaca;bal szélső;1995-05-06;1,86;jobb;2021-06-30;15000000
+308;33;Federico Bernardeschi;jobb szélső;1994-02-16;1,83;bal;2022-06-30;30000000
+309;7;Juan Cuadrado;jobb szélső;1988-05-26;1,79;jobb;2020-06-30;25000000
+310;10;Paulo Dybala;hátravont ék;1993-11-15;1,77;bal;2022-06-30;70000000
+311;9;Gonzalo Higuaín;középcsatár;1987-12-10;1,84;jobb;2021-06-30;70000000
+312;17;Mario Mandzukic;középcsatár;1986-05-21;1,9;jobb;2020-06-30;20000000
+313;25;Pepe Reina;kapus;1982-08-31;1,88;jobb;2018-06-30;2000000
+314;1;Rafael;kapus;1990-05-20;1,86;jobb;2018-06-30;1700000
+315;22;Luigi Sepe;kapus;1991-05-08;1,89;bal;2022-06-30;1500000
+316;26;Kalidou Koulibaly;középhátvéd;1991-06-20;1,87;jobb;2021-06-30;30000000
+317;19;Nikola Maksimovic;középhátvéd;1991-11-25;1,93;jobb;2021-06-30;10000000
+318;33;Raúl Albiol;középhátvéd;1985-09-04;1,9;jobb;2020-06-30;8000000
+319;62;Lorenzo Tonelli;középhátvéd;1990-01-17;1,83;jobb;2020-06-30;8000000
+320;21;Vlad Chiriches;középhátvéd;1989-11-14;1,84;jobb;2020-06-30;6000000
+321;31;Faouzi Ghoulam;balhátvéd;1991-02-01;1,84;bal;2018-06-30;20000000
+322;6;Mário Rui;balhátvéd;1991-05-27;1,7;bal;2018-06-30;7000000
+323;23;Elseid Hysaj;jobbhátvéd;1994-02-02;1,82;jobb;2021-06-30;18000000
+324;11;Christian Maggio;jobbhátvéd;1982-02-11;1,84;jobb;2018-06-30;500000
+325;8;Jorginho;védekező középpályás;1991-12-20;1,8;jobb;2020-06-30;22000000
+326;42;Amadou Diawara;védekező középpályás;1997-07-17;1,83;jobb;2021-06-30;15000000
+327;17;Marek Hamsik;középső középpályás;1987-07-27;1,83;kétlábas;2020-06-30;40000000
+328;20;Piotr Zielinski;középső középpályás;1994-05-20;1,8;kétlábas;2021-06-30;20000000
+329;5;Allan;középső középpályás;1991-01-08;1,75;jobb;2019-06-30;16000000
+330;30;Marko Rog;középső középpályás;1995-07-19;1,8;jobb;2021-06-30;10000000
+331;24;Lorenzo Insigne;bal szélső;1991-06-04;1,63;jobb;2022-06-30;40000000
+332;37;Adam Ounas;bal szélső;1996-11-11;1,72;bal;2022-06-30;5000000
+333;15;Emanuele Giaccherini;bal szélső;1985-05-05;1,67;jobb;2019-06-30;1500000
+334;18;Leandrinho;bal szélső;1998-10-11;1,74;jobb;2021-06-30;700000
+335;7;José Callejón;jobb szélső;1987-02-11;1,78;jobb;2020-06-30;25000000
+336;14;Dries Mertens;középcsatár;1987-05-06;1,69;jobb;2020-06-30;28000000
+337;99;Arkadiusz Milik;középcsatár;1994-02-28;1,86;bal;2021-06-30;18000000
+338;99;Gianluigi Donnarumma;kapus;1999-02-25;1,96;jobb;2021-06-30;25000000
+339;1;Gabriel;kapus;1992-09-27;1,93;jobb;2019-06-30;1400000
+340;90;Antonio Donnarumma;kapus;1990-07-07;1,92;jobb;2021-06-30;700000
+341;30;Marco Storari;kapus;1977-01-07;1,87;jobb;2018-06-30;300000
+342;19;Leonardo Bonucci;középhátvéd;1987-05-01;1,9;jobb;2022-06-30;40000000
+343;13;Alessio Romagnoli;középhátvéd;1995-01-12;1,88;bal;2020-06-30;25000000
+344;22;Mateo Musacchio;középhátvéd;1990-08-26;1,82;jobb;2021-06-30;18000000
+345;15;Gustavo Gómez;középhátvéd;1993-05-06;1,85;jobb;2021-06-30;5000000
+346;29;Gabriel Paletta;középhátvéd;1986-02-15;1,9;jobb;2018-06-30;4000000
+347;17;Cristián Zapata;középhátvéd;1986-09-30;1,87;jobb;2019-06-30;2500000
+348;11;Jherson Vergara;középhátvéd;1994-05-26;1,9;jobb;2019-06-30;800000
+349;46;Matteo Gabbia;középhátvéd;1999-10-21;1,85;jobb;2019-06-30;200000
+350;68;Ricardo Rodríguez;balhátvéd;1992-08-25;1,8;bal;2021-06-30;17000000
+351;31;Luca Antonelli;balhátvéd;1987-02-11;1,84;bal;2019-06-30;5500000
+352;12;Andrea Conti;jobbhátvéd;1994-03-02;1,84;jobb;2022-06-30;15000000
+353;20;Ignazio Abate;jobbhátvéd;1986-11-12;1,8;jobb;2019-06-30;6000000
+354;2;Davide Calabria;jobbhátvéd;1996-12-06;1,76;jobb;2019-06-30;4000000
+355;21;Lucas Biglia;védekező középpályás;1986-01-30;1,78;jobb;2020-06-30;20000000
+356;73;Manuel Locatelli;védekező középpályás;1998-01-08;1,86;jobb;2020-06-30;6000000
+357;18;Riccardo Montolivo;védekező középpályás;1985-01-18;1,81;jobb;2019-06-30;3500000
+358;5;Giacomo Bonaventura;középső középpályás;1989-08-22;1,8;jobb;2020-06-30;24000000
+359;79;Franck Kessié;középső középpályás;1996-12-19;1,83;jobb;2021-06-30;20000000
+360;4;José Mauri;középső középpályás;1996-05-16;1,69;jobb;2019-06-30;3500000
+361;45;Niccola Zanellato;középső középpályás;1998-06-24;1,78;jobb;2019-06-30;150000
+362;10;Hakan Calhanoglu;támadó középpályás;1994-02-08;1,78;jobb;2021-06-30;20000000
+363;11;Hachim Mastour;támadó középpályás;1998-06-15;1,75;jobb;2018-06-30;250000
+364;11;Fabio Borini;bal szélső;1991-03-29;1,8;jobb;2018-06-30;5000000
+365;8;Suso;jobb szélső;1993-11-19;1,77;bal;2022-06-30;20000000
+366;9;André Silva;középcsatár;1995-11-06;1,84;jobb;2022-06-30;25000000
+367;7;Nikola Kalinic;középcsatár;1988-01-05;1,87;kétlábas;2021-06-30;20000000
+368;63;Patrick Cutrone;középcsatár;1998-01-03;1,83;jobb;2021-06-30;3000000
+369;1;Alisson;kapus;1992-10-02;1,91;jobb;2021-06-30;10000000
+370;28;Lukasz Skorupski;kapus;1991-05-05;1,87;jobb;2021-06-30;7000000
+371;18;Bogdan Lobont;kapus;1978-01-18;1,85;jobb;2018-06-30;100000
+372;44;Konstantinos Manolas;középhátvéd;1991-06-14;1,89;jobb;2019-06-30;30000000
+373;20;Federico Fazio;középhátvéd;1987-03-17;1,95;jobb;2020-06-30;9000000
+374;5;Juan Jesus;középhátvéd;1991-06-10;1,85;bal;2020-06-30;7500000
+375;15;Héctor Moreno;középhátvéd;1988-01-17;1,84;bal;2021-06-30;6000000
+376;55;Leandro Castán;középhátvéd;1986-11-05;1,86;bal;2019-06-30;5500000
+377;11;Aleksandar Kolarov;balhátvéd;1985-11-10;1,86;bal;2020-06-30;10000000
+378;33;Emerson;balhátvéd;1994-08-03;1,76;bal;2021-06-30;9000000
+379;25;Bruno Peres;jobbhátvéd;1990-03-01;1,78;jobb;2021-06-30;11000000
+380;26;Rick Karsdorp;jobbhátvéd;1995-02-11;1,84;jobb;2022-06-30;9000000
+381;22;Abdullahi Nura;jobbhátvéd;1997-08-17;1,82;jobb;2021-06-30;500000
+382;21;Maxime Gonalons;védekező középpályás;1989-03-10;1,87;jobb;2021-06-30;10000000
+383;16;Daniele De Rossi;védekező középpályás;1983-07-24;1,85;kétlábas;2019-06-30;5000000
+384;4;Radja Nainggolan;középső középpályás;1988-05-04;1,75;jobb;2021-06-30;40000000
+385;6;Kevin Strootman;középső középpályás;1990-02-13;1,86;bal;2022-06-30;25000000
+386;24;Alessandro Florenzi;középső középpályás;1991-03-11;1,73;jobb;2019-06-30;20000000
+387;7;Lorenzo Pellegrini;középső középpályás;1996-06-19;1,86;kétlábas;2022-06-30;12000000
+388;30;Gerson;támadó középpályás;1997-05-20;1,84;bal;2021-06-30;8000000
+389;8;Diego Perotti;bal szélső;1988-07-26;1,79;jobb;2019-06-30;17000000
+390;92;Stephan El Shaarawy;bal szélső;1992-10-27;1,78;jobb;2020-06-30;17000000
+391;17;Cengiz Ünder;jobb szélső;1997-07-14;1,73;bal;2022-06-30;7500000
+392;9;Edin Dzeko;középcsatár;1986-03-17;1,92;kétlábas;2020-06-30;22000000
+393;14;Patrik Schick;középcsatár;1996-01-24;1,87;bal;2022-06-30;20000000
+394;23;Grégoire Defrel;középcsatár;1991-06-17;1,79;bal;2018-06-30;9000000
+395;1;Samir Handanovic;kapus;1984-07-14;1,93;jobb;2019-06-30;10000000
+396;27;Daniele Padelli;kapus;1985-10-25;1,91;jobb;2019-06-30;1000000
+397;46;Tommaso Berni;kapus;1983-03-06;1,85;jobb;2018-06-30;100000
+398;37;Milan Skriniar;középhátvéd;1995-02-11;1,87;jobb;2022-06-30;15000000
+399;25;Miranda;középhátvéd;1984-09-07;1,86;jobb;2018-06-30;9000000
+400;13;Andrea Ranocchia;középhátvéd;1988-02-16;1,95;jobb;2019-06-30;5000000
+401;61;Zinho Vanheusden;középhátvéd;1999-07-29;1,87;jobb;2019-06-30;400000
+402;29;Dalbert;balhátvéd;1993-09-08;1,81;bal;2022-06-30;12000000
+403;21;Davide Santon;balhátvéd;1991-01-02;1,86;jobb;2018-06-30;5000000
+404;55;Yuto Nagatomo;balhátvéd;1986-09-12;1,7;kétlábas;2019-06-30;3500000
+405;7;Joao Cancelo;jobbhátvéd;1994-05-27;1,82;jobb;2018-06-30;20000000
+406;33;Danilo D11Ambrosio;jobbhátvéd;1988-09-09;1,8;jobb;2021-06-30;10000000
+407;77;Marcelo Brozovic;középső középpályás;1992-11-16;1,81;kétlábas;2021-06-30;20000000
+408;11;Matías Vecino;középső középpályás;1991-08-24;1,87;jobb;2021-06-30;17000000
+409;5;Roberto Gagliardini;középső középpályás;1994-04-07;1,88;jobb;2021-06-30;15000000
+410;20;Borja Valero;középső középpályás;1985-01-12;1,75;jobb;2020-06-30;7500000
+411;11;Assane Gnoukouri;középső középpályás;1996-09-28;1,8;jobb;2020-06-30;1000000
+412;10;Joao Mário;támadó középpályás;1993-01-19;1,79;jobb;2021-06-30;30000000
+413;44;Ivan Perisic;bal szélső;1989-02-02;1,87;kétlábas;2022-06-30;35000000
+414;23;Éder;bal szélső;1986-11-15;1,78;jobb;2021-06-30;10000000
+415;87;Antonio Candreva;jobb szélső;1987-02-28;1,81;jobb;2020-06-30;20000000
+416;17;Yann Karamoh;jobb szélső;1998-07-08;1,85;jobb;2021-06-30;3000000
+417;9;Mauro Icardi;középcsatár;1993-02-19;1,81;jobb;2021-06-30;50000000
+418;99;Andrea Pinamonti;középcsatár;1999-05-19;1,85;jobb;2021-06-30;1000000
+419;1;Thomas Strakosha;kapus;1995-03-19;1,93;jobb;2022-06-30;4500000
+420;22;Federico Marchetti;kapus;1983-02-07;1,88;bal;2018-06-30;2000000
+421;25;Ivan Vargic;kapus;1987-03-15;1,92;jobb;2020-06-30;1000000
+422;23;Guido Guerrieri;kapus;1996-02-25;1,87;jobb;2019-06-30;350000
+423;3;Stefan de Vrij;középhátvéd;1992-02-05;1,9;jobb;2018-06-30;27000000
+424;13;Wallace;középhátvéd;1994-10-14;1,91;jobb;2021-06-30;9000000
+425;26;Stefan Radu;középhátvéd;1986-10-22;1,83;bal;2020-06-30;6000000
+426;15;Bastos;középhátvéd;1991-11-23;1,8;jobb;2020-06-30;4000000
+427;33;Maurício;középhátvéd;1988-09-20;1,85;jobb;2019-06-30;1500000
+428;27;Luiz Felipe;középhátvéd;1997-03-22;1,87;jobb;2020-06-30;200000
+429;5;Jordan Lukaku;balhátvéd;1994-07-25;1,8;bal;2019-06-30;4500000
+430;77;Adam Marusic;jobbhátvéd;1992-10-17;1,85;jobb;2022-06-30;4500000
+431;8;Dusan Basta;jobbhátvéd;1984-08-18;1,83;jobb;2019-06-30;3000000
+432;4;Patric;jobbhátvéd;1993-04-17;1,84;jobb;2020-06-30;1800000
+433;6;Lucas Leiva;védekező középpályás;1987-01-09;1,79;jobb;2020-06-30;7000000
+434;88;Davide Di Gennaro;védekező középpályás;1988-06-16;1,8;bal;2020-06-30;2800000
+435;21;Sergej Milinkovic-Savic;középső középpályás;1995-02-27;1,91;jobb;2022-06-30;30000000
+436;16;Marco Parolo;középső középpályás;1985-01-25;1,84;jobb;2020-06-30;7000000
+437;96;Alessandro Murgia;középső középpályás;1996-08-09;1,85;jobb;2022-06-30;1500000
+438;66;Bruno Jordao;középső középpályás;1998-10-12;1,8;jobb;2019-06-30;1000000
+439;10;Felipe Anderson;jobboldali középpályás;1993-04-15;1,75;kétlábas;2020-06-30;25000000
+440;19;Senad Lulic;baloldali középpályás;1986-01-18;1,83;jobb;2020-06-30;7000000
+441;11;Luca Crecco;baloldali középpályás;1995-09-06;1,83;bal;2019-06-30;600000
+442;7;Nani;bal szélső;1986-11-17;1,77;kétlábas;2018-06-30;10000000
+443;70;Christopher Oikonomidis;bal szélső;1995-05-04;1,8;jobb;2020-06-30;300000
+444;30;Pedro Neto;jobb szélső;2000-03-09;1,72;bal;2022-06-30;3000000
+445;18;Luis Alberto;hátravont ék;1992-09-28;1,83;jobb;2021-06-30;6000000
+446;17;Ciro Immobile;középcsatár;1990-02-20;1,85;jobb;2022-06-30;25000000
+447;20;Felipe Caicedo;középcsatár;1988-09-05;1,83;bal;2020-06-30;3000000
+448;9;Filip Djordjevic;középcsatár;1987-09-28;1,86;bal;2018-06-30;2000000
+449;29;Simone Palombi;középcsatár;1996-04-23;1,8;jobb;2022-06-30;900000
+450;34;Brayan Perea;középcsatár;1993-02-25;1,9;jobb;2019-06-30;500000
+451;1;Manuel Neuer;kapus;1986-03-27;1,93;jobb;2021-06-30;40000000
+452;26;Sven Ulreich;kapus;1988-08-03;1,92;jobb;2018-06-30;2000000
+453;36;Christian Früchtl;kapus;2000-01-28;1,93;bal;2018-06-30;150000
+454;22;Tom Starke;kapus;1981-03-18;1,94;jobb;2018-06-30;100000
+455;5;Mats Hummels;középhátvéd;1988-12-16;1,91;jobb;2021-06-30;40000000
+456;17;Jérôme Boateng;középhátvéd;1988-09-03;1,92;jobb;2021-06-30;38000000
+457;4;Niklas Süle;középhátvéd;1995-09-03;1,95;jobb;2022-06-30;25000000
+458;34;Marco Friedl;középhátvéd;1998-03-16;1,87;bal;2021-06-30;250000
+459;20;Felix Götze;középhátvéd;1998-02-11;1,85;jobb;2019-06-30;200000
+460;27;David Alaba;balhátvéd;1992-06-24;1,8;bal;2021-06-30;38000000
+461;14;Juan Bernat;balhátvéd;1993-03-01;1,7;bal;2019-06-30;16000000
+462;32;Joshua Kimmich;jobbhátvéd;1995-02-08;1,76;jobb;2020-06-30;25000000
+463;13;Rafinha;jobbhátvéd;1985-09-07;1,72;jobb;2018-06-30;4500000
+464;8;Javi Martínez;védekező középpályás;1988-09-02;1,9;jobb;2021-06-30;30000000
+465;19;Sebastian Rudy;védekező középpályás;1990-02-28;1,79;jobb;2020-06-30;12000000
+466;30;Niklas Dorsch;védekező középpályás;1998-01-15;1,75;jobb;2018-06-30;200000
+467;6;Thiago;középső középpályás;1991-04-11;1,74;jobb;2021-06-30;40000000
+468;23;Arturo Vidal;középső középpályás;1987-05-22;1,8;jobb;2019-06-30;35000000
+469;24;Corentin Tolisso;középső középpályás;1994-08-03;1,81;jobb;2022-06-30;35000000
+470;7;Franck Ribéry;baloldali középpályás;1983-04-07;1,7;jobb;2018-06-30;7000000
+471;11;James Rodríguez;támadó középpályás;1991-07-12;1,8;bal;2019-06-30;50000000
+472;40;Fabian Benko;támadó középpályás;1998-06-05;1,8;bal;2018-06-30;250000
+473;29;Kingsley Coman;jobb szélső;1996-06-13;1,78;jobb;2020-06-30;20000000
+474;10;Arjen Robben;jobb szélső;1984-01-23;1,8;bal;2018-06-30;10000000
+475;25;Thomas Müller;hátravont ék;1989-09-13;1,86;jobb;2021-06-30;50000000
+476;9;Robert Lewandowski;középcsatár;1988-08-21;1,85;jobb;2021-06-30;80000000
+477;28;Kwasi Okyere Wriedt;középcsatár;1994-07-10;1,88;bal;2020-06-30;450000
+478;38;Roman Bürki;kapus;1990-11-14;1,87;jobb;2021-06-30;9000000
+479;1;Roman Weidenfeller;kapus;1980-08-06;1,88;bal;2018-06-30;1000000
+480;35;Dominik Reimann;kapus;1997-06-18;1,85;jobb;2018-06-30;150000
+481;25;Sokratis;középhátvéd;1988-06-09;1,86;jobb;2019-06-30;28000000
+482;36;Ömer Toprak;középhátvéd;1989-07-21;1,87;jobb;2021-06-30;16000000
+483;5;Marc Bartra;középhátvéd;1991-01-15;1,83;jobb;2020-06-30;15000000
+484;4;Neven Subotic;középhátvéd;1988-12-10;1,92;jobb;2018-06-30;5000000
+485;2;Dan-Axel Zagadou;középhátvéd;1999-06-03;1,96;bal;2022-06-30;2500000
+486;13;Raphaël Guerreiro;balhátvéd;1993-12-22;1,7;bal;2020-06-30;20000000
+487;29;Marcel Schmelzer;balhátvéd;1988-01-22;1,8;bal;2021-06-30;9000000
+488;15;Jeremy Toljan;balhátvéd;1994-08-08;1,82;kétlábas;2022-06-30;6000000
+489;26;Lukasz Piszczek;jobbhátvéd;1985-06-03;1,84;jobb;2019-06-30;5000000
+490;37;Erik Durm;jobbhátvéd;1992-05-12;1,83;jobb;2019-06-30;3500000
+491;33;Julian Weigl;védekező középpályás;1995-09-08;1,86;jobb;2021-06-30;25000000
+492;8;Nuri Sahin;védekező középpályás;1988-09-05;1,8;bal;2019-06-30;5000000
+493;19;Mahmoud Dahoud;középső középpályás;1996-01-01;1,77;jobb;2022-06-30;15000000
+494;27;Gonzalo Castro;középső középpályás;1987-06-11;1,72;jobb;2020-06-30;15000000
+495;18;Sebastian Rode;középső középpályás;1990-10-11;1,79;jobb;2020-06-30;4500000
+496;10;Mario Götze;támadó középpályás;1992-06-03;1,76;jobb;2020-06-30;20000000
+497;23;Shinji Kagawa;támadó középpályás;1989-03-17;1,75;jobb;2020-06-30;13000000
+498;11;Marco Reus;bal szélső;1989-05-31;1,8;jobb;2019-06-30;35000000
+499;20;Maximilian Philipp;bal szélső;1994-03-01;1,83;jobb;2022-06-30;20000000
+500;21;André Schürrle;bal szélső;1990-11-06;1,84;jobb;2021-06-30;20000000
+501;7;Jadon Sancho;bal szélső;2000-03-25;1,8;jobb;2020-06-30;5000000
+502;34;Jacob Bruun Larsen;bal szélső;1998-09-19;1,83;bal;2021-06-30;250000
+503;22;Christian Pulisic;jobb szélső;1998-09-18;1,73;jobb;2020-06-30;45000000
+504;9;Andriy Yarmolenko;jobb szélső;1989-10-23;1,9;bal;2021-06-30;25000000
+505;17;Pierre-Emerick Aubameyang;középcsatár;1989-06-18;1,87;jobb;2020-06-30;65000000
+506;14;Alexander Isak;középcsatár;1999-09-21;1,9;jobb;2019-06-30;6000000
+507;32;Péter Gulácsi;kapus;1990-05-06;1,9;jobb;2020-06-30;4000000
+508;28;Yvon Mvogo;kapus;1994-06-06;1,9;jobb;2021-06-30;3000000
+509;1;Fabio Coltorti;kapus;1980-12-03;1,97;jobb;2018-06-30;200000
+510;22;Philipp Köhn;kapus;1998-04-02;1,91;jobb;2021-06-30;100000
+511;5;Dayot Upamecano;középhátvéd;1998-10-27;1,85;jobb;2021-06-30;12000000
+512;4;Willi Orban;középhátvéd;1992-11-03;1,86;jobb;2022-06-30;8000000
+513;33;Marvin Compper;középhátvéd;1985-06-14;1,85;bal;2019-06-30;1500000
+514;6;Ibrahima Konaté;középhátvéd;1999-05-25;1,93;jobb;2022-06-30;300000
+515;23;Marcel Halstenberg;balhátvéd;1991-09-27;1,86;bal;2019-06-30;6000000
+516;3;Bernardo;balhátvéd;1995-05-14;1,86;bal;2021-06-30;5000000
+517;16;Lukas Klostermann;jobbhátvéd;1996-06-03;1,89;jobb;2021-06-30;5000000
+518;20;Benno Schmitz;jobbhátvéd;1994-11-17;1,82;jobb;2020-06-30;1750000
+519;31;Diego Demme;védekező középpályás;1991-11-21;1,7;kétlábas;2021-06-30;7500000
+520;13;Stefan Ilsanker;védekező középpályás;1989-05-18;1,89;jobb;2020-06-30;5500000
+521;8;Naby Keita;középső középpályás;1995-02-10;1,72;jobb;2020-06-30;50000000
+522;44;Kevin Kampl;középső középpályás;1990-10-09;1,78;jobb;2021-06-30;18000000
+523;27;Konrad Laimer;középső középpályás;1997-05-27;1,8;jobb;2021-06-30;8000000
+524;24;Dominik Kaiser;középső középpályás;1988-09-16;1,71;jobb;2018-06-30;2500000
+525;10;Emil Forsberg;baloldali középpályás;1991-10-23;1,79;jobb;2022-06-30;22000000
+526;17;Bruma;bal szélső;1994-10-24;1,73;jobb;2022-06-30;11000000
+527;7;Marcel Sabitzer;jobb szélső;1994-03-17;1,77;jobb;2021-06-30;13000000
+528;11;Timo Werner;középcsatár;1996-03-06;1,81;jobb;2020-06-30;50000000
+529;29;Jean-Kévin Augustin;középcsatár;1997-06-16;1,77;jobb;2022-06-30;12000000
+530;9;Yussuf Poulsen;középcsatár;1994-06-15;1,93;jobb;2021-06-30;10000000
+531;38;Federico Palacios;középcsatár;1995-04-09;1,7;jobb;2018-06-30;225000
+532;1;Bernd Leno;kapus;1992-03-04;1,9;jobb;2020-06-30;16000000
+533;28;Ramazan Özcan;kapus;1984-06-28;1,87;bal;2019-06-30;750000
+534;36;Niklas Lomb;kapus;1993-07-28;1,87;jobb;2020-06-30;300000
+535;4;Jonathan Tah;középhátvéd;1996-02-11;1,94;jobb;2020-06-30;22000000
+536;3;Panagiotis Retsos;középhátvéd;1998-08-09;1,86;jobb;2022-06-30;12000000
+537;5;Sven Bender;középhátvéd;1989-04-27;1,86;jobb;2021-06-30;11000000
+538;16;Tin Jedvaj;középhátvéd;1995-11-28;1,84;jobb;2020-06-30;6500000
+539;2;André Ramalho;középhátvéd;1992-02-16;1,82;kétlábas;2019-06-30;2000000
+540;18;Wendell;balhátvéd;1993-07-20;1,76;bal;2021-06-30;12000000
+541;39;Benjamin Henrichs;jobbhátvéd;1997-02-23;1,83;jobb;2022-06-30;10000000
+542;8;Lars Bender;védekező középpályás;1989-04-27;1,85;jobb;2019-06-30;10000000
+543;15;Julian Baumgartlinger;védekező középpályás;1988-01-02;1,83;jobb;2020-06-30;5000000
+544;37;Marlon Frey;védekező középpályás;1996-03-24;1,81;jobb;2018-06-30;350000
+545;20;Charles Aránguiz;középső középpályás;1989-04-17;1,71;jobb;2020-06-30;8000000
+546;21;Dominik Kohr;középső középpályás;1994-01-31;1,83;jobb;2021-06-30;3500000
+547;22;Vladlen Yurchenko;középső középpályás;1994-01-22;1,83;jobb;2018-06-30;500000
+548;29;Kai Havertz;támadó középpályás;1999-06-11;1,86;kétlábas;2022-06-30;8000000
+549;10;Julian Brandt;bal szélső;1996-05-02;1,83;jobb;2019-06-30;20000000
+550;38;Karim Bellarabi;jobb szélső;1990-04-08;1,83;jobb;2021-06-30;18000000
+551;9;Leon Bailey;jobb szélső;1997-08-09;1,8;bal;2022-06-30;11000000
+552;31;Kevin Volland;hátravont ék;1992-07-30;1,79;bal;2021-06-30;17000000
+553;14;Admir Mehmedi;hátravont ék;1991-03-16;1,83;jobb;2019-06-30;3500000
+554;13;Lucas Alario;középcsatár;1992-10-08;1,84;jobb;2022-06-30;20000000
+555;17;Joel Pohjanpalo;középcsatár;1994-09-13;1,85;jobb;2019-06-30;1500000
+556;11;Stefan Kießling;középcsatár;1984-01-25;1,91;jobb;2018-06-30;1000000
+557;1;Ralf Fährmann;kapus;1988-09-27;1,96;jobb;2020-06-30;9000000
+558;34;Michael Langer;kapus;1985-01-06;1,95;jobb;2019-06-30;500000
+559;35;Alexander Nübel;kapus;1996-09-30;1,93;jobb;2020-06-30;300000
+560;5;Matija Nastasic;középhátvéd;1993-03-28;1,88;bal;2019-06-30;12000000
+561;20;Thilo Kehrer;középhátvéd;1996-09-21;1,86;bal;2019-06-30;5000000
+562;3;Pablo Insua;középhátvéd;1993-09-09;1,87;jobb;2021-06-30;3000000
+563;29;Naldo;középhátvéd;1982-09-10;1,98;jobb;2018-06-30;1500000
+564;24;Bastian Oczipka;balhátvéd;1989-01-12;1,85;bal;2020-06-30;4500000
+565;23;Coke;jobbhátvéd;1987-04-26;1,77;jobb;2019-06-30;3000000
+566;21;Sascha Riether;jobbhátvéd;1983-03-23;1,74;jobb;2018-06-30;500000
+567;17;Benjamin Stambouli;védekező középpályás;1990-08-13;1,8;jobb;2020-06-30;6000000
+568;8;Leon Goretzka;középső középpályás;1995-02-06;1,89;jobb;2018-06-30;23000000
+569;10;Nabil Bentaleb;középső középpályás;1994-11-24;1,87;bal;2021-06-30;18000000
+570;2;Weston McKennie;középső középpályás;1998-08-28;1,85;bal;2022-06-30;2000000
+571;28;Alessandro Schöpf;jobboldali középpályás;1994-02-07;1,78;jobb;2019-06-30;7500000
+572;18;Daniel Caligiuri;jobboldali középpályás;1988-01-15;1,82;jobb;2020-06-30;5000000
+573;7;Max Meyer;támadó középpályás;1995-09-18;1,73;jobb;2018-06-30;14000000
+574;25;Amine Harit;támadó középpályás;1997-06-18;1,79;jobb;2021-06-30;8000000
+575;11;Yevhen Konoplyanka;bal szélső;1989-09-29;1,76;jobb;2020-06-30;12500000
+576;33;Donis Avdijaj;hátravont ék;1996-08-25;1,72;jobb;2019-06-30;2000000
+577;36;Breel Embolo;középcsatár;1997-02-14;1,85;jobb;2021-06-30;20000000
+578;19;Guido Burgstaller;középcsatár;1989-04-29;1,87;jobb;2020-06-30;7000000
+579;9;Franco Di Santo;középcsatár;1989-04-07;1,93;jobb;2019-06-30;2500000
+580;16;Fabian Reese;középcsatár;1997-11-29;1,87;jobb;2019-06-30;500000
+581;1;Yann Sommer;kapus;1988-12-17;1,83;jobb;2021-06-30;9000000
+582;21;Tobias Sippel;kapus;1988-03-22;1,8;jobb;2019-06-30;750000
+583;33;Christofer Heimeroth;kapus;1981-08-01;1,94;jobb;2018-06-30;100000
+584;35;Moritz Nicolas;kapus;1997-10-21;1,93;jobb;2021-06-30;100000
+585;28;Matthias Ginter;középhátvéd;1994-01-19;1,89;jobb;2021-06-30;15000000
+586;4;Jannik Vestergaard;középhátvéd;1992-08-03;1,99;jobb;2021-06-30;12000000
+587;3;Reece Oxford;középhátvéd;1998-12-16;1,91;jobb;2018-06-30;5000000
+588;29;Mamadou Doucouré;középhátvéd;1998-05-21;1,84;bal;2021-06-30;500000
+589;17;Oscar Wendt;balhátvéd;1985-10-24;1,81;bal;2019-06-30;3000000
+590;30;Nico Elvedi;jobbhátvéd;1996-09-30;1,88;kétlábas;2019-06-30;7000000
+591;24;Tony Jantschke;jobbhátvéd;1990-04-07;1,77;jobb;2021-06-30;6000000
+592;6;Christoph Kramer;védekező középpályás;1991-02-19;1,91;jobb;2021-06-30;12000000
+593;8;Denis Zakaria;védekező középpályás;1996-11-20;1,91;jobb;2022-06-30;12000000
+594;5;Tobias Strobl;védekező középpályás;1990-05-12;1,88;jobb;2020-06-30;3000000
+595;22;László Bénes;középső középpályás;1997-09-09;1,81;bal;2021-06-30;1750000
+596;27;Mickaël Cuisance;középső középpályás;1999-08-16;1,81;bal;2022-06-30;1500000
+597;10;Thorgan Hazard;bal szélső;1993-03-29;1,74;jobb;2019-06-30;12000000
+598;32;Vincenzo Grifo;bal szélső;1993-04-07;1,8;jobb;2021-06-30;10000000
+599;19;Fabian Johnson;bal szélső;1987-12-11;1,83;jobb;2020-06-30;6000000
+600;7;Patrick Herrmann;jobb szélső;1991-02-12;1,79;jobb;2019-06-30;7000000
+601;16;Ibrahima Traoré;jobb szélső;1988-04-21;1,72;bal;2021-06-30;5000000
+602;23;Jonas Hofmann;jobb szélső;1992-07-14;1,76;jobb;2020-06-30;3500000
+603;13;Lars Stindl;hátravont ék;1988-08-26;1,8;jobb;2021-06-30;15000000
+604;11;Raffael;hátravont ék;1985-03-28;1,74;jobb;2019-06-30;5000000
+605;31;Ba-Muaka Simakala;hátravont ék;1997-01-28;1,8;bal;2019-06-30;200000
+606;39;Kwame Yeboah;hátravont ék;1994-06-02;1,82;jobb;2019-06-30;125000
+607;18;Josip Drmic;középcsatár;1992-08-08;1,81;jobb;2019-06-30;3000000
+608;26;Raúl Bobadilla;középcsatár;1987-06-18;1,81;jobb;2019-06-30;3000000
+609;20;Julio Villalba;középcsatár;1998-09-17;1,74;jobb;2019-06-30;350000
+610;1;Kevin Trapp;kapus;1990-07-08;1,89;jobb;2020-06-30;10000000
+611;16;Alphonse Areola;kapus;1993-02-27;1,95;jobb;2019-06-30;10000000
+612;40;Rémy Descamps;kapus;1996-06-25;1,94;bal;2019-06-30;150000
+613;5;Marquinhos;középhátvéd;1994-05-14;1,83;jobb;2022-06-30;35000000
+614;2;Thiago Silva;középhátvéd;1984-09-22;1,83;jobb;2020-06-30;12000000
+615;3;Presnel Kimpembe;középhátvéd;1995-08-13;1,83;bal;2021-06-30;8000000
+616;20;Layvin Kurzawa;balhátvéd;1992-09-04;1,82;bal;2020-06-30;22000000
+617;17;Yuri Berchiche;balhátvéd;1990-02-10;1,81;bal;2021-06-30;10000000
+618;12;Thomas Meunier;jobbhátvéd;1991-09-12;1,9;jobb;2020-06-30;9000000
+619;32;Dani Alves;jobbhátvéd;1983-05-06;1,72;jobb;2019-06-30;6000000
+620;31;Alec Georgen;jobbhátvéd;1998-09-17;1,72;jobb;2020-06-30;250000
+621;8;Thiago Motta;védekező középpályás;1982-08-28;1,87;bal;2018-06-30;2000000
+622;6;Marco Verratti;középső középpályás;1992-11-05;1,65;jobb;2021-06-30;60000000
+623;25;Adrien Rabiot;középső középpályás;1995-04-03;1,88;bal;2019-06-30;25000000
+624;27;Javier Pastore;középső középpályás;1989-06-20;1,87;jobb;2019-06-30;20000000
+625;24;Christopher Nkunku;középső középpályás;1997-11-14;1,75;jobb;2020-06-30;3000000
+626;21;Hatem Ben Arfa;támadó középpályás;1987-03-07;1,78;bal;2018-06-30;10000000
+627;18;Giovani Lo Celso;támadó középpályás;1996-04-09;1,77;bal;2021-06-30;8000000
+628;10;Neymar;bal szélső;1992-02-05;1,75;kétlábas;2022-06-30;150000000
+629;23;Julian Draxler;bal szélső;1993-09-20;1,87;jobb;2021-06-30;35000000
+630;11;Ángel Di María;jobb szélső;1988-02-14;1,8;bal;2019-06-30;40000000
+631;7;Lucas;jobb szélső;1992-08-13;1,72;jobb;2019-06-30;38000000
+632;29;Kylian Mbappé;középcsatár;1998-12-20;1,78;jobb;2018-06-30;90000000
+633;9;Edinson Cavani;középcsatár;1987-02-14;1,84;jobb;2020-06-30;45000000
+634;1;Danijel Subasic;kapus;1984-10-27;1,91;jobb;2020-06-30;5000000
+635;16;Diego Benaglio;kapus;1983-09-08;1,94;jobb;2020-06-30;1000000
+636;30;Seydou Sy;kapus;1995-12-12;1,92;jobb;2018-06-30;150000
+637;40;Loic Badiashile;kapus;1998-02-05;1,86;jobb;2021-06-30;150000
+638;25;Kamil Glik;középhátvéd;1988-02-03;1,9;jobb;2021-06-30;18000000
+639;5;Jemerson;középhátvéd;1992-08-24;1,84;jobb;2020-06-30;14000000
+640;4;Terence Kongolo;középhátvéd;1994-02-14;1,88;bal;2022-06-30;10000000
+641;24;Andrea Raggi;középhátvéd;1984-06-24;1,87;jobb;2019-06-30;1500000
+642;6;Jorge;balhátvéd;1996-03-28;1,84;bal;2021-06-30;10000000
+643;21;Julien Serrano;balhátvéd;1998-02-13;1,81;bal;2020-06-30;100000
+644;19;Djibril Sidibé;jobbhátvéd;1992-07-29;1,82;jobb;2022-06-30;18000000
+645;38;Almamy Touré;jobbhátvéd;1996-04-28;1,83;jobb;2019-06-30;4000000
+646;2;Fabinho;védekező középpályás;1993-10-23;1,88;jobb;2021-06-30;25000000
+647;18;Soualiho Meité;védekező középpályás;1994-03-17;1,87;jobb;2022-06-30;7000000
+648;35;Kévin N11Doram;védekező középpályás;1996-01-22;1,84;jobb;2020-06-30;1000000
+649;17;Youri Tielemans;középső középpályás;1997-05-07;1,77;kétlábas;2022-06-30;22000000
+650;8;Joao Moutinho;középső középpályás;1986-09-08;1,7;jobb;2018-06-30;13000000
+651;28;Adama Traoré;középső középpályás;1995-06-28;1,78;bal;2020-06-30;3000000
+652;27;Thomas Lemar;bal szélső;1995-11-12;1,7;bal;2020-06-30;30000000
+653;14;Keita Baldé;bal szélső;1995-03-08;1,84;kétlábas;2022-06-30;25000000
+654;26;Gabriel Boschilia;bal szélső;1996-03-05;1,72;bal;2020-06-30;4500000
+655;7;Rachid Ghezzal;jobb szélső;1992-05-09;1,82;bal;2021-06-30;8000000
+656;20;Rony Lopes;jobb szélső;1995-12-28;1,74;bal;2020-06-30;8000000
+657;22;Jordi Mboula;jobb szélső;1999-03-16;1,83;jobb;2022-06-30;2000000
+658;9;Falcao;középcsatár;1986-02-10;1,77;jobb;2020-06-30;15000000
+659;10;Stevan Jovetic;középcsatár;1989-11-02;1,83;jobb;2021-06-30;10000000
+660;11;Guido Carrillo;középcsatár;1991-05-25;1,91;jobb;2020-06-30;6000000
+661;15;Adama Diakhaby;középcsatár;1996-07-05;1,84;bal;2022-06-30;6000000
+662;1;Anthony Lopes;kapus;1990-10-01;1,84;bal;2020-06-30;14000000
+663;30;Mathieu Gorgelin;kapus;1990-08-05;1,87;bal;2020-06-30;400000
+664;16;Lucas Mocio;kapus;1994-05-11;1,97;bal;2018-06-30;150000
+665;2;Mapou Yanga-Mbiwa;középhátvéd;1989-05-15;1,84;jobb;2020-06-30;6500000
+666;6;Marcelo;középhátvéd;1987-05-20;1,91;jobb;2020-06-30;6500000
+667;5;Mouctar Diakhaby;középhátvéd;1996-12-19;1,89;jobb;2022-06-30;6000000
+668;15;Jérémy Morel;középhátvéd;1984-04-02;1,72;bal;2019-06-30;1000000
+669;22;Ferland Mendy;balhátvéd;1995-06-08;1,78;bal;2022-06-30;4000000
+670;20;Marçal;balhátvéd;1989-02-19;1,78;bal;2021-06-30;3500000
+671;11;Louis Nganioni;balhátvéd;1995-06-03;1,77;bal;2018-06-30;1250000
+672;23;Kenny Tete;jobbhátvéd;1995-10-09;1,8;jobb;2021-06-30;5500000
+673;4;Rafael;jobbhátvéd;1990-07-09;1,72;jobb;2019-06-30;5000000
+674;29;Lucas Tousart;védekező középpályás;1997-04-29;1,85;jobb;2022-06-30;10000000
+675;12;Jordan Ferri;középső középpályás;1992-03-12;1,72;jobb;2020-06-30;6000000
+676;24;Pape Cheikh;középső középpályás;1997-08-08;1,8;jobb;2022-06-30;5000000
+677;28;Tanguy NDombele;középső középpályás;1996-12-28;1,81;jobb;2018-06-30;5000000
+678;7;Clément Grenier;középső középpályás;1991-01-07;1,86;jobb;2018-06-30;3500000
+679;8;Houssem Aouar;középső középpályás;1998-06-30;1,75;jobb;2020-06-30;800000
+680;18;Nabil Fekir;támadó középpályás;1993-07-18;1,73;bal;2020-06-30;20000000
+681;11;Memphis Depay;bal szélső;1994-02-13;1,76;jobb;2021-06-30;19000000
+682;27;Maxwel Cornet;jobb szélső;1996-09-27;1,79;bal;2021-06-30;10000000
+683;10;Bertrand Traoré;jobb szélső;1995-09-06;1,81;bal;2022-06-30;8000000
+684;9;Mariano Díaz;középcsatár;1993-08-01;1,82;jobb;2022-06-30;8000000
+685;17;Myziane Maolida;középcsatár;1999-02-14;1,81;jobb;2022-06-30;300000
+686;19;Amine Gouiri;középcsatár;2000-02-16;1,8;jobb;2020-06-30;150000
+687;30;Steve Mandanda;kapus;1985-03-28;1,87;jobb;2020-06-30;5000000
+688;16;Yohann Pelé;kapus;1982-11-04;1,96;jobb;2018-06-30;500000
+689;40;Florian Escales;kapus;1996-02-03;1,84;jobb;2018-06-30;150000
+690;13;Aymen Abdennour;középhátvéd;1989-08-06;1,86;bal;2018-06-30;6000000
+691;23;Adil Rami;középhátvéd;1985-12-27;1,9;jobb;2021-06-30;5000000
+692;3;Dória;középhátvéd;1994-11-08;1,89;bal;2019-06-30;2500000
+693;6;Rolando;középhátvéd;1985-08-31;1,89;jobb;2018-06-30;1500000
+694;4;Boubacar Kamara;középhátvéd;1999-11-23;1,92;jobb;2020-06-30;600000
+695;11;Gaël Andonian;középhátvéd;1995-02-07;1,85;bal;2018-06-30;250000
+696;11;Brice Nlaté;középhátvéd;1996-10-08;1,86;bal;2018-06-30;150000
+697;18;Jordan Amavi;balhátvéd;1994-03-09;1,76;bal;2018-06-30;10000000
+698;12;Henri Bedimo;balhátvéd;1984-06-04;1,8;bal;2019-06-30;1000000
+699;21;Patrice Evra;balhátvéd;1981-05-15;1,74;bal;2018-06-30;1000000
+700;2;Hiroki Sakai;jobbhátvéd;1990-04-12;1,83;jobb;2021-06-30;2500000
+701;24;Rod Fanni;jobbhátvéd;1981-12-06;1,86;jobb;2018-06-30;500000
+702;19;Luiz Gustavo;védekező középpályás;1987-07-23;1,87;bal;2021-06-30;12000000
+703;22;Grégory Sertic;védekező középpályás;1989-08-05;1,83;jobb;2020-06-30;4000000
+704;8;Morgan Sanson;középső középpályás;1994-08-18;1,8;jobb;2021-06-30;12000000
+705;27;Maxime López;középső középpályás;1997-12-04;1,67;jobb;2021-06-30;4500000
+706;29;André Zambo Anguissa;középső középpályás;1995-11-16;1,84;jobb;2021-06-30;2000000
+707;10;Dimitri Payet;támadó középpályás;1987-03-29;1,75;kétlábas;2021-06-30;22000000
+708;5;Lucas Ocampos;bal szélső;1994-07-11;1,87;kétlábas;2020-06-30;5500000
+709;26;Florian Thauvin;jobb szélső;1993-01-26;1,79;bal;2021-06-30;18000000
+710;17;Bouna Sarr;jobb szélső;1992-01-31;1,77;jobb;2020-06-30;2000000
+711;11;Konstantinos Mitroglou;középcsatár;1988-03-12;1,88;kétlábas;2021-06-30;12000000
+712;28;Valére Germain;középcsatár;1990-04-17;1,8;jobb;2021-06-30;10000000
+713;14;Clinton N11Jie;középcsatár;1993-08-15;1,75;jobb;2020-06-30;7000000
+714;30;Yoan Cardinale;kapus;1994-03-27;1,81;jobb;2018-06-30;5500000
+715;40;Walter Benítez;kapus;1993-01-19;1,91;jobb;2018-06-30;1500000
+716;16;Simon Pouplin;kapus;1985-05-28;1,87;bal;2018-06-30;500000
+717;23;Malang Sarr;középhátvéd;1999-01-23;1,82;bal;2021-06-30;8000000
+718;4;Marlon;középhátvéd;1995-09-07;1,82;jobb;2019-06-30;5000000
+719;20;Maxime Le Marchand;középhátvéd;1989-10-11;1,85;bal;2018-06-30;2500000
+720;31;Dante;középhátvéd;1983-10-18;1,88;bal;2019-06-30;2000000
+721;3;Gautier Lloris;középhátvéd;1995-07-18;1,91;bal;2018-06-30;150000
+722;12;Racine Coly;balhátvéd;1995-12-08;1,85;bal;2018-06-30;1500000
+723;34;Romain Perraud;balhátvéd;1997-09-22;1,73;bal;2018-06-30;150000
+724;2;Arnaud Souquet;jobbhátvéd;1992-02-12;1,79;jobb;2020-06-30;3500000
+725;24;Christophe Jallet;jobbhátvéd;1983-10-31;1,78;jobb;2018-06-30;1000000
+726;15;Patrick Burner;jobbhátvéd;1996-04-11;1,7;jobb;2019-06-30;400000
+727;21;Nampalys Mendy;védekező középpályás;1992-06-23;1,69;jobb;2018-06-30;10000000
+728;18;Rémi Walter;védekező középpályás;1995-04-26;1,74;bal;2019-06-30;3000000
+729;5;Adrien Tameze;védekező középpályás;1994-02-04;1,8;jobb;2021-06-30;800000
+730;33;Albert Rafetraniaina;védekező középpályás;1996-09-09;1,76;jobb;2018-06-30;800000
+731;6;Jean Michaël Seri;középső középpályás;1991-07-19;1,68;jobb;2019-06-30;25000000
+732;26;Vincent Koziello;középső középpályás;1995-10-28;1,68;jobb;2019-06-30;11000000
+733;25;Wylan Cyprien;középső középpályás;1995-01-28;1,8;jobb;2021-06-30;10000000
+734;27;Jean-Victor Makengo;középső középpályás;1998-06-12;1,77;bal;2018-06-30;2500000
+735;10;Wesley Sneijder;támadó középpályás;1984-06-09;1,7;kétlábas;2018-06-30;5000000
+736;22;Arnaud Lusamba;támadó középpályás;1997-01-04;1,8;jobb;2021-06-30;2000000
+737;7;Allan Saint-Maximin;bal szélső;1997-03-12;1,73;jobb;2020-06-30;9000000
+738;8;Pierre Lees Melou;jobb szélső;1993-05-25;1,85;jobb;2021-06-30;2500000
+739;11;Bassem Srarfi;jobb szélső;1997-06-25;1,76;bal;2021-06-30;1250000
+740;19;Vincent Marcel;jobb szélső;1997-04-09;1,8;bal;2021-06-30;600000
+741;9;Mario Balotelli;középcsatár;1990-08-12;1,89;jobb;2018-06-30;15000000
+742;14;Alassane Pléa;középcsatár;1993-03-10;1,81;jobb;2018-06-30;12000000
+743;29;Mickaël Le Bihan;középcsatár;1990-05-16;1,84;jobb;2019-06-30;1500000
+744;1;Benoît Costil;kapus;1987-07-03;1,88;jobb;2021-06-30;7500000
+745;30;Jérôme Prior;kapus;1995-08-08;1,84;jobb;2020-06-30;1500000
+746;16;Gaëtan Poussin;kapus;1999-01-13;1,84;jobb;2019-06-30;150000
+747;40;Over Mandanda;kapus;1998-10-26;1,79;jobb;2018-06-30;100000
+748;4;Vukasin Jovanovic;középhátvéd;1996-05-17;1,88;jobb;2021-06-30;3000000
+749;14;Jérémy Toulalan;középhátvéd;1983-09-10;1,83;jobb;2018-06-30;2000000
+750;6;Igor Lewczuk;középhátvéd;1985-05-30;1,89;jobb;2018-06-30;1000000
+751;26;Olivier Verdon;középhátvéd;1995-10-05;1,9;jobb;2018-06-30;150000
+752;11;Jules Koundé;középhátvéd;1998-11-12;1,78;jobb;2021-06-30;150000
+753;3;Diego Contento;balhátvéd;1990-05-01;1,77;bal;2018-06-30;2000000
+754;29;Maxime Poundjé;balhátvéd;1992-08-16;1,79;bal;2019-06-30;1500000
+755;21;Théo Pellenard;balhátvéd;1994-03-04;1,82;bal;2019-06-30;600000
+756;20;Youssouf Sabaly;jobbhátvéd;1993-03-05;1,74;jobb;2021-06-30;4500000
+757;2;Milan Gajic;jobbhátvéd;1996-01-28;1,78;kétlábas;2020-06-30;1750000
+758;5;Otávio;védekező középpályás;1994-05-04;1,76;jobb;2021-06-30;5000000
+759;23;Valentín Vada;középső középpályás;1996-03-06;1,75;jobb;2020-06-30;4000000
+760;13;Younousse Sankharé;középső középpályás;1989-09-10;1,84;bal;2021-06-30;3500000
+761;19;Lukas Lerager;középső középpályás;1993-07-12;1,85;jobb;2021-06-30;2500000
+762;18;Jaroslav Plasil;középső középpályás;1982-01-05;1,82;jobb;2018-06-30;1000000
+763;17;Matheus Pereira;támadó középpályás;1998-02-25;1,81;bal;2018-06-30;350000
+764;32;Zaydou Youssouf;támadó középpályás;1999-07-11;1,82;bal;2020-06-30;150000
+765;11;François Kamano;bal szélső;1996-05-01;1,82;jobb;2020-06-30;7000000
+766;7;Malcom;jobb szélső;1997-02-26;1,71;bal;2021-06-30;17000000
+767;22;Jonathan Cafú;jobb szélső;1991-07-10;1,75;jobb;2021-06-30;10000000
+768;12;Nicolas de Préville;középcsatár;1991-01-08;1,82;jobb;2021-06-30;5500000
+769;24;Gaëtan Laborde;középcsatár;1994-05-03;1,81;bal;2020-06-30;5000000
+770;15;Alexandre Mendy;középcsatár;1994-03-20;1,84;jobb;2021-06-30;1250000
+771;1;Fabri;kapus;1987-12-31;1,85;kétlábas;2019-06-30;2750000
+772;71;Denys Boyko;kapus;1988-01-29;1,97;jobb;2020-06-30;1000000
+773;29;Tolga Zengin;kapus;1983-10-10;1,92;jobb;2019-06-30;800000
+774;97;Utku Yuvakuran;kapus;1997-11-02;1,92;jobb;2021-06-30;300000
+775;2;Matej Mitrovic;középhátvéd;1993-11-10;1,87;jobb;2020-06-30;4000000
+776;5;Pepe;középhátvéd;1983-02-26;1,87;jobb;2019-06-30;3000000
+777;6;Dusko Tosic;középhátvéd;1985-01-19;1,85;bal;2019-06-30;2000000
+778;33;Atinc Nukan;középhátvéd;1993-07-20;1,96;bal;2018-06-30;1500000
+779;14;Fatih Aksoy;középhátvéd;1997-11-06;1,89;jobb;2018-06-30;100000
+780;88;Caner Erkin;balhátvéd;1988-10-04;1,81;bal;2020-06-30;3500000
+781;3;Adriano;balhátvéd;1984-10-26;1,72;kétlábas;2019-06-30;2500000
+782;77;Gökhan Gönül;jobbhátvéd;1985-01-04;1,75;jobb;2020-06-30;2500000
+783;12;Gary Medel;védekező középpályás;1987-08-03;1,71;jobb;2020-06-30;7500000
+784;20;Necip Uysal;védekező középpályás;1991-01-24;1,8;jobb;2021-06-30;3250000
+785;13;Atiba Hutchinson;védekező középpályás;1983-02-08;1,87;jobb;2018-06-30;1500000
+786;10;Oguzhan Özyakup;középső középpályás;1992-09-23;1,8;jobb;2018-06-30;12000000
+787;18;Tolgay Arslan;középső középpályás;1990-08-16;1,8;kétlábas;2022-06-30;6000000
+789;15;Orkan Cinar;jobboldali középpályás;1996-01-29;1,78;bal;2022-06-30;1000000
+790;94;Talisca;támadó középpályás;1994-02-01;1,91;bal;2018-06-30;13000000
+791;8;Ryan Babel;bal szélső;1986-12-19;1,85;jobb;2019-06-30;5000000
+792;17;Jeremain Lens;jobb szélső;1987-11-24;1,78;jobb;2018-06-30;10000000
+793;55;Gökhan Töre;jobb szélső;1992-01-20;1,76;bal;2019-06-30;8000000
+794;7;Ricardo Quaresma;jobb szélső;1983-09-26;1,75;jobb;2020-06-30;3000000
+795;22;Aras Özbiliz;jobb szélső;1990-03-09;1,75;bal;2020-06-30;650000
+796;23;Cenk Tosun;középcsatár;1991-06-07;1,83;kétlábas;2019-06-30;10500000
+797;9;Álvaro Negredo;középcsatár;1985-08-20;1,86;bal;2019-06-30;4500000
+798;11;Mustafa Pektemek;középcsatár;1988-08-11;1,82;jobb;2019-06-30;2500000
+799;1;Fernando Muslera;kapus;1986-06-16;1,9;jobb;2021-06-30;11000000
+800;16;Cédric Carrasso;kapus;1981-12-30;1,87;jobb;2018-06-30;1000000
+801;67;Eray Iscan;kapus;1991-07-19;1,97;jobb;2018-06-30;350000
+802;3;Maicon;középhátvéd;1988-09-14;1,91;jobb;2021-06-30;8000000
+803;4;Serdar Aziz;középhátvéd;1990-10-23;1,83;jobb;2020-06-30;4000000
+804;5;Ahmet Calik;középhátvéd;1994-02-26;1,84;jobb;2021-06-30;3750000
+805;64;Jason Denayer;középhátvéd;1995-06-28;1,84;jobb;2018-06-30;3000000
+806;28;Koray Günter;középhátvéd;1994-08-16;1,85;jobb;2018-06-30;1000000
+808;88;Gökay Güney;középhátvéd;1999-05-19;1,86;jobb;2019-06-30;100000
+809;14;Martin Linnes;balhátvéd;1991-09-20;1,77;jobb;2019-06-30;1500000
+810;33;Iasmin Latovlevici;balhátvéd;1986-05-11;1,75;bal;2018-06-30;600000
+811;98;Sefa Özdemir;balhátvéd;1998-04-24;1,76;bal;2020-06-30;50000
+812;2;Mariano;jobbhátvéd;1986-06-23;1,77;jobb;2020-06-30;6500000
+813;21;Tarik Camdal;jobbhátvéd;1991-03-24;1,76;jobb;2019-06-30;1000000
+814;25;Fernando;védekező középpályás;1987-07-25;1,83;jobb;2020-06-30;8000000
+816;15;Ryan Donk;védekező középpályás;1986-03-30;1,92;jobb;2018-06-30;2000000
+817;20;Badou Ndiaye;középső középpályás;1990-10-27;1,8;jobb;2021-06-30;7000000
+818;6;Tolga Cigerci;középső középpályás;1992-03-23;1,85;jobb;2019-06-30;4500000
+819;8;Selcuk Inan;középső középpályás;1985-02-10;1,82;jobb;2019-06-30;3000000
+820;46;Baris Zeren;középső középpályás;1999-03-08;1,83;jobb;2020-06-30;50000
+821;10;Younes Belhanda;támadó középpályás;1990-02-25;1,75;jobb;2021-06-30;9000000
+822;17;Emrah Bassan;támadó középpályás;1992-04-17;1,77;bal;2019-06-30;2000000
+823;7;Yasin Öztekin;bal szélső;1987-03-19;1,79;jobb;2018-06-30;3500000
+824;24;Garry Rodrigues;bal szélső;1990-11-27;1,73;jobb;2021-06-30;3500000
+825;89;Sofiane Feghouli;jobb szélső;1989-12-26;1,77;jobb;2022-06-30;8000000
+826;11;Sinan Gümüs;jobb szélső;1994-01-15;1,79;bal;2019-06-30;3000000
+827;9;Eren Derdiyok;középcsatár;1988-06-12;1,91;jobb;2019-06-30;4500000
+828;18;Bafétimbi Gomis;középcsatár;1985-08-06;1,84;jobb;2020-06-30;4000000
+829;18;Carlos Kameni;kapus;1984-02-18;1,86;jobb;2020-06-30;2000000
+830;1;Volkan Demirel;kapus;1981-10-27;1,91;jobb;2018-06-30;1500000
+831;54;Erten Ersu;kapus;1994-04-21;1,95;jobb;2019-06-30;300000
+832;37;Martin Skrtel;középhátvéd;1984-12-15;1,91;jobb;2019-06-30;4500000
+833;14;Luís Neto;középhátvéd;1988-05-26;1,85;jobb;2018-06-30;3500000
+834;33;Roman Neustädter;középhátvéd;1988-02-18;1,88;jobb;2019-06-30;3000000
+835;53;Yigithan Güveli;középhátvéd;1998-05-16;1,93;bal;2019-06-30;100000
+836;3;Hasan Ali Kaldirim;balhátvéd;1989-12-09;1,83;bal;2020-06-30;4500000
+837;6;Ismail Köybasi;balhátvéd;1989-07-10;1,78;bal;2019-06-30;3000000
+838;4;Mauricio Isla;jobbhátvéd;1988-06-12;1,76;jobb;2020-06-30;4000000
+839;19;Sener Özbayrakli;jobbhátvéd;1990-01-23;1,71;jobb;2019-06-30;3500000
+840;89;Souza;védekező középpályás;1989-02-11;1,88;jobb;2019-06-30;8000000
+841;5;Mehmet Topal;védekező középpályás;1986-03-03;1,87;kétlábas;2020-06-30;6000000
+842;8;Ozan Tufan;védekező középpályás;1995-03-23;1,79;jobb;2020-06-30;5000000
+843;66;Oguz Kagan Güctekin;védekező középpályás;1999-04-06;1,73;bal;2020-06-30;50000
+844;15;Uygar Zeybek;középső középpályás;1995-06-04;1,78;jobb;2020-06-30;400000
+845;17;Nabil Dirar;jobboldali középpályás;1986-02-25;1,87;jobb;2020-06-30;2500000
+846;20;Giuliano;támadó középpályás;1990-05-31;1,72;jobb;2021-06-30;9000000
+847;7;Alper Potuk;támadó középpályás;1991-04-08;1,77;jobb;2022-06-30;5500000
+848;11;Mehmet Ekici;támadó középpályás;1990-03-25;1,8;kétlábas;2020-06-30;3500000
+849;21;Eljif Elmas;támadó középpályás;1999-09-24;1,84;jobb;2020-06-30;500000
+850;60;Samed Karakoc;támadó középpályás;1997-06-30;1,7;bal;2020-06-30;100000
+851;28;Mathieu Valbuena;bal szélső;1984-09-28;1,67;jobb;2019-06-30;2500000
+852;92;Aatif Chahechouhe;bal szélső;1986-07-02;1,76;jobb;2019-06-30;2000000
+853;23;Vincent Janssen;középcsatár;1994-06-15;1,83;bal;2018-06-30;12000000
+854;99;Roberto Soldado;középcsatár;1985-05-27;1,8;kétlábas;2019-06-30;6000000
+855;10;Robin van Persie;középcsatár;1983-08-06;1,83;bal;2018-06-30;4000000
+856;9;Fernando Francisco Reges;középcsatár;1987-03-27;1,92;jobb;2019-06-30;3000000
+857;39;Ahmethan Köse;középcsatár;1997-01-07;1,82;bal;2020-06-30;50000
+858;1;Volkan Babacan;kapus;1988-08-11;1,92;jobb;2021-06-30;6000000
+859;34;Mert Günok;kapus;1989-03-01;1,96;jobb;2021-06-30;1000000
+860;55;Faruk Cakir;kapus;1995-02-08;1,9;jobb;2022-06-30;100000
+861;6;Alexandru Epureanu;középhátvéd;1986-09-27;1,89;bal;2020-06-30;3750000
+862;22;Aurélien Chedjou;középhátvéd;1985-06-20;1,84;jobb;2019-06-30;3000000
+863;4;Joseph Attamah;középhátvéd;1994-05-22;1,8;jobb;2020-06-30;1500000
+864;27;Manuel da Costa;középhátvéd;1986-05-06;1,94;jobb;2019-06-30;1250000
+865;44;Egemen Korkmaz;középhátvéd;1982-11-03;1,83;bal;2018-06-30;300000
+866;3;Gaël Clichy;balhátvéd;1985-07-26;1,76;bal;2020-06-30;7000000
+867;39;Alparslan Erdem;balhátvéd;1988-12-11;1,74;bal;2018-06-30;1250000
+868;80;Júnior Caiçara;jobbhátvéd;1989-04-27;1,73;jobb;2020-06-30;3000000
+869;33;Ugur Ucar;jobbhátvéd;1987-04-05;1,8;jobb;2019-06-30;1750000
+870;21;Mahmut Tekdemir;védekező középpályás;1988-01-20;1,78;jobb;2021-06-30;3500000
+871;88;Gökhan Inler;középső középpályás;1984-06-27;1,83;kétlábas;2020-06-30;2000000
+872;5;Emre Belözoglu;középső középpályás;1980-09-07;1,68;bal;2018-06-30;750000
+873;20;Hakan Özmert;középső középpályás;1985-06-03;1,78;jobb;2018-06-30;200000
+874;7;Edin Visca;jobboldali középpályás;1990-02-17;1,72;jobb;2020-06-30;8000000
+875;29;Kerim Frei;baloldali középpályás;1993-11-19;1,71;jobb;2020-06-30;3500000
+876;17;Irfan Can Kahveci;támadó középpályás;1995-07-15;1,76;bal;2021-06-30;2500000
+877;8;Márcio Mossoró;támadó középpályás;1983-07-04;1,7;bal;2019-06-30;1500000
+878;11;Eljero Elia;bal szélső;1987-02-13;1,76;jobb;2019-06-30;4500000
+879;23;Tunay Torun;jobb szélső;1990-04-21;1,78;kétlábas;2020-06-30;3500000
+880;19;Mevlüt Erdinc;középcsatár;1987-02-25;1,81;jobb;2020-06-30;3000000
+881;10;Emmanuel Adebayor;középcsatár;1984-02-26;1,92;jobb;2020-06-30;2250000
+882;9;Mehmet Batdal;középcsatár;1986-02-24;1,96;kétlábas;2018-06-30;1500000
+883;18;Stefano Napoleoni;középcsatár;1986-06-26;1,79;jobb;2018-06-30;1000000
+884;1;Iker Casillas;kapus;1981-05-20;1,82;bal;2018-06-30;2000000
+885;12;José Sá;kapus;1993-01-17;1,92;jobb;2020-06-30;1250000
+886;40;Fabiano;kapus;1988-02-29;1,97;jobb;2019-06-30;1250000
+887;26;Vaná Alves;kapus;1991-04-25;1,94;jobb;2021-06-30;900000
+888;24;Joao Costa;kapus;1996-02-02;1,85;jobb;2020-06-30;500000
+889;28;Felipe;középhátvéd;1989-05-16;1,91;jobb;2021-06-30;10000000
+890;5;Iván Marcano;középhátvéd;1987-06-23;1,89;bal;2018-06-30;8000000
+891;13;Alex Telles;balhátvéd;1992-12-15;1,81;bal;2021-06-30;9000000
+892;19;Miguel Layún;balhátvéd;1988-06-25;1,79;kétlábas;2020-06-30;6000000
+893;21;Ricardo Pereira;jobbhátvéd;1993-10-06;1,75;jobb;2019-06-30;9000000
+894;2;Maxi Pereira;jobbhátvéd;1984-06-08;1,73;jobb;2019-06-30;4000000
+895;22;Danilo Pereira;védekező középpályás;1991-09-09;1,88;jobb;2022-06-30;20000000
+896;23;Diego Reyes;védekező középpályás;1992-09-19;1,89;jobb;2018-06-30;6000000
+897;10;Óliver Torres;középső középpályás;1994-11-10;1,74;jobb;2021-06-30;14000000
+898;16;Héctor Herrera;középső középpályás;1990-04-19;1,8;jobb;2019-06-30;13000000
+899;20;André André;középső középpályás;1989-08-26;1,74;jobb;2019-06-30;6500000
+900;27;Sérgio Oliveira;középső középpályás;1992-06-02;1,81;jobb;2020-06-30;1500000
+901;25;Otávio;támadó középpályás;1995-02-09;1,72;jobb;2021-06-30;7000000
+902;8;Yacine Brahimi;bal szélső;1990-02-08;1,75;jobb;2019-06-30;18000000
+903;17;Jesús Corona;jobb szélső;1993-01-06;1,73;kétlábas;2020-06-30;12000000
+904;7;Hernâni;jobb szélső;1991-08-20;1,8;bal;2019-06-30;3500000
+905;11;Moussa Marega;hátravont ék;1991-04-14;1,83;jobb;2020-06-30;4000000
+906;9;Vincent Aboubakar;középcsatár;1992-01-22;1,84;jobb;2021-06-30;10000000
+907;29;Tiquinho Soares;középcsatár;1991-01-17;1,87;jobb;2021-06-30;7000000
+908;30;Bruno Varela;kapus;1994-11-04;1,91;jobb;2022-06-30;2500000
+909;12;Júlio César;kapus;1979-09-03;1,87;bal;2018-06-30;750000
+910;1;Mile Svilar;kapus;1999-08-27;1,89;jobb;2022-06-30;350000
+911;13;Paulo Lopes;kapus;1978-06-29;1,84;jobb;2018-06-30;100000
+912;2;Lisandro López;középhátvéd;1989-09-01;1,87;jobb;2021-06-30;5000000
+913;33;Jardel;középhátvéd;1986-03-29;1,92;jobb;2020-06-30;4000000
+914;4;Luisio;középhátvéd;1981-02-13;1,95;jobb;2018-06-30;1000000
+915;66;Rúben Dias;középhátvéd;1997-05-14;1,87;jobb;2022-06-30;1000000
+916;16;Branimir Kalaica;középhátvéd;1998-06-01;1,95;jobb;2022-06-30;500000
+917;3;Alejandro Grimaldo;balhátvéd;1995-09-20;1,71;bal;2021-06-30;9000000
+918;19;Eliseu;balhátvéd;1983-10-01;1,76;bal;2018-06-30;1000000
+919;38;Marcelo Hermes;balhátvéd;1995-01-02;1,77;bal;2021-06-30;750000
+920;34;André Almeida;jobbhátvéd;1990-09-10;1,86;jobb;2021-06-30;5000000
+921;23;Pedro Pereira;jobbhátvéd;1998-01-22;1,82;jobb;2022-06-30;2000000
+922;8;Douglas;jobbhátvéd;1990-08-06;1,72;jobb;2018-06-30;1500000
+923;5;Ljubomir Fejsa;védekező középpályás;1988-08-14;1,83;jobb;2021-06-30;12000000
+924;7;Andreas Samaris;védekező középpályás;1989-06-13;1,89;jobb;2019-06-30;8000000
+925;6;Filipe Augusto;védekező középpályás;1993-08-12;1,83;bal;2022-06-30;2000000
+926;21;Pizzi;középső középpályás;1989-10-06;1,77;jobb;2022-06-30;20000000
+927;42;Martin Chrien;középső középpályás;1995-09-08;1,82;jobb;2022-06-30;500000
+928;20;Filip Krovinovic;támadó középpályás;1995-08-29;1,75;jobb;2022-06-30;2000000
+929;27;Rafa Silva;bal szélső;1993-05-17;1,71;jobb;2021-06-30;15000000
+930;22;Franco Cervi;bal szélső;1994-05-26;1,66;bal;2022-06-30;8000000
+931;11;Ola John;bal szélső;1992-05-19;1,79;jobb;2019-06-30;2500000
+932;84;Diogo Gonçalves;bal szélső;1997-02-06;1,76;jobb;2022-06-30;1250000
+933;18;Eduardo Salvio;jobb szélső;1990-07-13;1,73;jobb;2019-06-30;18000000
+934;11;Gabriel Barbosa;jobb szélső;1996-08-30;1,78;bal;2018-06-30;15000000
+935;17;Andrija Zivkovic;jobb szélső;1996-07-11;1,69;bal;2021-06-30;7000000
+936;10;Jonas;hátravont ék;1984-04-01;1,82;jobb;2019-06-30;7000000
+937;9;Raúl Jiménez;középcsatár;1991-05-05;1,9;jobb;2020-06-30;12000000
+938;14;Haris Seferovic;középcsatár;1992-02-22;1,85;bal;2022-06-30;3000000
+939;1;Rui Patrício;kapus;1988-02-15;1,9;bal;2022-06-30;16000000
+940;82;Pedro Silva;kapus;1997-02-13;1,89;jobb;2022-06-30;650000
+941;18;Romain Salin;kapus;1984-07-29;1,89;bal;2019-06-30;500000
+942;4;Sebastián Coates;középhátvéd;1990-10-07;1,96;jobb;2022-06-30;7000000
+943;6;André Pinto;középhátvéd;1989-10-05;1,94;jobb;2021-06-30;3000000
+944;22;Jérémy Mathieu;középhátvéd;1983-10-29;1,89;bal;2019-06-30;3000000
+945;19;Douglas;középhátvéd;1988-01-12;1,92;jobb;2019-06-30;1000000
+946;55;Tobias Figueiredo;középhátvéd;1994-02-02;1,88;jobb;2021-06-30;1000000
+947;5;Fábio Coentrao;balhátvéd;1988-03-11;1,79;bal;2018-06-30;5000000
+948;3;Jonathan Silva;balhátvéd;1994-06-29;1,78;bal;2022-06-30;3500000
+949;92;Cristiano Piccini;jobbhátvéd;1992-09-26;1,89;jobb;2022-06-30;3000000
+950;13;Stefan Ristovski;jobbhátvéd;1992-02-12;1,8;jobb;2018-06-30;2500000
+951;14;William Carvalho;védekező középpályás;1992-04-07;1,87;jobb;2020-06-30;25000000
+952;66;Joao Palhinha;védekező középpályás;1995-07-09;1,9;jobb;2021-06-30;2000000
+953;25;Radosav Petrovic;védekező középpályás;1989-03-08;1,93;jobb;2020-06-30;1500000
+954;8;Bruno Fernandes;középső középpályás;1994-09-08;1,79;jobb;2022-06-30;7500000
+955;16;Rodrigo Battaglia;középső középpályás;1991-07-12;1,87;jobb;2022-06-30;3000000
+956;21;Mattheus;támadó középpályás;1994-07-07;1,82;bal;2022-06-30;1000000
+957;9;Marcos Acuna;bal szélső;1991-10-28;1,72;bal;2021-06-30;7000000
+958;20;Bryan Ruíz;bal szélső;1985-08-18;1,88;bal;2018-06-30;5000000
+959;11;Bruno César;bal szélső;1988-11-03;1,78;bal;2020-06-30;4500000
+960;77;Gelson Martins;jobb szélső;1995-05-11;1,73;jobb;2022-06-30;20000000
+961;45;Iuri Medeiros;jobb szélső;1994-07-10;1,74;bal;2022-06-30;5000000
+962;10;Alan Ruiz;hátravont ék;1993-08-19;1,83;bal;2020-06-30;7000000
+963;17;Daniel Podence;hátravont ék;1995-10-21;1,65;jobb;2021-06-30;2500000
+964;57;Gelson Dala;hátravont ék;1996-07-13;1,75;jobb;2019-06-30;650000
+965;28;Bas Dost;középcsatár;1989-05-31;1,96;jobb;2020-06-30;16000000
+966;88;Seydou Doumbia;középcsatár;1987-12-31;1,79;kétlábas;2020-06-30;5000000
+967;28;Marafona;kapus;1987-05-08;1,9;jobb;2019-06-30;2500000
+968;1;Matheus;kapus;1992-07-19;1,9;jobb;2019-06-30;1500000
+969;25;André Moreira;kapus;1995-12-02;1,94;jobb;2018-06-30;1000000
+970;12;Tiago Sá;kapus;1995-01-11;1,85;jobb;2018-06-30;400000
+971;34;Raúl Silva;középhátvéd;1989-11-04;1,87;jobb;2022-06-30;1750000
+972;36;Bruno Viana;középhátvéd;1995-02-05;1,87;jobb;2018-06-30;1750000
+973;24;Ricardo Ferreira;középhátvéd;1992-11-25;1,9;jobb;2019-06-30;1500000
+974;3;Lazar Rosic;középhátvéd;1993-06-29;1,9;jobb;2021-06-30;1250000
+975;4;Jefferson;balhátvéd;1988-07-05;1,76;bal;2020-06-30;3000000
+976;5;Nuno Sequeira;balhátvéd;1990-08-19;1,84;bal;2021-06-30;1000000
+977;87;Marcelo Goiano;jobbhátvéd;1987-10-13;1,76;jobb;2018-06-30;2000000
+978;47;Ricardo Esgaio;jobbhátvéd;1993-05-16;1,73;jobb;2022-06-30;1500000
+979;11;Danilo;védekező középpályás;1996-02-28;1,82;bal;2019-06-30;4500000
+980;35;Nikola Vukcevic;védekező középpályás;1991-12-13;1,84;jobb;2020-06-30;2500000
+981;14;Rafael Assis;védekező középpályás;1990-10-31;1,7;kétlábas;2021-06-30;1500000
+982;63;Mauro;védekező középpályás;1990-10-31;1,78;jobb;2018-06-30;1500000
+983;27;Fransérgio;középső középpályás;1990-10-18;1,87;jobb;2022-06-30;2000000
+984;8;Marko Bakic;középső középpályás;1993-11-01;1,85;jobb;2021-06-30;1250000
+985;15;André Horta;támadó középpályás;1996-11-07;1,75;jobb;2018-06-30;2000000
+986;7;Wilson Eduardo;bal szélső;1990-07-08;1,79;jobb;2020-06-30;3500000
+987;26;Fábio Martins;bal szélső;1993-07-24;1,78;jobb;2022-06-30;1750000
+988;23;Joao Teixeira;bal szélső;1993-01-18;1,77;jobb;2018-06-30;1000000
+989;10;Xadas;jobb szélső;1997-12-02;1,79;bal;2022-06-30;1250000
+990;16;Robert Muric;jobb szélső;1996-03-12;1,8;bal;2022-06-30;700000
+991;33;Erick;jobb szélső;1997-12-10;1,73;bal;2022-06-30;500000
+992;21;Ricardo Horta;hátravont ék;1994-09-15;1,73;jobb;2022-06-30;1750000
+993;20;Paulinho;hátravont ék;1992-11-09;1,88;bal;2021-06-30;700000
+994;9;Ahmed Hassan;középcsatár;1993-03-05;1,91;jobb;2020-06-30;3000000
+995;99;Dyego Sousa;középcsatár;1989-09-14;1,9;jobb;2021-06-30;1000000
+996;56;Miguel Silva;kapus;1995-04-07;1,89;jobb;2022-06-30;1500000
+997;1;Douglas Jesus;kapus;1983-03-09;1,88;jobb;2019-06-30;400000
+998;2;Pedro Henrique Pereira da Silva;középhátvéd;1992-12-18;1,9;bal;2018-06-30;2500000
+999;33;Jubal;középhátvéd;1993-08-29;1,9;jobb;2018-06-30;1000000
+1000;35;Dénis Duarte;középhátvéd;1994-05-04;1,9;jobb;2022-06-30;650000
+1001;4;Marcos Valente;középhátvéd;1994-02-04;1,96;jobb;2020-06-30;375000
+1002;6;Moreno;középhátvéd;1981-08-19;1,88;jobb;2018-06-30;100000
+1003;53;Konan;balhátvéd;1995-12-27;1,76;bal;2021-06-30;1500000
+1004;23;Joao Vigário;balhátvéd;1995-11-20;1,8;bal;2019-06-30;350000
+1005;20;Joao Aurélio;jobbhátvéd;1988-08-17;1,82;jobb;2018-06-30;1750000
+1006;15;Víctor García;jobbhátvéd;1994-06-11;1,78;jobb;2021-06-30;1000000
+1007;17;Falaye Sacko;jobbhátvéd;1995-05-01;1,8;jobb;2018-06-30;400000
+1008;93;Guillermo Celis;védekező középpályás;1993-05-08;1,78;jobb;2021-06-30;2000000
+1009;25;Alhassan Wakaso;védekező középpályás;1992-01-07;1,8;jobb;2020-06-30;1750000
+1010;5;Rafael Miranda;védekező középpályás;1984-08-11;1,79;jobb;2018-06-30;500000
+1011;7;Chico Ramos;középső középpályás;1995-04-10;1,81;jobb;2018-06-30;1000000
+1012;16;Paolo Hurtado;támadó középpályás;1990-07-27;1,76;jobb;2021-06-30;2500000
+1013;80;Kiko;támadó középpályás;1997-02-27;1,8;bal;2022-06-30;550000
+1014;11;Raphinha;bal szélső;1996-12-14;1,76;bal;2021-06-30;2000000
+1015;10;Héldon;bal szélső;1988-11-14;1,74;jobb;2018-06-30;1000000
+1016;71;Fábio Sturgeon;jobb szélső;1994-02-04;1,83;kétlábas;2020-06-30;2000000
+1017;22;Hélder Ferreira;jobb szélső;1997-04-05;1,79;bal;2022-06-30;600000
+1018;45;Xande Silva;jobb szélső;1997-03-16;1,77;jobb;2021-06-30;500000
+1019;19;Sebastián Rincón;középcsatár;1994-01-14;1,85;jobb;2021-06-30;2000000
+1020;49;Junior Tallo;középcsatár;1992-12-21;1,85;jobb;2020-06-30;1000000
+1021;91;David Texeira;középcsatár;1991-02-27;1,81;jobb;2018-06-30;1000000
+1022;26;Óscar Estupinán;középcsatár;1996-12-29;1,82;bal;2021-06-30;800000
+1023;99;Rafael Martins;középcsatár;1989-03-17;1,77;jobb;2020-06-30;800000
+1024;99;Andrey Lunev;kapus;1991-11-13;1,89;jobb;2021-06-30;5000000
+1025;1;Yuri Lodygin;kapus;1990-05-26;1,87;jobb;2019-06-30;3000000
+1026;41;Mikhail Kerzhakov;kapus;1987-01-28;1,91;jobb;2019-06-30;1000000
+1027;30;Emanuel Mammana;középhátvéd;1996-02-10;1,83;jobb;2022-06-30;8000000
+1028;23;Miha Mevlja;középhátvéd;1990-06-12;1,9;jobb;2021-06-30;5000000
+1029;60;Branislav Ivanovic;középhátvéd;1984-02-22;1,85;jobb;2019-06-30;5000000
+1030;25;Ivan Novoseltsev;középhátvéd;1991-08-25;1,9;jobb;2021-06-30;2000000
+1031;4;Domenico Criscito;balhátvéd;1986-12-30;1,83;bal;2018-06-30;5000000
+1032;19;Igor Smolnikov;jobbhátvéd;1988-08-08;1,78;jobb;2020-06-30;8000000
+1033;3;Denis Terentjev;jobbhátvéd;1992-08-13;1,8;jobb;2020-06-30;2000000
+1034;2;Aleksandr Anyukov;jobbhátvéd;1982-09-28;1,78;jobb;2018-06-30;300000
+1035;5;Leandro Paredes;védekező középpályás;1994-06-29;1,82;jobb;2021-06-30;18000000
+1036;8;Matías Kranevitter;védekező középpályás;1993-05-21;1,79;jobb;2021-06-30;8000000
+1037;14;Daler Kuzyaev;védekező középpályás;1993-01-15;1,8;jobb;2020-06-30;4000000
+1038;17;Oleg Shatov;középső középpályás;1990-07-29;1,73;jobb;2020-06-30;10000000
+1039;16;Christian Noboa;középső középpályás;1985-04-09;1,83;jobb;2020-06-30;3000000
+1040;20;Viktor Faizulin;középső középpályás;1986-04-22;1,76;jobb;2018-06-30;600000
+1041;18;Yuri Zhirkov;baloldali középpályás;1983-08-20;1,78;bal;2018-06-30;1500000
+1042;21;Aleksandr Erokhin;támadó középpályás;1989-10-13;1,95;jobb;2020-06-30;5000000
+1043;10;Emiliano Rigoni;jobb szélső;1993-02-04;1,8;kétlábas;2021-06-30;7000000
+1044;11;Sebastián Driussi;középcsatár;1996-02-09;1,79;kétlábas;2021-06-30;12000000
+1045;22;Artem Dzyuba;középcsatár;1988-08-22;1,96;jobb;2020-06-30;8000000
+1046;9;Aleksandr Kokorin;középcsatár;1991-03-19;1,83;jobb;2019-06-30;7500000
+1047;7;Dmitri Poloz;középcsatár;1991-07-12;1,83;jobb;2020-06-30;7000000
+1048;57;Aleksandr Selikhov;kapus;1994-04-07;1,9;jobb;2021-06-30;3500000
+1049;32;Artem Rebrov;kapus;1984-03-04;1,93;jobb;2020-06-30;1500000
+1050;14;Giorgi Jikia;középhátvéd;1993-11-21;1,88;bal;2021-06-30;3500000
+1051;16;Salvatore Bocchetti;középhátvéd;1986-11-30;1,86;bal;2020-06-30;3000000
+1052;29;Ilya Kutepov;középhátvéd;1993-07-29;1,92;kétlábas;2021-06-30;3000000
+1053;5;Serdar Tasci;középhátvéd;1987-04-24;1,86;jobb;2018-06-30;2000000
+1054;17;Georgi Tigiev;balhátvéd;1995-05-26;1,76;jobb;2021-06-30;1300000
+1055;3;Marko Petkovic;jobbhátvéd;1992-09-03;1,85;jobb;2019-06-30;1500000
+1056;38;Andrey Eshchenko;jobbhátvéd;1984-02-09;1,7;jobb;2018-06-30;600000
+1057;11;Fernando;védekező középpályás;1992-03-03;1,75;jobb;2021-06-30;14000000
+1058;40;Artem Timofeev;védekező középpályás;1994-01-12;1,87;jobb;2020-06-30;400000
+1059;50;Mario Pasalic;középső középpályás;1995-02-09;1,89;jobb;2018-06-30;8000000
+1060;8;Denis Glushakov;középső középpályás;1987-01-27;1,82;kétlábas;2020-06-30;7000000
+1061;47;Roman Zobnin;középső középpályás;1994-02-11;1,84;jobb;2021-06-30;6000000
+1062;19;Aleksandr Samedov;jobboldali középpályás;1984-07-19;1,78;jobb;2019-06-30;2000000
+1063;23;Dmitri Kombarov;baloldali középpályás;1987-01-22;1,82;bal;2020-06-30;3500000
+1064;71;Ivelin Popov;támadó középpályás;1987-10-26;1,82;jobb;2019-06-30;4000000
+1065;7;Jano Ananidze;támadó középpályás;1992-10-10;1,72;jobb;2021-06-30;3000000
+1066;99;Pedro Rocha;bal szélső;1994-10-01;1,78;jobb;2021-06-30;6000000
+1067;25;Lorenzo Melgarejo;bal szélső;1990-08-10;1,78;bal;2020-06-30;3000000
+1068;10;Quincy Promes;jobb szélső;1992-01-04;1,74;kétlábas;2021-06-30;20000000
+1069;18;Zelimkhan Bakaev;jobb szélső;1996-07-01;1,79;bal;2021-06-30;400000
+1070;9;Zé Luís;középcsatár;1991-01-24;1,84;bal;2021-06-30;5000000
+1071;12;Luiz Adriano;középcsatár;1987-04-12;1,82;jobb;2020-06-30;4500000
+1072;35;Igor Akinfeev;kapus;1986-04-08;1,86;jobb;2019-06-30;11000000
+1073;1;Ilya Pomazun;kapus;1996-08-16;1,89;jobb;2019-06-30;300000
+1074;5;Viktor Vasin;középhátvéd;1988-10-06;1,92;jobb;2019-06-30;2000000
+1075;24;Vasili Berezutski;középhátvéd;1982-06-20;1,89;jobb;2018-06-30;600000
+1076;6;Aleksey Berezutski;középhátvéd;1982-06-20;1,9;kétlábas;2018-06-30;300000
+1077;4;Sergey Ignashevich;középhátvéd;1979-07-14;1,86;jobb;2018-06-30;50000
+1078;42;Georgi Schennikov;balhátvéd;1991-04-27;1,8;bal;2017-12-31;4000000
+1079;2;Mário Fernandes;jobbhátvéd;1990-09-19;1,86;jobb;2022-06-30;16000000
+1080;14;Kirill Nababkin;jobbhátvéd;1986-09-08;1,84;kétlábas;2019-06-30;700000
+1081;3;Pontus Wernbloom;védekező középpályás;1986-06-25;1,86;jobb;2018-06-30;8000000
+1082;10;Alan Dzagoev;középső középpályás;1990-06-17;1,79;jobb;2019-06-30;13000000
+1083;17;Aleksandr Golovin;középső középpályás;1996-05-30;1,8;jobb;2021-06-30;8000000
+1084;66;Bibras Natcho;középső középpályás;1988-02-18;1,76;jobb;2018-06-30;6000000
+1085;72;Astemir Gordyushenko;középső középpályás;1997-03-30;1,78;jobb;2020-06-30;300000
+1086;8;Georgi Milanov;támadó középpályás;1992-02-19;1,84;bal;2018-06-30;3000000
+1087;89;Konstantin Kuchaev;támadó középpályás;1998-03-18;1,78;jobb;2020-06-30;250000
+1088;11;Vitinho;bal szélső;1993-10-09;1,8;kétlábas;2020-06-30;6500000
+1089;31;Aleksandr Makarov;bal szélső;1996-04-24;1,77;jobb;2019-06-30;300000
+1090;63;Fedor Chalov;középcsatár;1998-04-10;1,8;jobb;2020-06-30;1200000
+1091;99;Aaron Olanare;középcsatár;1994-06-04;1,89;bal;2021-06-30;1000000
+1092;75;Timur Zhamaletdinov;középcsatár;1997-05-21;1,77;jobb;2020-06-30;700000
+1093;1;Stanislav Kritsyuk;kapus;1990-12-01;1,92;jobb;2020-06-30;5000000
+1094;88;Andrey Sinitsyn;kapus;1988-06-23;1,96;jobb;2017-06-30;1000000
+1095;6;Andreas Granqvist;középhátvéd;1985-04-16;1,92;jobb;2018-06-30;5000000
+1096;4;Aleksandr Martynovich;középhátvéd;1987-08-26;1,92;jobb;2018-06-30;2500000
+1097;90;Stefan Strandberg;középhátvéd;1990-07-25;1,89;jobb;2019-06-30;1500000
+1098;26;Aleksey Gritsaenko;középhátvéd;1995-05-25;1,86;jobb;2021-06-30;300000
+1099;98;Sergey Petrov;balhátvéd;1991-01-02;1,75;jobb;2019-06-30;2800000
+1100;12;Cristian Ramírez;balhátvéd;1994-08-12;1,73;bal;2021-06-30;2500000
+1101;27;Mihailo Ristic;balhátvéd;1995-10-31;1,83;bal;2022-06-30;2000000
+1102;55;Renat Yanbaev;balhátvéd;1984-04-07;1,78;jobb;2019-06-30;500000
+1103;30;Roman Shishkin;jobbhátvéd;1987-01-27;1,77;jobb;2020-06-30;2000000
+1104;77;Charles Kaboré;védekező középpályás;1988-02-09;1,84;jobb;2019-06-30;6500000
+1105;17;Pavel Mamaev;középső középpályás;1988-09-17;1,8;jobb;2019-12-31;7000000
+1106;8;Yuri Gazinskiy;középső középpályás;1989-07-20;1,84;jobb;2021-06-30;4500000
+1107;15;Ilya Zhigulev;középső középpályás;1996-02-01;1,75;jobb;2021-12-31;1000000
+1108;16;Viktor Claesson;támadó középpályás;1992-01-02;1,83;jobb;2020-06-30;4000000
+1109;33;Mauricio Pereyra;támadó középpályás;1990-03-15;1,7;jobb;2019-06-30;3500000
+1110;11;Vyacheslav Podberezkin;támadó középpályás;1992-06-21;1,87;jobb;2020-06-30;2500000
+1111;70;Tornike Okriashvili;támadó középpályás;1992-02-12;1,81;kétlábas;2020-06-30;1500000
+1112;7;Wanderson;bal szélső;1994-10-07;1,75;jobb;2022-06-30;4000000
+1113;22;Joaozinho;bal szélső;1988-12-25;1,65;bal;2018-06-30;3500000
+1114;9;Andrei Ivan;jobb szélső;1997-01-04;1,89;jobb;2022-06-30;2000000
+1115;21;Ricardo Laborde;jobb szélső;1988-02-16;1,74;jobb;2018-06-30;2000000
+1116;93;Magomed-Shapi Suleymanov;jobb szélső;1999-12-16;1,7;bal;2021-06-30;500000
+1117;10;Fedor Smolov;középcsatár;1990-02-09;1,87;jobb;2019-06-30;12000000
+1118;85;Ivan Ignatjev;középcsatár;1999-01-06;1,78;jobb;2021-06-30;400000
+1119;1;André Onana;kapus;1996-04-02;1,87;jobb;2021-06-30;8000000
+1120;22;Benjamin van Leer;kapus;1992-04-09;1,87;jobb;2021-06-30;1500000
+1121;12;Konstantinos Lamprou;kapus;1991-09-18;1,76;bal;2018-06-30;1250000
+1122;31;Norbert Alblas;kapus;1994-12-12;1,86;jobb;2018-06-30;100000
+1123;4;Matthijs de Ligt;középhátvéd;1999-08-12;1,88;jobb;2021-06-30;5000000
+1124;5;Maximilian Wöber;középhátvéd;1998-02-04;1,89;bal;2021-06-30;4000000
+1125;26;Nick Viergever;középhátvéd;1989-08-03;1,83;bal;2018-06-30;4000000
+1126;8;Daley Sinkgraven;balhátvéd;1995-07-04;1,79;bal;2019-06-30;4000000
+1127;35;Mitchell Dijks;balhátvéd;1993-02-09;1,94;bal;2018-06-30;2000000
+1128;3;Joël Veltman;jobbhátvéd;1992-01-15;1,84;jobb;2020-06-30;7000000
+1129;28;Luis Manuel Orejuela;jobbhátvéd;1995-08-20;1,8;jobb;2022-06-30;1500000
+1130;42;Deyovaisio Zeefuik;jobbhátvéd;1998-03-11;1,77;jobb;2019-06-30;300000
+1131;20;Lasse Schöne;védekező középpályás;1986-05-27;1,77;jobb;2019-06-30;3500000
+1132;15;Carel Eiting;védekező középpályás;1998-02-11;1,79;bal;2022-06-30;300000
+1133;6;Donny van de Beek;középső középpályás;1997-04-18;1,83;jobb;2020-06-30;5500000
+1134;21;Frenkie de Jong;középső középpályás;1997-05-12;1,8;jobb;2019-06-30;3500000
+1135;34;Abdelhak Nouri;középső középpályás;1997-04-02;1,7;jobb;2020-06-30;2500000
+1136;10;Hakim Ziyech;támadó középpályás;1993-03-19;1,8;bal;2021-06-30;15000000
+1137;23;Siem de Jong;támadó középpályás;1989-01-28;1,85;jobb;2020-06-30;4000000
+1138;11;Amin Younes;bal szélső;1993-08-06;1,68;kétlábas;2018-06-30;7000000
+1139;18;Dennis Johnsen;bal szélső;1998-02-17;1,85;jobb;2021-06-30;1000000
+1140;7;David Neres;jobb szélső;1997-03-03;1,75;bal;2021-06-30;9000000
+1141;45;Justin Kluivert;jobb szélső;1999-05-05;1,71;kétlábas;2019-06-30;3000000
+1142;17;Vaclav Cerny;jobb szélső;1997-10-17;1,79;bal;2020-06-30;2000000
+1143;25;Kasper Dolberg;középcsatár;1997-10-06;1,87;jobb;2021-06-30;14000000
+1144;19;Mateo Cassierra;középcsatár;1997-04-13;1,84;jobb;2021-06-30;3000000
+1145;9;Klaas-Jan Huntelaar;középcsatár;1983-08-12;1,86;jobb;2018-06-30;2000000
+1146;1;Jeroen Zoet;kapus;1991-01-06;1,89;jobb;2019-06-30;8500000
+1147;13;Eloy Room;kapus;1989-02-06;1,9;jobb;2019-06-30;4000000
+1148;21;Luuk Koopmans;kapus;1993-11-18;1,9;jobb;2018-06-30;200000
+1149;31;Yanick van Osch;kapus;1997-03-24;1,83;jobb;2018-06-30;200000
+1150;3;Derrick Luckassen;középhátvéd;1995-07-03;1,86;jobb;2022-06-30;4500000
+1151;2;Nicolas Isimat-Mirin;középhátvéd;1991-11-15;1,87;jobb;2020-06-30;4000000
+1152;5;Daniel Schwaab;középhátvéd;1988-08-23;1,86;jobb;2019-06-30;2000000
+1153;4;Santiago Arias;jobbhátvéd;1992-01-13;1,77;jobb;2019-06-30;8000000
+1154;20;Joshua Brenet;jobbhátvéd;1994-03-20;1,81;jobb;2020-06-30;4000000
+1155;8;Jorrit Hendrix;védekező középpályás;1995-02-06;1,81;bal;2020-06-30;5000000
+1156;10;Marco van Ginkel;középső középpályás;1992-12-01;1,86;jobb;2018-06-30;7500000
+1157;32;Kenneth Paal;középső középpályás;1997-06-24;1,74;bal;2020-06-30;600000
+1158;16;Dante Rigo;középső középpályás;1998-12-11;1,8;jobb;2019-06-30;400000
+1159;18;Pablo Rosario;középső középpályás;1997-01-07;1,88;jobb;2020-06-30;400000
+1160;23;Bart Ramselaar;támadó középpályás;1996-06-29;1,78;jobb;2021-06-30;7000000
+1161;25;Adam Maher;támadó középpályás;1993-07-20;1,74;jobb;2018-06-30;3000000
+1162;24;Ramon-Pascal Lundqvist;támadó középpályás;1997-05-10;1,74;jobb;2019-06-30;400000
+1163;11;Hirving Lozano;bal szélső;1995-07-30;1,75;jobb;2023-06-30;15000000
+1164;7;Gastón Pereiro;jobb szélső;1995-06-11;1,88;bal;2020-06-30;10000000
+1165;17;Steven Bergwijn;jobb szélső;1997-10-08;1,78;jobb;2021-06-30;4000000
+1166;47;Mauro Júnior;jobb szélső;1999-05-06;1,71;bal;2022-06-30;750000
+1167;29;Albert Gudmundsson;jobb szélső;1997-06-15;1,77;jobb;2018-06-30;700000
+1168;9;Luuk de Jong;középcsatár;1990-08-27;1,88;jobb;2020-06-30;7000000
+1169;19;Jürgen Locadia;középcsatár;1993-11-07;1,85;jobb;2020-06-30;7000000
+1170;14;Sam Lammers;középcsatár;1997-04-30;1,89;kétlábas;2021-06-30;1500000
+1171;1;Kenneth Vermeer;kapus;1986-01-10;1,82;jobb;2020-06-30;5000000
+1172;25;Brad Jones;kapus;1982-03-19;1,94;bal;2019-06-30;2000000
+1173;22;Justin Bijlow;kapus;1998-01-22;1,88;jobb;2021-06-30;400000
+1174;30;Ramón ten Hove;kapus;1998-03-03;1,93;jobb;2019-06-30;100000
+1175;33;Eric Botteghin;középhátvéd;1987-08-31;1,93;jobb;2019-06-30;7500000
+1176;4;Jeremiah St, Juste;középhátvéd;1996-10-19;1,83;jobb;2021-06-30;5000000
+1177;6;Jan-Arie van der Heijden;középhátvéd;1988-03-03;1,86;bal;2020-06-30;5000000
+1178;3;Sven van Beek;középhátvéd;1994-07-28;1,89;jobb;2019-06-30;4500000
+1179;41;Lutsharel Geertruida;középhátvéd;2000-07-18;1,8;jobb;2020-06-30;250000
+1180;24;Mats Knoester;középhátvéd;1998-11-19;1,84;bal;2020-06-30;100000
+1181;5;Ridgeciano Haps;balhátvéd;1993-06-12;1,75;bal;2022-06-30;6000000
+1182;18;Miquel Nelom;balhátvéd;1990-09-22;1,75;bal;2018-06-30;1000000
+1183;35;Tyrell Malacia;balhátvéd;1999-08-17;1,76;bal;2019-06-30;200000
+1184;2;Bart Nieuwkoop;jobbhátvéd;1996-03-07;1,81;jobb;2020-06-30;1500000
+1185;17;Kevin Diks;jobbhátvéd;1996-10-06;1,82;jobb;2018-06-30;1500000
+1186;10;Tonny Vilhena;középső középpályás;1995-01-03;1,75;bal;2020-06-30;9000000
+1187;8;Karim El Ahmadi;középső középpályás;1985-01-27;1,79;jobb;2019-06-30;4000000
+1188;21;Sofyan Amrabat;középső középpályás;1996-08-21;1,75;jobb;2021-06-30;4000000
+1189;20;Renato Tapia;középső középpályás;1995-07-28;1,85;jobb;2020-06-30;3000000
+1190;28;Jens Toornstra;támadó középpályás;1989-04-04;1,77;jobb;2021-06-30;7500000
+1191;36;Emil Hansson;támadó középpályás;1998-06-15;1,72;jobb;2020-06-30;500000
+1192;11;Sam Larsson;bal szélső;1993-04-10;1,8;jobb;2021-06-30;7000000
+1193;7;Jean-Paul Boëtius;bal szélső;1994-03-22;1,78;jobb;2020-06-30;3500000
+1194;39;Cheick Toure;bal szélső;2001-02-07;1,79;jobb;2020-06-30;400000
+1195;19;Steven Berghuis;jobb szélső;1991-12-19;1,82;bal;2021-06-30;6500000
+1196;14;Bilal Basacikoglu;jobb szélső;1995-03-26;1,73;jobb;2020-06-30;2000000
+1197;9;Nicolai Jörgensen;középcsatár;1991-01-15;1,9;jobb;2021-06-30;13000000
+1198;29;Michiel Kramer;középcsatár;1988-12-03;1,96;jobb;2018-06-30;2000000
+1199;34;Dylan Vente;középcsatár;1999-05-09;1,84;jobb;2019-06-30;350000
+1200;1;Matz Sels;kapus;1992-02-26;1,88;jobb;2018-06-30;5000000
+1201;23;Frank Boeckx;kapus;1986-09-27;1,83;jobb;2020-06-30;1000000
+1202;30;Boy de Jong;kapus;1994-04-10;1,82;jobb;2018-06-30;100000
+1203;4;Kara;középhátvéd;1989-11-11;1,92;jobb;2020-06-30;7000000
+1204;5;Uros Spajic;középhátvéd;1993-02-13;1,88;jobb;2021-06-30;4500000
+1205;2;Josué Sá;középhátvéd;1992-06-17;1,87;jobb;2021-06-30;2500000
+1206;44;Hannes Delcroix;középhátvéd;1999-02-28;1,88;bal;2020-06-30;150000
+1207;3;Olivier Deschacht;középhátvéd;1981-02-16;1,87;bal;2018-06-30;100000
+1208;37;Ivan Obradovic;balhátvéd;1988-07-25;1,81;bal;2019-06-30;3000000
+1209;7;Andy Nájar;jobbhátvéd;1993-03-16;1,71;jobb;2020-06-30;5000000
+1210;12;Dennis Appiah;jobbhátvéd;1992-06-09;1,79;jobb;2021-06-30;3000000
+1211;41;Emmanuel Sowah Adjei;jobbhátvéd;1998-01-16;1,82;jobb;2019-06-30;600000
+1212;32;Leander Dendoncker;védekező középpályás;1995-04-15;1,88;jobb;2021-06-30;17000000
+1213;20;Sven Kums;védekező középpályás;1988-02-26;1,76;jobb;2022-06-30;5000000
+1214;25;Adrien Trebel;középső középpályás;1991-03-03;1,74;bal;2021-06-30;5000000
+1215;8;Pieter Gerkens;középső középpályás;1995-08-13;1,8;jobb;2021-06-30;2000000
+1216;94;Sofiane Hanni;támadó középpályás;1990-12-29;1,78;jobb;2022-06-30;7000000
+1217;10;Nicolae Stanciu;támadó középpályás;1993-05-07;1,7;jobb;2021-06-30;5500000
+1218;9;Henry Onyekuru;bal szélső;1997-06-05;1,75;kétlábas;2018-06-30;7000000
+1219;11;Alexandru Chipciu;jobb szélső;1989-05-18;1,76;jobb;2020-06-30;3000000
+1220;17;Massimo Bruno;jobb szélső;1993-09-17;1,78;jobb;2018-06-30;2000000
+1221;91;Lukasz Teodorczyk;középcsatár;1991-06-03;1,85;jobb;2020-06-30;10000000
+1222;36;Robert Beric;középcsatár;1991-06-17;1,88;kétlábas;2018-06-30;4500000
+1223;99;Hamdi Harbaoui;középcsatár;1985-01-05;1,86;jobb;2018-06-30;900000
+1224;18;Guillaume Hubert;kapus;1994-01-11;1,98;jobb;2021-06-30;1200000
+1225;22;Ethan Horvath;kapus;1995-06-09;1,93;jobb;2021-06-30;1000000
+1226;1;Ludovic Butelle;kapus;1983-04-03;1,88;bal;2018-06-30;800000
+1227;41;Jens Teunckens;kapus;1998-01-30;1,86;kétlábas;2019-06-30;200000
+1228;24;Stefano Denswil;középhátvéd;1993-05-07;1,88;bal;2020-06-30;5000000
+1229;5;Benoît Poulain;középhátvéd;1987-07-27;1,88;jobb;2019-06-30;2500000
+1230;35;Saulo Decarli;középhátvéd;1992-02-04;1,88;jobb;2020-06-30;1750000
+1231;55;Erhan Masovic;középhátvéd;1998-11-22;1,87;jobb;2021-06-30;1500000
+1232;44;Brandon Mechele;középhátvéd;1993-01-28;1,88;jobb;2019-06-30;1200000
+1233;16;Germán Mera;középhátvéd;1990-03-05;1,87;bal;2019-06-30;1000000
+1234;28;Laurens De Bock;balhátvéd;1992-11-07;1,79;bal;2020-06-30;3000000
+1235;96;Ahmed Touba;balhátvéd;1998-03-13;1,84;bal;2021-06-30;600000
+1236;21;Dion Cools;jobbhátvéd;1996-06-04;1,84;jobb;2019-06-30;2000000
+1237;13;Helibelton Palacios;jobbhátvéd;1993-06-09;1,77;jobb;2020-06-30;1200000
+1238;6;Jordy Clasie;védekező középpályás;1991-06-27;1,69;jobb;2018-06-30;10000000
+1239;30;Marvelous Nakamba;védekező középpályás;1994-01-19;1,77;bal;2021-06-30;4000000
+1240;40;Jordi Vanlerberghe;védekező középpályás;1996-06-27;1,89;jobb;2021-06-30;1500000
+1241;3;Timmy Simons;védekező középpályás;1976-12-11;1,86;jobb;2018-06-30;100000
+1242;25;Ruud Vormer;középső középpályás;1988-05-11;1,78;jobb;2020-06-30;6000000
+1243;33;Riley McGree;középső középpályás;1998-11-02;1,79;bal;2021-06-30;100000
+1244;20;Hans Vanaken;támadó középpályás;1992-08-24;1,94;kétlábas;2020-06-30;5000000
+1245;17;Anthony Limbombe;bal szélső;1994-07-15;1,77;kétlábas;2020-06-30;2500000
+1246;8;Lior Refaelov;jobb szélső;1986-04-26;1,75;kétlábas;2019-06-30;1500000
+1247;19;Thibault Vlietinck;jobb szélső;1997-08-19;1,78;jobb;2018-06-30;250000
+1248;9;Jelle Vossen;középcsatár;1989-03-22;1,8;jobb;2020-06-30;4500000
+1249;10;Abdoulay Diaby;középcsatár;1991-05-21;1,73;bal;2019-06-30;3500000
+1250;42;Emmanuel Dennis;középcsatár;1997-11-15;1,74;jobb;2021-06-30;3500000
+1251;7;Wesley;középcsatár;1996-11-26;1,91;jobb;2019-06-30;2500000
+1252;91;Lovre Kalinic;kapus;1990-04-03;1,92;jobb;2021-06-30;5000000
+1253;20;Yannick Thoelen;kapus;1990-07-18;1,88;jobb;2018-06-30;500000
+1254;35;Youn Czekanowicz;kapus;2000-08-08;1,87;jobb;2019-06-30;100000
+1255;2;Samuel Gigot;középhátvéd;1993-10-12;1,87;jobb;2021-06-30;3000000
+1256;13;Stefan Mitrovic;középhátvéd;1990-05-22;1,89;kétlábas;2020-06-30;2200000
+1257;5;Noë Dussenne;középhátvéd;1992-04-07;1,91;jobb;2018-06-30;1000000
+1258;22;Dylan Bronn;középhátvéd;1995-06-19;1,85;jobb;2021-06-30;1000000
+1259;11;Noël Naby Soumah;középhátvéd;1994-12-21;1,85;kétlábas;2018-06-30;300000
+1260;38;Siebe Horemans;középhátvéd;1998-06-02;1,86;kétlábas;2020-06-30;250000
+1261;21;Nana Asare;balhátvéd;1986-07-11;1,75;bal;2019-06-30;2200000
+1262;11;Deiver Machado;balhátvéd;1993-09-02;1,72;bal;2021-06-30;1000000
+1263;29;Thibault De Smet;balhátvéd;1998-06-05;1,76;bal;2019-06-30;300000
+1264;32;Thomas Foket;jobbhátvéd;1994-09-25;1,77;jobb;2019-06-30;3500000
+1265;10;Renato Neto;védekező középpályás;1991-09-27;1,84;jobb;2019-06-30;5000000
+1266;44;Anderson Esiti;védekező középpályás;1994-05-24;1,89;jobb;2020-06-30;2500000
+1267;25;Damien Marcq;védekező középpályás;1988-12-08;1,81;jobb;2020-06-30;1700000
+1268;3;Lucas Schoofs;védekező középpályás;1997-01-03;1,86;jobb;2020-06-30;400000
+1269;6;Birger Verstraete;középső középpályás;1994-04-16;1,75;jobb;2020-06-30;1700000
+1270;33;Louis Verstraete;középső középpályás;1999-05-04;1,76;jobb;2020-06-30;800000
+1271;14;Tesfaldet Tekie;középső középpályás;1997-06-04;1,75;jobb;2020-06-30;700000
+1272;24;Nicolas Raskin;középső középpályás;2001-02-23;1,76;jobb;2020-06-30;150000
+1273;15;Kenny Saief;baloldali középpályás;1993-12-17;1,76;kétlábas;2020-06-30;3000000
+1274;23;Franko Andrijasevic;támadó középpályás;1991-06-22;1,89;jobb;2022-06-30;4000000
+1275;19;Brecht Dejaegere;támadó középpályás;1991-05-29;1,74;jobb;2019-06-30;3500000
+1276;77;Danijel Milicevic;támadó középpályás;1986-01-05;1,71;jobb;2019-06-30;2500000
+1277;7;Giorgi Chakvetadze;támadó középpályás;1999-08-29;1,83;jobb;2020-06-30;1200000
+1278;8;Thomas Matton;támadó középpályás;1985-10-24;1,8;jobb;2018-06-30;800000
+1279;27;Moses Simon;bal szélső;1995-07-12;1,68;kétlábas;2019-06-30;4500000
+1280;28;Aboubakary Koita;bal szélső;1998-09-20;1,75;jobb;2019-06-30;100000
+1281;18;Samuel Kalu;jobb szélső;1997-08-26;1,76;jobb;2020-06-30;3000000
+1282;31;Yuya Kubo;középcsatár;1993-12-24;1,78;jobb;2020-06-30;5000000
+1283;9;Mamadou Sylla;középcsatár;1994-03-20;1,84;jobb;2021-06-30;3000000
+1284;17;Roman Yaremchuk;középcsatár;1995-11-27;1,91;jobb;2021-06-30;1500000
+1285;11;Darko Bjedov;középcsatár;1989-03-28;1,91;jobb;2019-06-30;400000
+1286;30;Nordin Jackers;kapus;1997-09-05;1,87;jobb;2019-06-30;450000
+1287;11;László Köteles;kapus;1984-09-01;1,85;jobb;2019-06-30;400000
+1288;1;Danny Vukovic;kapus;1985-03-27;1,88;jobb;2019-06-30;400000
+1289;40;Gaëtan Coucke;kapus;1998-12-03;1,87;jobb;2019-06-30;100000
+1290;15;Omar Colley;középhátvéd;1992-10-24;1,92;bal;2019-06-30;5000000
+1291;2;Jakub Brabec;középhátvéd;1992-08-06;1,86;jobb;2020-06-30;2500000
+1292;6;Sébastien Dewaest;középhátvéd;1991-05-27;1,88;jobb;2020-06-30;2500000
+1293;45;Joseph Aidoo;középhátvéd;1995-09-29;1,84;jobb;2020-06-30;1000000
+1294;4;Dries Wouters;középhátvéd;1997-01-28;1,89;bal;2018-06-30;400000
+1295;21;Jere Uronen;balhátvéd;1994-07-13;1,77;bal;2018-06-30;1200000
+1296;3;Bojan Nastic;balhátvéd;1994-07-06;1,82;bal;2018-06-30;800000
+1297;5;Amine Khammas;balhátvéd;1999-04-06;1,72;bal;2020-06-30;400000
+1298;27;Clinton Mata;jobbhátvéd;1992-11-07;1,8;jobb;2018-06-30;3000000
+1299;31;Joakim Maehle;jobbhátvéd;1997-05-20;1,9;jobb;2020-06-30;1000000
+1300;25;Sander Berge;védekező középpályás;1998-02-14;1,93;jobb;2021-06-30;6500000
+1301;33;Pierre Desiré Zebli;védekező középpályás;1997-12-06;1,8;jobb;2021-06-30;2700000
+1302;11;Yoni Buyens;védekező középpályás;1988-03-10;1,84;jobb;2018-06-30;500000
+1303;23;Rubin Seigers;védekező középpályás;1998-01-11;1,85;jobb;2018-06-30;200000
+1304;18;Ruslan Malinovsky;középső középpályás;1993-05-04;1,81;bal;2021-06-30;4000000
+1305;28;Bryan Heynen;középső középpályás;1997-02-06;1,81;bal;2019-06-30;1700000
+1306;29;Benson Manuel;jobboldali középpályás;1997-03-28;1,69;bal;2021-06-30;900000
+1307;24;Alejandro Pozuelo;támadó középpályás;1991-09-20;1,72;jobb;2021-06-30;8000000
+1308;20;Paolo Sabak;támadó középpályás;1999-02-10;1,76;jobb;2018-06-30;350000
+1309;14;Leandro Trossard;bal szélső;1994-12-04;1,72;jobb;2020-06-30;4000000
+1310;17;Holly Tshimanga;bal szélső;1997-04-25;1,73;jobb;2018-06-30;150000
+1311;16;Dante Vanzeir;jobb szélső;1998-04-16;1,75;jobb;2021-06-30;250000
+1312;19;Thomas Buffel;jobb szélső;1981-02-19;1,75;kétlábas;2018-06-30;250000
+1313;8;Edon Zhegrova;jobb szélső;1999-03-31;1,74;bal;2020-06-30;150000
+1314;7;Nikolaos Karelis;hátravont ék;1992-02-24;1,73;bal;2019-06-30;4500000
+1315;22;Siebe Schrijvers;hátravont ék;1996-07-18;1,78;jobb;2019-06-30;3500000
+1316;9;Marcus Ingvartsen;középcsatár;1996-01-04;1,87;bal;2021-06-30;3500000
+1317;10;Mbwana Samatta;középcsatár;1992-12-13;1,8;kétlábas;2020-06-30;3000000
+1318;8;Guillermo Ochoa;kapus;1985-07-13;1,83;jobb;2019-06-30;3000000
+1319;1;Jean-François Gillet;kapus;1979-05-31;1,81;jobb;2019-06-30;200000
+1320;16;Arnaud Bodart;kapus;1998-03-11;1,84;jobb;2019-06-30;200000
+1321;13;Alexander Scholz;középhátvéd;1992-10-24;1,89;jobb;2019-06-30;3000000
+1322;34;Konstantinos Laifis;középhátvéd;1993-05-19;1,86;bal;2018-06-30;3000000
+1323;24;Corentin Fiore;középhátvéd;1995-03-24;1,83;bal;2018-06-30;1000000
+1324;15;Sébastien Pocognoli;balhátvéd;1987-08-01;1,81;bal;2019-06-30;1000000
+1325;27;Filip Mladenovic;balhátvéd;1991-08-15;1,81;bal;2021-06-30;900000
+1326;21;Collins Fai;jobbhátvéd;1992-08-13;1,67;jobb;2020-06-30;1300000
+1327;29;Luis Pedro Cavanda;jobbhátvéd;1991-01-02;1,8;jobb;2018-06-30;1000000
+1328;2;Réginal Goreux;jobbhátvéd;1987-12-31;1,75;jobb;2018-06-30;900000
+1329;4;Dimitri Lavalée;jobbhátvéd;1997-01-13;1,87;jobb;2020-06-30;100000
+1330;5;Uche Agbo;védekező középpályás;1995-12-04;1,85;jobb;2021-06-30;3000000
+1331;20;Merveille Bokadi;védekező középpályás;1992-05-21;1,86;jobb;2021-06-30;1000000
+1332;26;Christian Luyindama;védekező középpályás;1994-01-08;1,91;jobb;2021-06-30;1000000
+1333;18;Razvan Marin;középső középpályás;1996-05-23;1,74;jobb;2021-06-30;2000000
+1334;14;Jerome Déom;középső középpályás;1999-04-19;1,75;jobb;2018-06-30;400000
+1335;23;Valerii Luchkevych;jobboldali középpályás;1996-01-11;1,78;jobb;2020-06-30;1200000
+1336;25;Carlinhos;támadó középpályás;1994-06-22;1,8;kétlábas;2021-06-30;1500000
+1337;11;Farouk Miya;támadó középpályás;1997-11-26;1,77;kétlábas;2019-06-30;500000
+1338;22;Edmílson Junior;bal szélső;1994-08-19;1,8;jobb;2019-06-30;3500000
+1339;40;Paul-José Mpoku;bal szélső;1992-04-19;1,74;jobb;2021-06-30;3000000
+1340;11;Beni Badibanga;bal szélső;1996-02-19;1,76;jobb;2020-06-30;500000
+1341;19;Moussa Djenepo;bal szélső;1998-06-15;1,77;jobb;2020-06-30;200000
+1342;10;Dieumerci Ndongala;jobb szélső;1991-06-14;1,7;jobb;2020-06-30;1500000
+1343;7;Duje Cop;középcsatár;1990-02-01;1,86;jobb;2020-06-30;3500000
+1344;70;Orlando Sá;középcsatár;1988-05-26;1,88;jobb;2021-06-30;2200000
+1345;9;Renaud Emond;középcsatár;1991-12-05;1,86;jobb;2020-06-30;1000000
+1346;90;Dénes Dibusz;kapus;1990-11-16;1,88;jobb;2020-06-30;750000
+1347;31;Ádám Holczer;kapus;1988-03-28;1,93;jobb;2020-06-30;150000
+1348;42;Ádám Varga;kapus;1999-02-12;1,91;jobb;2018-06-30;75000
+1349;22;Kenny Otigba;középhátvéd;1992-08-29;1,89;jobb;2020-06-30;1300000
+1350;25;Miha Blazic;középhátvéd;1993-05-08;1,85;jobb;2020-06-30;450000
+1351;7;Bence Batik;középhátvéd;1993-11-08;1,91;jobb;2018-06-30;300000
+1352;16;Leandro;középhátvéd;1982-03-19;1,72;bal;2018-06-30;150000
+1353;14;Zsombor Takács;középhátvéd;1999-02-22;1,73;bal;2018-06-30;50000
+1354;5;Marcos Pedroso;balhátvéd;1993-10-04;1,75;bal;2018-06-30;900000
+1355;37;Janek Sternberg;balhátvéd;1992-10-19;1,82;bal;2019-06-30;250000
+1356;21;Endre Botka;jobbhátvéd;1994-04-25;1,77;jobb;2018-06-30;450000
+1357;4;Stefan Spirovski;védekező középpályás;1990-08-23;1,85;jobb;2020-06-30;600000
+1358;19;Julian Koch;védekező középpályás;1990-11-11;1,84;jobb;2018-06-30;300000
+1359;51;András Csonka;védekező középpályás;2000-05-01;1,78;jobb;2018-06-30;75000
+1360;27;Fernando Gorriarán;középső középpályás;1994-11-27;1,68;jobb;2018-06-30;1100000
+1361;20;Zoltán Gera;középső középpályás;1979-04-22;1,83;kétlábas;2018-06-30;100000
+1362;30;Rui Pedro;támadó középpályás;1988-07-02;1,78;jobb;2018-06-30;750000
+1363;28;Joseph Paintsil;támadó középpályás;1998-02-01;1,67;jobb;2018-06-30;400000
+1364;11;István Bognár;támadó középpályás;1991-05-06;1,75;jobb;2019-06-30;300000
+1365;15;Tamás Hajnal;támadó középpályás;1981-03-15;1,67;kétlábas;2018-06-30;100000
+1366;17;Kornél Csernik;támadó középpályás;1998-07-02;1,79;kétlábas;2018-06-30;100000
+1367;23;Lukács Bole;bal szélső;1990-03-27;1,71;bal;2018-06-30;800000
+1368;40;Moutari Amadou;bal szélső;1994-01-19;1,7;jobb;2018-06-30;700000
+1369;97;Roland Varga;jobb szélső;1990-01-23;1,82;jobb;2018-06-30;1000000
+1370;8;Gergo Lovrencsics;jobb szélső;1988-09-01;1,77;jobb;2019-06-30;900000
+1371;13;Dániel Böde;középcsatár;1986-10-21;1,9;jobb;2018-06-30;600000
+1372;29;Tamás Priskin;középcsatár;1986-09-27;1,89;jobb;2018-06-30;500000
+1373;91;Balázs Lovrencsics;középcsatár;1991-08-30;1,84;kétlábas;2018-06-30;200000
+1374;3;Norbert Kundrák;középcsatár;1999-05-18;1,8;jobb;2018-06-30;100000
+1375;74;Ádám Kovácsik;kapus;1991-04-04;1,94;jobb;2020-06-30;450000
+1376;1;Tamás Horváth;kapus;1987-06-18;1,9;jobb;2018-06-30;150000
+1377;51;András Hársfalvi;kapus;1996-11-12;1,92;jobb;2019-06-30;50000
+1378;3;Vinícius;középhátvéd;1990-02-21;1,84;jobb;2020-06-30;1000000
+1379;23;Roland Juhász;középhátvéd;1983-07-01;1,94;jobb;2018-06-30;500000
+1380;55;Bence Tóth;középhátvéd;1998-05-25;1,89;bal;2021-06-30;250000
+1381;20;Attila Mocsi;középhátvéd;2000-05-29;1,83;jobb;2020-06-30;100000
+1382;22;Stopira;balhátvéd;1988-05-20;1,8;bal;2019-06-30;750000
+1383;6;András Fejes;balhátvéd;1988-08-26;1,88;bal;2018-06-30;300000
+1384;25;Krisztián Tamás;balhátvéd;1995-04-18;1,82;bal;2020-06-30;150000
+1385;11;Loic Nego;jobbhátvéd;1991-01-15;1,8;jobb;2018-06-30;900000
+1386;5;Attila Fiola;jobbhátvéd;1990-02-17;1,82;jobb;2019-06-30;700000
+1387;30;Roland Szolnoki;jobbhátvéd;1992-01-21;1,77;jobb;2019-06-30;350000
+1388;77;Bendegúz Bolla;jobbhátvéd;1999-11-22;1,77;jobb;2020-06-30;75000
+1389;8;Anel Hadzic;védekező középpályás;1989-08-16;1,84;jobb;2018-06-30;800000
+1390;17;Máté Pátkai;védekező középpályás;1988-03-06;1,73;kétlábas;2018-06-30;750000
+1391;33;József Varga;védekező középpályás;1988-06-06;1,75;jobb;2019-06-30;500000
+1392;31;Dávid Barczi;baloldali középpályás;1989-02-01;1,76;kétlábas;2018-06-30;200000
+1393;10;István Kovács;támadó középpályás;1992-03-27;1,71;kétlábas;2019-06-30;400000
+1394;18;Bence Szabó;támadó középpályás;1998-01-16;1,81;bal;2020-06-30;150000
+1395;99;Asmir Suljic;bal szélső;1991-09-11;1,74;kétlábas;2018-06-30;700000
+1396;49;Krisztián Géresi;bal szélső;1994-06-14;1,82;kétlábas;2020-06-30;350000
+1397;7;Danko Lazovic;hátravont ék;1983-05-17;1,84;jobb;2018-06-30;500000
+1398;44;Marko Scepovic;középcsatár;1991-05-23;1,91;jobb;2019-06-30;1200000
+1399;21;Ezekiel Henty;középcsatár;1993-05-13;1,85;jobb;2020-06-30;1100000
+1400;19;Lajos Hegedüs;kapus;1987-12-19;1,88;jobb;2019-06-30;300000
+1401;44;Branislav Danilovic;kapus;1988-06-24;1,9;jobb;2018-06-30;300000
+1402;1;Balázs Tóth;kapus;1997-09-04;1,88;jobb;2018-06-30;50000
+1403;14;Jonathan Heris;középhátvéd;1990-09-03;1,88;jobb;2020-06-30;600000
+1404;24;Patrik Poór;középhátvéd;1993-11-25;1,82;jobb;2020-06-30;350000
+1405;20;Vilmos Vanczák;középhátvéd;1983-06-20;1,88;jobb;2018-06-30;200000
+1406;68;János Hegedus;középhátvéd;1996-10-04;1,88;jobb;2020-06-30;200000
+1407;23;Csaba Spandler;balhátvéd;1996-03-07;1,83;bal;2020-06-30;175000
+1408;71;Attila Osváth;jobbhátvéd;1995-12-10;1,77;jobb;2020-06-30;300000
+1409;13;Ádám Csilus;jobbhátvéd;1996-11-18;1,75;jobb;2019-12-31;150000
+1410;12;Balázs Balogh;védekező középpályás;1990-06-11;1,82;kétlábas;2020-06-30;400000
+1411;15;Patrick Mevoungou;védekező középpályás;1986-02-15;1,88;bal;2020-06-30;200000
+1412;17;László Zsidai;védekező középpályás;1986-07-16;1,79;jobb;2018-06-30;150000
+1413;8;Dávid Márkvárt;középső középpályás;1994-09-20;1,78;jobb;2018-06-30;300000
+1414;28;Stipe Bacelic-Grgic;középső középpályás;1988-02-16;1,87;jobb;2018-06-30;300000
+1415;27;Liridon Latifi;jobboldali középpályás;1994-02-06;1,8;kétlábas;2021-06-30;750000
+1416;30;Josip Knezevic;támadó középpályás;1988-10-03;1,86;bal;2020-06-30;600000
+1417;55;Péter Szakály;támadó középpályás;1986-08-17;1,84;jobb;2019-06-30;400000
+1418;80;Márk Madarász;támadó középpályás;1995-11-24;1,76;kétlábas;2020-06-30;200000
+1419;33;Gábor Molnár;jobb szélső;1994-05-16;1,78;kétlábas;2020-06-30;400000
+1420;11;Dániel Prosser;jobb szélső;1994-06-15;1,75;bal;2020-06-30;300000
+1421;10;András Radó;hátravont ék;1993-09-09;1,69;kétlábas;2020-06-30;350000
+1422;77;Antonio Perosevic;középcsatár;1992-03-06;1,8;bal;2020-06-30;450000
+1423;9;Ulysse Diallo;középcsatár;1992-10-26;1,81;kétlábas;2020-06-30;250000
+1424;7;Márk Szécsi;középcsatár;1994-05-22;1,78;jobb;2020-06-30;150000
+1425;1;Gergely Nagy;kapus;1994-05-27;1,97;bal;2018-06-30;300000
+1426;87;Lubos Kamenar;kapus;1987-06-17;1,93;jobb;2020-06-30;250000
+1427;90;Dániel Póser;kapus;1990-01-12;1,89;jobb;2018-06-30;100000
+1428;4;Kire Ristevski;középhátvéd;1990-10-22;1,88;bal;2018-12-31;700000
+1429;32;Vit Benes;középhátvéd;1988-08-12;1,93;jobb;2020-06-30;400000
+1430;19;Felix Burmeister;középhátvéd;1990-03-09;1,86;jobb;2018-06-30;300000
+1431;22;Jan Simunek;középhátvéd;1987-02-20;1,87;jobb;2020-06-30;250000
+1432;28;Tamás Vaskó;középhátvéd;1984-02-20;1,93;jobb;2018-06-30;250000
+1433;15;Máté Czingráber;középhátvéd;1997-06-13;1,83;jobb;2018-06-30;100000
+1434;7;Szilveszter Hangya;balhátvéd;1994-01-02;1,76;bal;2019-06-30;600000
+1435;23;Máté Vida;védekező középpályás;1996-03-08;1,82;jobb;2019-06-30;700000
+1436;20;Márk Kleisz;védekező középpályás;1998-07-02;1,86;jobb;2020-06-30;400000
+1437;3;Manjrekar James;védekező középpályás;1993-08-05;1,91;jobb;2018-06-30;200000
+1438;13;Zsombor Berecz;középső középpályás;1995-12-13;1,8;kétlábas;2019-06-30;800000
+1439;98;Bálint Vogyicska;középső középpályás;1998-02-27;1,77;jobb;2018-06-30;250000
+1440;6;Donát Szivacski;jobboldali középpályás;1997-01-18;1,84;jobb;2018-06-30;200000
+1441;9;Botond Király;jobboldali középpályás;1994-10-26;1,83;jobb;2019-06-30;150000
+1442;10;Mohamed Remili;támadó középpályás;1985-05-31;1,81;kétlábas;2018-06-30;300000
+1443;27;Benedek Murka;jobb szélső;1997-09-10;1,8;jobb;2019-06-30;250000
+1444;70;Tamás Kulcsár;hátravont ék;1982-10-13;1,85;jobb;2018-06-30;150000
+1445;8;Martin Ádám;középcsatár;1994-11-06;1,91;bal;2019-06-30;300000
+1446;12;Nikolaos Vergos;középcsatár;1996-01-13;1,85;kétlábas;2018-06-30;250000
+1447;14;Bálint Gaál;középcsatár;1991-07-14;1,84;jobb;2019-12-31;250000
+1448;17;Evgen Pavlov;középcsatár;1991-03-12;1,91;jobb;2018-06-30;250000
+1449;40;István Ferenczi;középcsatár;1977-09-14;1,9;jobb;2018-06-30;50000
+1450;99;Dávid Gróf;kapus;1989-04-17;1,93;jobb;2019-06-30;350000
+1451;18;András Horváth;kapus;1988-02-23;1,97;jobb;2019-06-30;150000
+1452;66;Attila Berla;kapus;1999-04-08;1,93;jobb;2019-12-31;50000
+1453;2;Dávid Bobál;középhátvéd;1995-08-31;1,88;bal;2018-06-30;450000
+1454;36;Botond Baráth;középhátvéd;1992-04-21;1,88;jobb;2018-12-31;350000
+1455;25;Ivan Lovric;középhátvéd;1985-07-11;1,96;jobb;2020-06-30;250000
+1456;15;Stefan Deák;középhátvéd;1991-03-23;1,9;bal;2020-06-30;125000
+1457;86;Zsolt Laczkó;balhátvéd;1986-12-18;1,83;bal;2018-06-30;300000
+1458;3;Bence Gergényi;balhátvéd;1998-03-16;1,87;bal;2018-12-31;50000
+1459;8;Patrick Ikenne-King;jobbhátvéd;1991-10-29;1,71;jobb;2018-06-30;400000
+1460;22;Akeem Latifu;jobbhátvéd;1989-11-16;1,82;jobb;2018-06-30;400000
+1461;89;Balázs Villám;jobbhátvéd;1989-06-02;1,8;jobb;2018-06-30;175000
+1462;24;Djordje Kamber;védekező középpályás;1983-11-20;1,84;jobb;2020-06-30;300000
+1463;20;Mihály Csábi;védekező középpályás;1995-03-25;1,79;jobb;2018-06-30;75000
+1464;6;Dániel Gazdag;középső középpályás;1996-03-02;1,78;jobb;2020-06-30;450000
+1465;77;Gergo Nagy;középső középpályás;1993-01-07;1,72;jobb;2018-06-30;350000
+1466;16;Zsolt Pölöskei;középső középpályás;1991-02-19;1,85;jobb;2019-06-30;250000
+1467;23;Bence Banó-Szabó;támadó középpályás;1999-07-25;1,8;bal;2019-06-30;100000
+1468;57;Filip Holender;bal szélső;1994-07-27;1,8;kétlábas;2019-06-30;300000
+1469;21;Ákos Bíró;bal szélső;1998-04-25;1,82;kétlábas;2020-06-30;50000
+1470;7;Davide Lanzafame;középcsatár;1987-02-09;1,8;jobb;2019-06-30;1200000
+1471;9;Márton Eppel;középcsatár;1991-10-26;1,9;jobb;2018-12-31;650000
+1472;17;Danilo;középcsatár;1986-11-12;1,86;jobb;2019-06-30;300000
+1473;5;Gergely Bobál;középcsatár;1995-08-31;1,88;bal;2019-06-30;150000
+1474;98;Bálint Tömösvári;középcsatár;1998-06-14;1,79;bal;2019-06-30;150000
+1475;11;Kadima Kabangu;középcsatár;1993-06-15;1,91;jobb;2019-06-30;125000
+1476;92;Kristóf Herjeczki;középcsatár;1998-06-29;1,73;jobb;2019-06-30;100000
+1477;12;Ján Novota;kapus;1983-11-29;1,99;jobb;2019-06-30;300000
+1478;1;Oleksandr Nad;kapus;1985-09-02;1,9;jobb;2019-06-30;200000
+1479;22;Péter Kovács;kapus;2000-02-10;1,91;jobb;2019-06-30;50000
+1480;97;István Szabados;kapus;1997-11-08;1,92;jobb;2019-06-30;50000
+1481;3;Csaba Szatmári;középhátvéd;1994-06-14;1,98;jobb;2019-06-30;350000
+1482;2;Ákos Kinyik;középhátvéd;1993-05-12;1,87;jobb;2018-06-30;250000
+1483;17;Norbert Mészáros;középhátvéd;1980-08-19;1,91;jobb;2018-06-30;100000
+1484;5;Péter Szilvási;középhátvéd;1994-07-20;1,92;kétlábas;2018-06-30;75000
+1485;37;Szabolcs Barna;balhátvéd;1996-04-27;1,86;bal;2018-06-30;75000
+1486;6;Balázs Bényei;jobbhátvéd;1990-01-10;1,8;jobb;2019-06-30;250000
+1487;14;Krisztián Kuti;jobbhátvéd;1992-12-04;1,73;jobb;2018-06-30;100000
+1488;4;Ioan Filip;védekező középpályás;1989-05-20;1,87;kétlábas;2019-06-30;350000
+1489;24;Danilo Sekulic;védekező középpályás;1990-04-18;1,81;jobb;2020-06-30;350000
+1490;29;Erik Kusnyír;védekező középpályás;2000-02-07;1,77;jobb;2018-06-30;50000
+1491;33;Richárd Csosz;védekező középpályás;1997-04-22;1,86;jobb;2018-06-30;50000
+1492;8;Dániel Tozsér;középső középpályás;1985-05-12;1,87;bal;2019-06-30;700000
+1493;27;Ádám Bódi;jobboldali középpályás;1990-10-18;1,73;jobb;2018-06-30;400000
+1494;77;Aleksandar Jovanovic;jobboldali középpályás;1984-10-26;1,81;jobb;2019-06-30;300000
+1495;99;Bence Sós;baloldali középpályás;1994-05-10;1,78;kétlábas;2019-12-31;300000
+1496;11;János Ferenczi;baloldali középpályás;1991-04-03;1,8;bal;2019-06-30;200000
+1497;21;Kevin Varga;bal szélső;1996-03-30;1,78;jobb;2018-06-30;250000
+1498;19;Justin Mengolo;jobb szélső;1993-06-24;1,82;jobb;2020-12-31;350000
+1499;42;Norbert Könyves;jobb szélső;1989-06-10;1,85;jobb;2019-06-30;250000
+1500;70;Kevin Nagy;jobb szélső;1995-09-11;1,86;kétlábas;2018-06-30;100000
+1501;23;Dániel Bereczki;hátravont ék;1995-06-02;1,78;kétlábas;2018-06-30;75000
+1502;25;Haris Tabakovic;középcsatár;1994-06-20;1,94;jobb;2019-06-30;250000
+1503;10;Tibor Tisza;középcsatár;1984-11-10;1,74;jobb;2018-06-30;200000
+1504;20;Tamás Takács;középcsatár;1991-02-20;1,95;kétlábas;2019-12-31;150000
+1505;16;Péter Bíró;középcsatár;1997-07-04;1,87;bal;2018-06-30;50000
+1506;1;Filip Pajovic;kapus;1993-07-30;1,87;jobb;2018-06-30;300000
+1507;23;Dávid Banai;kapus;1994-05-09;1,9;jobb;2018-06-30;150000
+1508;32;Zoltán Kovács;kapus;1984-10-29;1,91;jobb;2018-06-30;125000
+1509;11;Bence Gundel-Takács;kapus;1998-04-06;1,91;jobb;2018-06-30;50000
+1510;5;Róbert Litauszki;középhátvéd;1990-03-15;1,87;jobb;2018-06-30;400000
+1511;4;Dávid Kálnoki Kis;középhátvéd;1991-08-06;1,87;jobb;2018-06-30;350000
+1512;19;Mijusko Bojovic;középhátvéd;1988-08-09;1,9;bal;2018-06-30;300000
+1513;30;Péter Bauer;középhátvéd;1998-03-09;1,78;jobb;2018-12-31;50000
+1514;22;Dávid Mohl;balhátvéd;1985-04-28;1,79;bal;2019-06-30;250000
+1515;2;Kristóf Szucs;jobbhátvéd;1997-01-03;1,82;jobb;2018-06-30;150000
+1516;6;József Windecker;védekező középpályás;1992-12-02;1,83;jobb;2018-06-30;400000
+1517;16;Anton Jönsson Salétros;védekező középpályás;1996-04-12;1,83;bal;2018-06-30;250000
+1518;18;Bojan Sankovic;védekező középpályás;1993-11-21;1,77;jobb;2018-06-30;250000
+1519;27;Bence Pávkovics;védekező középpályás;1997-03-27;1,86;jobb;2018-06-30;200000
+1520;37;Gergo Németh;védekező középpályás;1999-03-03;1,87;kétlábas;2018-06-30;50000
+1521;8;Benjámin Cseke;középső középpályás;1994-07-22;1,84;bal;2018-06-30;250000
+1522;14;Alassane Diallo;középső középpályás;1995-02-19;1,76;bal;2019-06-30;200000
+1523;28;Obinna Nwobodo;középső középpályás;1996-11-29;1,79;kétlábas;2018-06-30;150000
+1524;21;Benjámin Balázs;jobboldali középpályás;1990-04-26;1,78;jobb;2018-06-30;300000
+1525;49;Branko Pauljevic;jobboldali középpályás;1989-06-12;1,79;jobb;2018-06-30;200000
+1526;26;Dániel Nagy;támadó középpályás;1991-03-15;1,81;jobb;2020-06-30;300000
+1527;25;Remzifaik Selmani;bal szélső;1997-05-05;1,8;jobb;2020-06-30;150000
+1528;10;Donát Zsótér;jobb szélső;1996-01-06;1,68;bal;2018-06-30;300000
+1529;7;Krisztián Simon;jobb szélső;1991-06-10;1,76;jobb;2018-06-30;150000
+1530;17;Viktor Angelov;hátravont ék;1994-03-27;1,8;jobb;2018-12-31;150000
+1531;86;Soma Novothny;középcsatár;1994-06-16;1,85;jobb;2018-06-30;400000
+1532;9;Patrik Tischler;középcsatár;1991-07-30;1,79;kétlábas;2018-06-30;250000
+1533;22;Ivan Rados;kapus;1984-02-21;1,95;jobb;2018-06-30;250000
+1534;99;Botond Antal;kapus;1991-08-22;1,85;jobb;2018-06-30;150000
+1535;1;Erik Bukrán;kapus;1996-12-06;1,95;jobb;2019-06-30;75000
+1536;5;Zoltán Lipták;középhátvéd;1984-12-10;1,95;kétlábas;2018-06-30;350000
+1537;4;Márk Tamás;középhátvéd;1993-10-28;1,84;bal;2018-06-30;300000
+1538;48;Dejan Karan;középhátvéd;1988-08-25;1,85;jobb;2018-06-30;300000
+1539;81;Patrik Ivánka;középhátvéd;1998-08-25;1,85;jobb;2018-06-30;50000
+1540;87;Róbert Tucsa;középhátvéd;1998-03-17;1,95;jobb;2018-06-30;50000
+1541;23;Dávid Forgács;balhátvéd;1995-09-29;1,79;bal;2018-06-30;100000
+1542;94;Gábor Eperjesi;jobbhátvéd;1994-01-12;1,85;kétlábas;2018-06-30;200000
+1543;19;Tibor Nagy;jobbhátvéd;1991-08-14;1,83;jobb;2018-06-30;150000
+1544;21;Gergo Kocsis;védekező középpályás;1994-03-07;1,88;jobb;2018-06-30;200000
+1545;8;Bálint Oláh;védekező középpályás;1994-12-02;1,88;jobb;2019-06-30;150000
+1546;15;Barnabás Tóth;védekező középpályás;1994-07-28;1,89;jobb;2018-06-30;150000
+1547;17;Miklós Kitl;védekező középpályás;1997-06-01;1,8;bal;2018-06-30;125000
+1548;30;Nono;középső középpályás;1993-03-30;1,78;jobb;2018-06-30;350000
+1549;20;Attila Busai;középső középpályás;1989-01-21;1,88;jobb;2018-06-30;250000
+1550;6;Diego Vela;jobboldali középpályás;1991-11-27;1,67;jobb;2018-06-30;350000
+1551;74;Patrik Ternován;baloldali középpályás;1997-06-10;1,87;bal;2019-06-30;75000
+1552;14;Zsolt Óvári;bal szélső;1997-03-29;1,73;bal;2018-06-30;250000
+1553;33;Nikolaos Ioannidis;középcsatár;1994-04-26;1,88;jobb;2020-06-30;450000
+1554;10;Roland Ugrai;középcsatár;1992-11-13;1,74;kétlábas;2019-06-30;400000
+1555;7;Gábor Makrai;középcsatár;1996-06-26;1,86;jobb;2018-06-30;300000
+1556;27;Ákos Szarka;középcsatár;1990-11-24;1,93;bal;2020-06-30;300000
+1557;9;Patrik Bacsa;középcsatár;1992-06-03;1,92;jobb;2018-06-30;150000
+1558;66;Dániel Rózsa;kapus;1984-11-24;1,88;jobb;2018-06-30;200000
+1559;1;Gábor Király;kapus;1976-04-01;1,91;bal;2019-06-30;100000
+1560;44;Márton Gyurján;kapus;1995-05-01;1,86;jobb;2020-06-30;75000
+1561;42;Gergely Lévay;kapus;1993-08-15;1,76;jobb;2018-06-30;50000
+1562;6;Stef Wils;középhátvéd;1982-08-02;1,87;jobb;2018-06-30;225000
+1563;26;Márk Jagodics;középhátvéd;1992-04-10;1,9;jobb;2018-06-30;200000
+1564;33;Szilárd Devecseri;középhátvéd;1990-02-13;1,82;bal;2018-06-30;175000
+1565;35;Predrag Bosnjak;balhátvéd;1985-11-13;1,8;bal;2019-06-30;300000
+1566;29;Milán Németh;balhátvéd;1988-05-29;1,78;bal;2018-06-30;125000
+1567;4;Gábor Jánvári;balhátvéd;1990-04-25;1,84;bal;2019-06-30;100000
+1568;13;Kristóf Polgár;jobbhátvéd;1996-11-28;1,81;jobb;2018-06-30;200000
+1569;23;Szabolcs Schimmer;jobbhátvéd;1984-02-24;1,8;jobb;2018-06-30;125000
+1570;3;Dávid Tóth;jobbhátvéd;1998-07-09;1,82;jobb;2020-06-30;100000
+1571;27;Lóránt Kovács;védekező középpályás;1993-06-06;1,73;jobb;2018-06-30;350000
+1572;70;András Jancsó;védekező középpályás;1996-04-22;1,85;kétlábas;2020-06-30;200000
+1573;12;Bence Kiss;középső középpályás;1999-07-01;1,67;jobb;2020-06-30;150000
+1574;79;Péter Halmosi;baloldali középpályás;1979-09-25;1,79;bal;2019-06-30;100000
+1575;31;Márió Németh;támadó középpályás;1995-05-01;1,7;kétlábas;2018-12-31;300000
+1576;16;Barnabás Rácz;támadó középpályás;1996-04-26;1,78;jobb;2019-06-30;250000
+1577;98;Máté Tóth;támadó középpályás;1998-06-20;1,82;bal;2021-06-30;250000
+1578;80;Balázs Petró;támadó középpályás;1997-07-07;1,77;kétlábas;2020-06-30;100000
+1579;24;Benjámin Tóth;támadó középpályás;1995-01-24;1,82;kétlábas;2018-06-30;75000
+1580;32;Leandro Martínez;bal szélső;1989-10-15;1,82;jobb;2018-06-30;150000
+1581;8;Funsho Bamgboye;bal szélső;1999-01-09;1,72;kétlábas;2019-06-30;75000
+1582;21;Tamás Kiss;bal szélső;2000-11-24;1,65;jobb;2018-06-30;50000
+1583;10;Karol Mészáros;jobb szélső;1993-07-25;1,75;kétlábas;2017-12-31;200000
+1584;14;Zoltán Medgyes;jobb szélső;1995-07-23;1,72;jobb;2020-06-30;175000
+1585;11;David Williams;középcsatár;1988-02-26;1,77;kétlábas;2018-06-30;450000
+1586;92;Myke;középcsatár;1992-10-30;1,85;kétlábas;2018-06-30;200000
+1587;7;Patrik Pinte;középcsatár;1997-01-06;1,78;jobb;2020-06-30;125000
+1588;9;Miroslav Grumic;középcsatár;1984-06-29;1,83;jobb;2018-06-30;100000

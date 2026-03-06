@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Képgaléria készítése javascripttel Készítette: Borsos Lajos</title>
+<script type="text/javascript" language="JavaScript" src="elemek/nevnap.js"></script>
+<script type="text/javascript" src="elemek/jquery.min.js"></script>
+
+<script type="text/javascript" src="elemek/fadeslideshow.js">
+
+/***********************************************
+* Ultimate Fade In Slideshow v2.0- (c) Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for this script and 100s more
+***********************************************/
+
+</script>
+
+<script type="text/javascript">
+
+var mygallery=new fadeSlideShow({
+	wrapperid: "fadeshow1", //ID of blank DIV on page to house Slideshow
+	dimensions: [250, 180], //width/height of gallery in pixels. Should reflect dimensions of largest image
+	imagearray: [
+				["elemek/kicsik/costa_serena_2.jpg", "elemek/nagyok/costa_serena_2.jpg", "_new", "Costa_Serena_2.jpg"],
+		["elemek/kicsik/grizzlycauldron_01.jpg", "elemek/nagyok/grizzlycauldron_01.jpg", "_new", "GrizzlyCauldron_01.jpg"],
+		["elemek/kicsik/gyonyoru_mint_egy_festmeny.jpg", "elemek/nagyok/gyonyoru_mint_egy_festmeny.jpg", "_new","Gyonyoru_mint_egy_festmeny.jpg" ],
+		["elemek/kicsik/hegyek.jpg", "elemek/nagyok/hegyek.jpg", "_new", "hegyek.jpg"],
+		["elemek/kicsik/hoviragok_es_krokuszok.jpg", "elemek/nagyok/hoviragok_es_krokuszok.jpg", "_new", "Hoviragok_es_krokuszok.jpg"],
+		["elemek/kicsik/keukenhof_hollandia.jpg", "elemek/nagyok/keukenhof_hollandia.jpg", "_new","Keukenhof_Hollandia.jpg" ],
+		["elemek/kicsik/lamborghini_15_megafactories2.jpg", "elemek/nagyok/lamborghini_15_megafactories2.jpg", "_new", "Lamborghini_15_MegaFactories2.jpg"],
+		["elemek/kicsik/lime_zold_citrom.jpg", "elemek/nagyok/lime_zold_citrom.jpg", "_new","lime_zold_citrom.jpg" ],
+		["elemek/kicsik/lion_mountain_mauritius.jpg", "elemek/nagyok/lion_mountain_mauritius.jpg", "_new", "Lion_Mountain_Mauritius.jpg"],
+		["elemek/kicsik/mars_copy.jpg", "elemek/nagyok/mars_copy.jpg", "_new", "Mars_copy.jpg"],
+		["elemek/kicsik/tavaszi_viragok_tulipanok_es_jacintok.jpg", "elemek/nagyok/tavaszi_viragok_tulipanok_es_jacintok.jpg", "_new", "Tavaszi_viragok_tulipanok_es_jacintok.jpg"],
+		["elemek/kicsik/tulipan.jpg", "elemek/nagyok/tulipan.jpg", "_new", "tulipan.jpg"],
+		["elemek/kicsik/tulipanok.jpg", "elemek/nagyok/tulipanok.jpg", "_new","Tulipanok.jpg" ],
+		["elemek/kicsik/uj_zeland.jpg", "elemek/nagyok/uj_zeland.jpg", "_new", "Uj_Zeland.jpg"],
+		["elemek/kicsik/viztukor.jpg", "elemek/nagyok/viztukor.jpg", "_new","Viztukor.jpg" ],
+		["elemek/kicsik/cheetah.jpg", "elemek/nagyok/cheetah.jpg", "_new", "cheetah.jpg"]
+
+		//<--no trailing comma after very last image element!
+	],
+	displaymode: {type:'auto', pause:2500, cycles:0, wraparound:false},
+	persist: false, //remember last viewed slide and recall within same session?
+	fadeduration: 500, //transition duration (milliseconds)
+	descreveal: "ondemand",
+	togglerid: ""
+})
+
+
+var mygallery2=new fadeSlideShow({
+	wrapperid: "fadeshow2", //ID of blank DIV on page to house Slideshow
+	dimensions: [250, 180], //width/height of gallery in pixels. Should reflect dimensions of largest image
+	imagearray: [
+				["elemek/kicsik/costa_serena_2.jpg", "elemek/nagyok/costa_serena_2.jpg", "_new", "Costa_Serena_2.jpg"],
+		["elemek/kicsik/grizzlycauldron_01.jpg", "elemek/nagyok/grizzlycauldron_01.jpg", "_new", "GrizzlyCauldron_01.jpg"],
+		["elemek/kicsik/gyonyoru_mint_egy_festmeny.jpg", "elemek/nagyok/gyonyoru_mint_egy_festmeny.jpg", "_new","Gyonyoru_mint_egy_festmeny.jpg" ],
+		["elemek/kicsik/hegyek.jpg", "elemek/nagyok/hegyek.jpg", "_new", "hegyek.jpg"],
+		["elemek/kicsik/hoviragok_es_krokuszok.jpg", "elemek/nagyok/hoviragok_es_krokuszok.jpg", "_new", "Hoviragok_es_krokuszok.jpg"],
+		["elemek/kicsik/keukenhof_hollandia.jpg", "elemek/nagyok/keukenhof_hollandia.jpg", "_new","Keukenhof_Hollandia.jpg" ],
+		["elemek/kicsik/lamborghini_15_megafactories2.jpg", "elemek/nagyok/lamborghini_15_megafactories2.jpg", "_new", "Lamborghini_15_MegaFactories2.jpg"],
+		["elemek/kicsik/lime_zold_citrom.jpg", "elemek/nagyok/lime_zold_citrom.jpg", "_new","lime_zold_citrom.jpg" ],
+		["elemek/kicsik/lion_mountain_mauritius.jpg", "elemek/nagyok/lion_mountain_mauritius.jpg", "_new", "Lion_Mountain_Mauritius.jpg"],
+		["elemek/kicsik/mars_copy.jpg", "elemek/nagyok/mars_copy.jpg", "_new", "Mars_copy.jpg"],
+		["elemek/kicsik/tavaszi_viragok_tulipanok_es_jacintok.jpg", "elemek/nagyok/tavaszi_viragok_tulipanok_es_jacintok.jpg", "_new", "Tavaszi_viragok_tulipanok_es_jacintok.jpg"],
+		["elemek/kicsik/tulipan.jpg", "elemek/nagyok/tulipan.jpg", "_new", "tulipan.jpg"],
+		["elemek/kicsik/tulipanok.jpg", "elemek/nagyok/tulipanok.jpg", "_new","Tulipanok.jpg" ],
+		["elemek/kicsik/uj_zeland.jpg", "elemek/nagyok/uj_zeland.jpg", "_new", "Uj_Zeland.jpg"],
+		["elemek/kicsik/viztukor.jpg", "elemek/nagyok/viztukor.jpg", "_new","Viztukor.jpg" ],
+		["elemek/kicsik/cheetah.jpg", "elemek/nagyok/cheetah.jpg", "_new", "cheetah.jpg"]
+		//<--no trailing comma after very last image element!
+	],
+	displaymode: {type:'manual', pause:2500, cycles:0, wraparound:false},
+	persist: false, //remember last viewed slide and recall within same session?
+	fadeduration: 500, //transition duration (milliseconds)
+	descreveal: "always",
+	togglerid: "fadeshow2toggler"
+})
+
+</script>
+
+<style type="text/css">
+<!--
+body,td,th {
+	font-size: 14px;
+	color: #FFFFFF;
+}
+body {
+	background-color: #000066;
+	background-image: url(elemek/frame-left.gif);
+	background-repeat: repeat-y;
+}
+.style1 {font-size: 18px}
+a {
+	color: yellow;
+    text-decoration: none;
+    background-color: black;
+}
+    a:hover{
+        color: red;
+        background-color: antiquewhite;
+    }
+
+    .cim{
+        text-align: center;
+    }
+.style2 {font-size: 14px; }
+-->
+</style></head>
+
+<body>
+<p align="center" class="style1">Üdvözöllek weblapomon</p>
+    <a href="http://www.informatikaismeretek.nhely.hu" target="_blank"><h1 class="cim">Új oldalam: Informatika alapismeretek feladatok!</h1></a>
+<p align="center" class="style2">Ezen az oldalon főleg képgalériák készítésére alkalmazható mintaweblapokat találsz, amelyet javascript segítségével oldottam meg. (Van olyan script amelyik csak Internet Explorer alatt megy! )</p>
+<p align="center" class="style2">Képgaléria készítése javascripttel </p>
+<p align="center" class="style2">Készítette: Borsos Lajos</p>
+
+
+<div align="center">
+  <table width="573" border="0">
+    <tr>
+      <td width="285"><div id="fadeshow1"></div> </td>
+      <td width="272"><div id="fadeshow2"></div>
+  
+<div id="fadeshow2toggler" style="width:250px; text-align:center; margin-top:10px">
+  <a href="#" class="prev"><img src="elemek/302rn5v.png" style="border-width:0" /></a>  <span class="status" style="margin:0 50px; font-weight:bold"></span> <a href="#" class="next"><img src="elemek/lzkux.png" style="border-width:0" /></a> </div> </td>
+    </tr>
+  </table>
+</div>
+<p align="center">(kattints a képre és új ablakban jelenik meg ) </p>
+<p align="center">Ajánlott böngésző;: Microsoft Internet Explorer 1024*768<br>
+  A te böngésződ:
+  <SCRIPT LANGUAGE="JavaScript">
+  </script>
+  <SCRIPT LANGUAGE="JavaScript"><!-- Begin
+var xy = navigator.appVersion;
+xz = xy.substring(0,4);
+var n = navigator.appName;
+n = n.substring(0,5);
+if (n != "Micro") {
+document.write('<font size=-1 color=gray size="+1" color="ff0000">Netscape navigator :(</font size=-1 color=gray>');
+}
+else document.write('Internet Explorer');
+document.write("A te böngésződ: ",xz," (vagy frissebb)");
+document.write(screen.width,"*",screen.height);
+// End -->
+  </script>
+</p>
+<p>&nbsp;</p>
+<div align="center">
+  <table width="752" border="1">
+    <tr>
+      <td height="173"><div align="center">
+        <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="171" height="159">
+          <param name="movie" value="elemek/ora_2.swf" />
+          <param name="quality" value="high" />
+          <param name="BGCOLOR" value="#000066" />
+          <embed src="elemek/ora_2.swf" width="171" height="159" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" bgcolor="#000066"></embed>
+        </object>
+      </div></td>
+      <td><div align="center">
+        <script language="JavaScript" type="text/javascript">
+document.write(ev + '. ' + honev(ho) + ' ' + nap + '. ' + napnev(napszam) + 
+  ' - a mai napon <b>' +  nevnap(ev,ho+1,nap-1)+ '</b> ünnepli névnapját');
+        </script>
+      &nbsp;</div></td>
+      <td><div align="center">
+          <script type="text/javascript" language="JavaScript" src="elemek/calendar.js"></script>
+      &nbsp;</div></td>
+    </tr>
+    <tr>
+      <td width="142" height="186"><div align="center">
+        <p><a href="egyszerukepgaleria/kepgaleria3.html" target="_blank"title="elso, elozo, következo és utolsó képre mutató képekkel lehet vezérelni">Egyszeru képgaléria </a></p>
+        <p>&nbsp;</p>
+        <p><a href="egyszerukepgaleria/kepgaleria.html" title="javasript creator programmal készített képgaléria" target="_blank">Egyszeru képgaléria2</a></p>
+        <p>&nbsp;</p>
+        <p><a href="egyszerukepgaleria/forraskepek.zip" title="a feladathoz szükséges forrásképek letöltése">forrásképek</a></p>
+      </div></td>
+      <td width="382"><div align="center"><a href="egyszerukepgaleria/kepgaleria3.html" target="_blank"><img src="egyszerukepgaleria/minta.jpg" width="150" height="139" border="0" /></a><a href="egyszerukepgaleria/kepgaleria.html" target="_blank"><img src="egyszerukepgaleria/minta2.jpg" width="150" height="139" border="0" /></a></div></td>
+      <td width="206"><div align="center">
+        <p><a href="egyszerukepgaleria/egyszerukepgaleria.zip">egyszerukepgaleria.zip letöltés</a></p>
+        <p>&nbsp;</p>
+        <p><a href="egyszerukepgaleria/Javascript_Creator.zip">javascript creator letöltése</a></p>
+      </div></td>
+    </tr>
+    <tr>
+      <td><div align="center">
+        <p><a href="egyszerukepgaleriavetitessel/kepgaleria.html" target="_blank">Egyszeru képgaléria vetítéssel </a></p>
+        <p><a href="egyszerukepgaleriavetitessel/forraskepek.zip">forrásképek</a></p>
+        </div></td>
+      <td><div align="center"><a href="egyszerukepgaleriavetitessel/kepgaleria.html" target="_blank"><img src="egyszerukepgaleriavetitessel/minta.jpg" width="150" height="137" border="0" /></a></div></td>
+      <td><div align="center">
+        <p><a href="egyszerukepgaleriavetitessel/egyszerukepgaleriavetitessel.zip">egyszerukepgaleriavetitessel.zip letöltés </a></p>
+        <p><a href="egyszerukepgaleriavetitessel/feladatleirasa.zip">feladatleírás letöltése</a></p>
+      </div></td>
+    </tr>
+    <tr>
+      <td><p align="center"><a href="egyszerukepgaleriaparancsgomb/index.html" target="_blank">egyszeru képgaléria parancsgombokkal</a></p>
+      <p align="center"><a href="egyszerukepgaleriaparancsgomb/forraskepek.zip">forrásképek</a></p></td>
+      <td><div align="center"><a href="egyszerukepgaleriaparancsgomb/index.html" target="_blank"><img src="egyszerukepgaleriaparancsgomb/minta.jpg" width="150" height="144" border="0" /></a></div></td>
+      <td><div align="center">
+        <p><a href="egyszerukepgaleriaparancsgomb/egyszerukepgaleriaparancsgomb.zip">egyszerukepgaleriaparancsgomb.zip letöltés</a></p>
+        <p><a href="egyszerukepgaleriaparancsgomb/feladatsor.zip">feladatleírás letöltés</a></p>
+      </div></td>
+    </tr>
+    <tr>
+      <td><p align="center"><a href="betumeretnovelese/mintaweblap/index.html" target="_blank">betuméret növelése példa </a>(az oldal megtekint&eacute;se Internet Explorer programmal aj&aacute;nlott, hangsz&oacute;r&oacute; legyen bekapcsolva)</p>
+        <p align="center"><a href="betumeretnovelese/mintaweblap/index2.html" target="_blank">betuméret növelése példa2</a> (ig&eacute;nyes k&eacute;pgal&eacute;ri&aacute;val)  </p></td>
+      <td><div align="center"><a href="betumeretnovelese/mintaweblap/index2.html" target="_blank"><img src="betumeretnovelese/minta.jpg" width="343" height="140" border="0" /></a></div></td>
+      <td><p align="center"><a href="betumeretnovelese/mintaweblap.zip">mintaweblap.zip letöltése</a></p>
+      <p align="center"><a href="betumeretnovelese/betumeretnoveleseleiras.zip">betuméret növelése leírás.zip letöltése</a></p></td>
+    </tr>
+    <tr>
+      <td><p align="center"><a href="igenyeskepgaleria/minta/galeria.htm" target="_blank">igényes képgaléria 1</a></p>
+      <p align="center"><a href="igenyeskepgaleria/minta/kepgaleria4.html" target="_blank">igényes képgaléria 2 </a></p></td>
+      <td><a href="igenyeskepgaleria/minta/galeria.htm" target="_blank"><img src="igenyeskepgaleria/mintakep1.jpg" width="172" height="130" border="0" /></a><a href="igenyeskepgaleria/minta/kepgaleria4.html" target="_blank"><img src="igenyeskepgaleria/mintakep2.jpg" width="178" height="130" border="0" /></a></td>
+      <td><p align="center"><a href="igenyeskepgaleria/minta.zip">mintaweblap letöltése</a></p>
+      <p align="center"><a href="igenyeskepgaleria/igenyeskepgaleriakeszitese.zip">feladatleírás letöltése</a></p></td>
+    </tr>
+    <tr>
+      <td><div align="center">
+        <p><a href="listboxmenu/lista2.html" target="_blank">képválasztás listából</a></p>
+        </div></td>
+      <td><div align="center"><a href="listboxmenu/lista2.html" target="_blank"><img src="listboxmenu/minta.jpg" width="147" height="140" border="0" /></a></div></td>
+      <td><p align="center"><a href="listboxmenu/listboxmenu3.zip">mintaweblap letöltése</a></p>
+      <p align="center"><a href="listboxmenu/Kepvalasztaslistabol.zip">feladatleírás letöltése</a></p></td>
+    </tr>
+    <tr>
+      <td><p align="center"><a href="kepcsere/kepcsere.html" target="_blank">képcsere 1</a></p>
+      <p align="center"><a href="kepcsere/kepcsere2.html" target="_blank">képcsere 2</a></p></td>
+      <td><div align="center"><a href="kepcsere/kepcsere2.html" target="_blank"><img src="kepcsere/minta.jpg" width="132" height="200" border="0" /></a></div></td>
+      <td><p align="center"><a href="kepcsere/kepcsere.zip">mintaweblap letöltése</a></p>
+      <p align="center"><a href="kepcsere/feladat.zip">feladatleírás letöltése </a></p></td>
+    </tr>
+    <tr>
+      <td><div align="center"><a href="hiperhivkonyvjelz/minta/index.html" target="_blank">magyar kutyafajták bemutatása </a></div></td>
+      <td><div align="center"><a href="hiperhivkonyvjelz/minta/index.html" target="_blank"><img src="hiperhivkonyvjelz/mintakep.jpg" width="290" height="200" border="0" /></a></div></td>
+      <td><p align="center"><a href="hiperhivkonyvjelz/hiperhivkonyvjelz.zip">mintaweblapok letöltése</a></p>
+      <p align="center"><a href="hiperhivkonyvjelz/feladat.zip">feladatleírás letöltése</a></p></td>
+    </tr>
+    <tr>
+      <td><div align="center"><a href="imageanimator/imageanimator2.html" target="_blank">automatikusan vetített képgalélria</a></div></td>
+      <td><div align="center"><a href="imageanimator/imageanimator2.html" target="_blank"><img src="imageanimator/minta.jpg" width="239" height="200" border="0" /></a></div></td>
+      <td><div align="center">
+        <p><a href="imageanimator/imageanimator.zip">mintaweblap letöltése</a></p>
+        <p><a href="imageanimator/Feladatsor.zip">feladatleírás letöltése</a></p>
+      </div></td>
+    </tr>
+  </table>
+</div>
+<p>&nbsp; </p>
+</body>
+</html>

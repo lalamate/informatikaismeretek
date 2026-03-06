@@ -1,0 +1,118 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Képgaléria Készítette: Borsos Lajos</title>
+<script language="JavaScript" type="text/javascript">
+var ind=0;//az induló kép sorszáma
+var vetit=1;//lehet vetíteni
+var k;//a kiskép sorszáma
+var maxkep=22;//a képek száma      
+var Kepek=new Array("bmwsauber_f1_082.jpg","bmw_sauber_csapat2.jpg","ferrari_csapat2.jpg","ferrari_csapat2_1000.jpg","ferrari_f20082.jpg","force_india_csapat2.jpg","force_india_vjm01.jpg","honda_csapat.jpg","honda_ra108.jpg","mclaren_csapat2.jpg","mclaren_mp4_23.jpg","red_bull_racing_csapat2.jpg","red_bull_racing_rb42.jpg","renault_csapat2.jpg","renault_r28.jpg","sa_csoport2.jpg","super_aguri_sa082.jpg","toro_rosso_str02b_10002.jpg","toyota_csapat2.jpg","toyota_tf1082.jpg","williams_csapat2.jpg","williams_fw302.jpg");
+	var Kepekk=new Array("kicsik/bmwsauber_f1_082.jpg","kicsik/bmw_sauber_csapat2.jpg","kicsik/ferrari_csapat2.jpg","kicsik/ferrari_csapat2_1000.jpg","kicsik/ferrari_f20082.jpg","kicsik/force_india_csapat2.jpg","kicsik/force_india_vjm01.jpg","kicsik/honda_csapat.jpg","kicsik/honda_ra108.jpg","kicsik/mclaren_csapat2.jpg","kicsik/mclaren_mp4_23.jpg","kicsik/red_bull_racing_csapat2.jpg","kicsik/red_bull_racing_rb42.jpg","kicsik/renault_csapat2.jpg","kicsik/renault_r28.jpg","kicsik/sa_csoport2.jpg","kicsik/super_aguri_sa082.jpg","kicsik/toro_rosso_str02b_10002.jpg","kicsik/toyota_csapat2.jpg","kicsik/toyota_tf1082.jpg","kicsik/williams_csapat2.jpg","kicsik/williams_fw302.jpg");
+	function kovetkezo(){//a következo képet mutatja
+     ind++;if (ind==maxkep) ind=0; 
+	 frissit();
+    }
+function elozo(){//az elozo képet mutatja
+     ind--;if (ind<0) ind=maxkep-1; 
+    frissit();
+    }
+function utolso(){//az utolsó képet mutatja
+     ind=maxkep-1;
+    frissit();
+    }
+function elso(){//az elso képet mutatja
+     ind=0;
+    frissit();
+    }
+function vetitek() {//lehet vetíteni
+
+vetit=1;
+kepfrissit();
+}
+function vege() {//a vetítés vége
+
+vetit=0;
+kepfrissit()
+}
+function frissit() {//frissíti a kisképeket a nagyképet és a feliratot
+    document.forma1.kep.src="nagyok/"+Kepek[ind];
+   document.forma1.kepnev.value=Kepek[ind];
+   k=ind-2;if (k<0) k=k+maxkep;document.forma1.kep1.src=Kepekk[k];
+   k=ind-1;if (k<0) k=k+maxkep;document.forma1.kep2.src=Kepekk[k];
+   k=ind;document.forma1.kep3.src=Kepekk[k];
+   k=ind+1;if (k>(maxkep-1)) k=k-maxkep;document.forma1.kep4.src=Kepekk[k];
+   k=ind+2;if (k>(maxkep-1)) k=k-maxkep;document.forma1.kep5.src=Kepekk[k];
+
+}
+function kepfrissit() {//2 másodpercenként váltogatja a képeket automatikusan
+if (vetit!=0) {
+   frissit();
+   ind++;
+  if (ind==maxkep) ind=0; 
+   window.setTimeout("kepfrissit()", 2000); }   
+ }    
+
+</script>
+
+<style type="text/css">
+<!--
+body,td,th {
+	font-size: 16px;
+	color: #CCCCFF;
+}
+body {
+	background-color: #000066;
+	background-image: url(hatter.jpg);
+	background-repeat: repeat-y;
+}
+a:link {
+	color: #FFFF00;
+}
+a:visited {
+	color: #FF9933;
+}
+a:hover {
+	color: #FFFFFF;
+}
+a:active {
+	color: #FF99FF;
+}
+-->
+</style></head>
+
+<body>
+<div align="center">
+  <p>
+    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="750" height="90">
+      <param name="movie" value="750.swf" />
+      <param name="quality" value="high" />
+      <embed src="750.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="750" height="90"></embed>
+    </object>
+  </p>
+  <p>K&eacute;sz&iacute;tette: Borsos Lajos</p>
+  <p><a href="http://lalamate.uw.hu/" title="http://lalamate.uw.hu/" target="_blank">vissza a honlapomra</a></p>
+  <form id="forma1" name="forma1" method="post" action="">
+    <p><img src="kicsik/williams_csapat2.jpg" name="kep1" width="80" height="53" id="kep1" />
+      <img src="kicsik/williams_fw302.jpg" name="kep2" width="80" height="53" id="kep2" />
+      <img src="kicsik/bmwsauber_f1_082.jpg" name="kep3" width="80" height="53" id="kep3" />
+      <img src="kicsik/bmw_sauber_csapat2.jpg" name="kep4" width="80" height="53" id="kep4" />
+      <img src="kicsik/ferrari_csapat2.jpg" name="kep5" width="80" height="53" id="kep5" />    </p>
+    <p><img src="nagyok/bmwsauber_f1_082.jpg" name="kep" width="800" height="600" id="kep" />    </p>
+    <p>
+      <input name="kepnev" type="text" id="kepnev" value="BMWSauber_F1_082.jpg" size="40" />
+    </p>
+    <p>
+      <input type="button" name="Button" value="||&lt;&lt;" onclick="elso();" title="elso kép" />
+      <input type="button" name="Button" value="&lt;&lt;" onclick="elozo();" title="elozo kép" />
+      <input type="button" name="Button" value="Start" onclick="vetitek();" title="vetítés" />
+      <input type="button" name="Button" value="Stop" onclick="vege();" title="vetítés vége" />
+      <input type="button" name="Button" value="&gt;&gt;" onclick="kovetkezo();" title="következo kép" />
+      <input type="button" name="Submit2" value="&gt;&gt;||" onclick="utolso();" title="utolsó kép" />
+    </p>
+  </form>
+  <p>&nbsp;  </p>
+</div>
+</body>
+</html>

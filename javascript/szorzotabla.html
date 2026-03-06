@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<title>Szorzótábla</title>
+    <meta charset="utf-8">
+    <style>
+        #szorzotabla{
+            border: solid 1px green;
+            box-shadow: 4px 4px 4px #6a6;
+            border-radius: 8px;
+            background-color: #3a3;
+        }
+        td,tr{
+            width: 24px;
+            text-align: right;
+            padding-right: 4px;
+            line-height: 20px;
+            font-family: arial;
+            font-size: 12px;
+            border-radius: 8px;
+            background-color: #cfc;
+            
+        }
+        tr:nth-child(5n) td , tr td:nth-child(5n)
+        {
+            background-color: #8f8;
+        }
+         tr:first-child td , tr td:first-child
+        {
+            background-color: #4c4;
+            font-weight: bold;
+        }
+        td:hover {background-color: red;}
+       
+    </style>
+</head>
+<body>
+    <script>
+    document.write("<table id='szorzotabla'>");
+        for(i=1;i<=20;i++){
+            document.write("<tr>");
+            for(j=1;j<=20;j++){
+            document.write("<td title=" +i+ "*"+j+">"+i*j+"</td>");
+            }
+              document.write("</tr>");
+        }
+         document.write("</table>");
+    </script>
+
+</body>
+</html>

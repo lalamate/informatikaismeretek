@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>Network cég feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+       td{
+           border: 1px solid yellow;
+            padding: 5px;
+       }
+       table{
+           border-collapse: collapse;
+           margin: 0 auto;
+       }
+       th{
+           border: 1px solid white;
+           background-color: yellow;
+           color: blue;
+       }
+       tr:hover {background-color:red;}
+       
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+       .kepek{
+           width: 40%;
+       }
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+     <h1>Network cég feladat</h1>
+        <p><a href="network_forras.pkt">Forrás letöltése</a></p>
+        <p><a href="network_kesz.pkt">Megoldás letöltése</a></p>
+ <h1>Tisztelt Pályázó!</h1> 
+<p>Üdvözöljük a Network cégnél!</p> 
+
+
+        <h1>Network cég topológiája</h1>
+ <img src="topologia.png" alt="topológia" title="Topológia">
+ 
+    <h1>Feladatok</h1>
+        <p>A megüresedett rendszergazda munkakörre beérkezett pályázók között egy feladattal szeretnénk a legrátermettebb munkatársat megtalálni! Az alábbi leírásnak megfelelően kérjük, bővítse ki és szükség szerint állítsa helyre cégünk hálózatának Packet Tracer-ben elkészített prototípusát.</p> 
+        <p>A Cégünk központja (Központ) már régóta üzemel, Önnek az új fiókirodánkat (Fiókiroda) kell beüzemelni, és a kapcsolatot kiépíteni a központhoz. </p>
+        <p>A Fiókiroda részleg kiépítéséhez szükséges eszközök egy részét beszerezték, bekábelezték és telepítették. Az Ön feladata az esetlegesen felmerülő hibák javítása, illetve a CegRouter1 és CegRouter2 valamint a Public vezeték-nélküli rendszer konfigurálása.</p> 
+        <p>Önnek a következő beállításokat kell megtennie ezen a két eszközön valamint a CegSwitch21 és a CegSwitch22 Switch-en! </p>
+        <p>Vonali jelszavak: „cegpassword”; </p>
+        <p>A titkosított enable jelszó: "cegclass";</p> 
+        <p class="bekezdes">enable secret cegclass</p>
+        <p class="bekezdes">line con 0</p>
+        <p class="bekezdes">password cegpassword</p>
+        <p class="bekezdes">login</p>
+ <p class="bekezdes">exit</p>
+        
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password cegpassword</p>
+        <p class="bekezdes">login</p>
+         <p class="bekezdes">exit</p>
+<p>CegRouter1, CegRouter2 között használható IP címtartomány a topológián fel lett tűntetve. Az adott hálózat első kiosztható IP címe a CegRouter1-nek, az utolsó pedig a CegRouter2-nek legyen beállítva! Az órajelet 125000-re állítsa! 
+    A CegRouter1 és a Public ISR forgalomirányító között kiosztható IP címtartomány is a topológia ábrán látható. Itt is az első kiosztható IP cím a CegRouter1-nek az utolsó pedig a Public ISR forgalomirányítónak legyen beállítva! </p>
+
+
+ <img class="kepek" src="ceg1.png" alt="CegRouter1 forgalomirányító" title="CegRouter1 forgalomirányító">
+ <img class="kepek" src="ceg12.png" alt="CegRouter1 forgalomirányító" title="CegRouter1 forgalomirányító">
+ <img class="kepek" src="ceg13.png" alt="CegRouter1 forgalomirányító" title="CegRouter1 forgalomirányító">
+ <img class="kepek" src="public1.png" alt="Public forgalomirányító" title="Public forgalomirányító">
+  <img class="kepek" src="ceg2.png" alt="CegRouter2 forgalomirányító" title="CegRouter2 forgalomirányító">       
+  <img class="kepek" src="ceg22.png" alt="CegRouter2 forgalomirányító" title="CegRouter2 forgalomirányító">       
+  <img class="kepek" src="ceg23.png" alt="CegRouter2 forgalomirányító" title="CegRouter2 forgalomirányító">       
+  <p>A Ceg hálózatában a szerverek és felhasználók számára a 172.20.0.0/16-os hálózatból /24-es VLSM alhálózatokat használnak. Az első két alhálózat (0-s, 1-es) már foglalt, ezeket a központban használják. A Ceg DNS szervere (DNSServer) 172.20.0.254 címen érhető el. 
+A PC11 hálózata, valamint a PC21 hálózata számára a Cegrouter2 DHCP-vel oszt IP címet! 
+    A hálózatban az első 10 IP cím nem osztható ki! </p>
+        <p class="bekezdes">hostname CegRouter2</p>
+<br>
+        <p class="bekezdes">ip dhcp excluded-address 172.20.2.1 172.20.2.10</p>
+        <p class="bekezdes">ip dhcp excluded-address 172.20.3.1 172.20.3.10</p>
+<br>
+        <p class="bekezdes">ip dhcp pool lan1</p>
+        <p class="bekezdes">network 172.20.2.0 255.255.255.0</p>
+        <p class="bekezdes">default-router 172.20.2.1</p>
+        <p class="bekezdes">dns-server 172.20.0.254</p>
+  <br>      
+        <p class="bekezdes">ip dhcp pool lan2</p>
+        <p class="bekezdes">network 172.20.3.0 255.255.255.0</p>
+        <p class="bekezdes">default-router 172.20.3.1</p>
+        <p class="bekezdes">dns-server 172.20.0.254</p>
+  <br>      
+        
+        <p>A Ceg a hálózatán RIP irányító protokollt használ (2-es verziót)! </p>
+        <p>Állítson be RIP irányító protokollt a CegRouter1 és CegRouter2 forgalomirányítókon! </p>
+        <p class="bekezdes">hostname CegRouter1</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 192.168.20.0</p>
+        <p class="bekezdes">network 192.168.21.0</p>
+        <p class="bekezdes">default-information originate</p>
+        <p class="bekezdes">exit</p>
+        <p class="bekezdes">ip route 0.0.0.0 0.0.0.0 209.165.100.1</p> 
+        <br> 
+        <p class="bekezdes">hostname CegRouter2</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 172.20.0.0</p>
+        <p class="bekezdes">network 192.168.20.0</p>
+        <p class="bekezdes">no auto-summary</p>
+
+        <p>A PublicLaptop kliens vezeték nélküli kapcsolattal csatlakozzon hálózathoz a Public ISR forgalomirányítón keresztül! A vezeték nélküli hálózat beállításához szükséges információk: </p>
+        <p>A Céges WiFi SSID-je: PublicCegWiFi </p>
+        <p>Titkosítás: a lehető legerősebb, helyben megoldható változat, passphrase: WiFiPublic12345 </p>
+        <p>Állítsa be a Public ISR forgalomirányítót úgy, hogy a 192.168.168.0/24 hálózat első kiosztható címét ő maga kapja! A hozzá csatlakozó klienseknek ebből a címtartományból dinamikusan osszon IP címet 200-tól kezdve, maximum 50 db kliens számára! </p>
+        <img class="kepek" src="public2.png" alt="Public forgalomirányító" title="Public forgalomirányító">
+        <img class="kepek" src="public3.png" alt="Public forgalomirányító" title="Public forgalomirányító">
+        <img class="kepek" src="public4.png" alt="Public forgalomirányító" title="Public forgalomirányító">
+        <p>Konfigurálja a megszerzett információknak megfelelően a vezeték nélküli beállításokat a Public-on és a PublicLaptop kliensen is! A PublicServer IP címét statikusan állítsa be 192.168.168.10-re, a PC DHCP-vel kapjon IP címet</p>
+<img class="kepek" src="publicpc.png" alt="Public PC" title="Public PC">
+<img class="kepek" src="publicserver.png" alt="Public Server" title="Public Server">
+<img class="kepek" src="publiclaptop.png" alt="Public Laptop" title="Public Laptop">
+        <p>A hálózat klienseinek (PC11, PC12, PC21és PC22, valamint a vezeték nélküli hálózatról is) el kell érniük a cég központjában lévő szervereket! </p>
+        <p>Jó munkát kívánunk!</p>
+  <img class="kepek" src="teszt1.png" alt="Webszerver tesztelése" title="Webszerver tesztelése">
+  <img class="kepek" src="teszt2.png" alt="Webszerver tesztelése" title="Webszerver tesztelése">
+  <img class="kepek" src="teszt3.png" alt="Webszerver tesztelése" title="Webszerver tesztelése">
+       <p> A PublicServer a publicserver.hu begépelésével érhető el. Ehhez a szervert DMZ-be kell rakni.</p>
+         <img class="kepek" src="dmz1.png" alt="DMZ beállítás" title="DMZ beállítás">
+         <img class="kepek" src="dmz2.png" alt="DMZ beállítás" title="DMZ beállítás">
+        
+        <img class="kepek" src="teszt4.png" alt="PublicServer tesztelése" title="PublicServer tesztelése">
+        <img class="kepek" src="teszt4.png" alt="PublicServer tesztelése" title="PublicServer tesztelése">
+       
+        
+        
+        
+        
+        
+         
+    </body>
+</html>

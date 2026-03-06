@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+<title>Magyarország városai feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       
+      
+       
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+      <a href="index.html"> vissza a kezdőlapra</a>   
+    
+    <h1>Magyarország városai feladat</h1>
+<p>A következő feladatban Magyarország városainak (2013. július 15-i állapot) adatait kell feldolgoznia.
+Az adatbázis a következő táblákat tartalmazza:</p>
+<img src="adatbazis/movarosaitablak.png" alt="Magyarország városai feladat">
+
+        <p>Az elsődleges kulcsokat PK-val, az idegenkulcsokat FK-val jelöltük.
+Az adattáblák közti kapcsolatot az alábbi ábra mutatja:
+</p>
+        <img src="adatbazis/movarosaikapcsolatok2.png" alt="Magyarország városai kapcsolatok">
+        <p>A következő feladatokat megoldó SQL parancsokat rögzítse a megoldasok.sql állományban a feladatok végén zárójelben jelölt sor alá! A javítás során csak ennek az állománynak a tartalmát értékelik.</p>
+<p>Ügyeljen arra, hogy a lekérdezésekben pontosan a kívánt mezők szerepeljenek, felesleges mezőt ne jelenítsen meg!</p>
+        <p>1. Hozzon létre a lokális SQL szerveren varosok néven adatbázist! Az adatbázis alapértelmezett rendezési sorrendje a magyar szabályok szerinti legyen! Ha az Ön által választott SQL szervernél nem alapértelmezés az UTF-8 kódolás, akkor azt is állítsa be alapértelmezettnek az adatbázis létrehozásánál! (1. feladat:)</p>
+        <p>CREATE DATABASE varosok
+CHARACTER SET utf8
+COLLATE utf8_hungarian_ci;
+
+</p>
+        <p>2. A tablak.sql és az adatok.sql állományok tartalmazzák a táblákat létrehozó, valamint az adatokat a táblába beszúró SQL parancsokat! Futtassa a lokális SQL szerveren lévő varosok adatbázisban elsőként a tablak.sql, majd az adatok.sql parancsfájlt!</p>
+        <a href="adatbazis/movarosai.zip"> a tablak.sql és az adatok.sql letöltése</a>
+<p>3. Listázza ki azokat a városokat, amelyek nevében bárhol szerepel a „vásár” szórészlet! (3. feladat:)
+</p>
+        
+
+<img src="adatbazis/movarosai3.png" alt="Magyarország városai 3" title="Magyarország városai 3">
+
+<p>SELECT varos.vnev FROM varos WHERE varos.vnev LIKE "%vásár%"</p>
+        
+
+    <p>4. Készítsen lekérdezést, amellyel kilistázza a 400 km2-nél nagyobb városok nevét, népességét és területét! A lista a népesség száma szerint csökkenő rendben jelenjen meg! (4. feladat:)</p>
+        <img src="adatbazis/movarosai41.png" alt="Magyarország városai 4" title="Magyarország városai 4"><br>
+        <img src="adatbazis/movarosai42.png" alt="Magyarország városai 4" title="Magyarország városai 4">
+       
+<p>SELECT varos.vnev,varos.nepesseg,varos.terulet FROM varos WHERE varos.terulet>400 ORDER BY varos.nepesseg DESC</p>
+  
+    <p>5. Listázza ki Fejér megye 15 000 főnél népesebb városait! (5. feladat:)</p>
+        <img src="adatbazis/movarosai51.png" alt="Magyarország városai 5" title="Magyarország városai 5"><br>
+        <img src="adatbazis/movarosai52.png" alt="Magyarország városai 5" title="Magyarország városai 5">
+        
+    <p>SELECT varos.vnev,varos.nepesseg FROM varos INNER JOIN megye ON megye.id=varos.megyeid WHERE megye.mnev LIKE "%fejér%" AND varos.nepesseg>15000</p>
+        
+   
+    <p>6. Készítsen lekérdezést, amely kilistázza várostípusonként a városok számát és az adott várostípusban élők számát! A várostípusok között ne szerepeljen a „Főváros” várostípus! Az első mező címkéje „Város típusa” legyen, a számított mezők címkéje pedig „Városok száma” és „Népesség” legyen! (6. feladat:)</p>
+         <img src="adatbazis/movarosai61.png" alt="Magyarország városai 6" title="Magyarország városai 6"><br>
+         <img src="adatbazis/movarosai62.png" alt="Magyarország városai 6" title="Magyarország városai 6">
+    <p>SELECT varostipus.vtip AS "Város típusa",COUNT(varos.id) AS "Városok száma",SUM(varos.nepesseg) AS Népesség FROM varos INNER JOIN varostipus ON varostipus.id=varos.vtipid WHERE varostipus.vtip<>"főváros" GROUP BY varostipus.vtip</p>
+   <p>7. Lekérdezéssel határozza meg megyénként azon városok számát, amelyek esetében a kistérség neve nem egyezik meg a járás nevével! A listában csak azok a megyék jelenjenek meg, amelyekben a városok száma nagyobb mint nyolc! A lekérdezésben a minta szerint a megyék neve és a városok száma jelenjen meg a városok száma szerint csökkenő sorrendben! A számított mező címkéje „db” legyen! (7. feladat:)</p>
+         <img src="adatbazis/movarosai71.png" alt="Magyarország városai 7" title="Magyarország városai 7"><br> 
+         <img src="adatbazis/movarosai72.png" alt="Magyarország városai 7" title="Magyarország városai 7"> 
+        <p>SELECT megye.mnev,COUNT(varos.vnev) AS db FROM varos INNER JOIN megye ON megye.id=varos.megyeid WHERE varos.jaras<>varos.kisterseg GROUP BY megye.mnev HAVING db>8 ORDER BY db DESC</p>
+     
+              
+      
+    
+         
+    </body>
+</html>

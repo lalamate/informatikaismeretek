@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>  
+<html>
+<head>
+<title>Egyenletrendszer megoldása</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+<meta charset="utf-8">
+    <script>
+    function szamol(){
+         var a = document.getElementById('a').value;
+         var b = document.getElementById('b').value;
+         var c = document.getElementById('c').value;
+         var d = document.getElementById('d').value;
+         var e = document.getElementById('e').value;
+         var f = document.getElementById('f').value;
+    if(a!=0)    
+        {
+        var y=(f-(d*c)/a)/(((a*e)-(d*b))/a);
+            var x=(c-(b*y))/a;
+             document.getElementById("x").innerText = x;
+             document.getElementById("y").innerText = y;
+        }
+    }
+    
+    </script>
+    <style>
+    input{
+    font-family:cursive; 
+    font-weight: bold;
+    border-radius: 5px; 
+    width: 60px;
+    font-size: 18px;
+    color:forestgreen;   
+}
+        #keret{
+    margin:auto;
+    border-style: none solid;
+	border-color:gray;
+    border-width: 20px;
+    width: 70%;
+    padding: 20px;
+}
+        p{
+    text-align: justify;
+}
+    </style>
+</head>
+<body onload="szamol();">
+    <div id="keret">
+<h1>Egyenletrendszer megoldása</h1>
+    
+
+<p>Egyenletrendszerről beszélünk a matematikában akkor, ha van legalább 2 olyan egyenlet, melyeknek külön-külön vett megoldáshalmazuknak metszete megoldásul szolgálhat az egyenletrendszerre nézve. Az egyenletrendszereket úgy definiáljuk, hogy az egyes egyenleteket egymás alá írjuk, majd egyik oldalról egy egybefoglaló kapcsos zárójellel látjuk el a rendszert (ettől a konvenciótól itt eltekintünk).</p>
+
+<h2>Egyenletrendszerek kategóriái</h2>
+
+<p>Az egyenletrendszereket az egyenletekhez hasonlóan többféle szempont alapján csoportosíthatjuk:</p>
+
+<p>1) Jellegszerűen:</p>
+<ul>
+    <li>Algebrai egyenletrendszerek</li>
+    <li>Transzcendens egyenletrendszerek</li>
+    <li>Hibrid egyenletrendszerek</li>
+    <li>Differenciál-egyenletrendszerek.</li>
+</ul>
+    
+<p>2) Fokális szempont alapján:</p>
+<ul>
+    <li>Lineáris</li>
+    <li>Másodfokú (kvadratikus)</li>
+    <li>Harmadfokú</li>
+    <li>Negyedfokú</li>
+    <li>Magasabb fokú</li>
+</ul>
+<h1>Megoldási alternatívák - (Lineáris egyenletrendszerekre nézve)</h1>
+
+<h2>Egyenlő együtthatók</h2>
+
+    <p>Az egyenlő együtthatók módszerét főként kettő- és három egyenletből álló egyenletrendszerek esetében alkalmazzuk. Legyen adott egy kétismeretlenes egyenletrendszer:</p>
+
+    <p>3x + 5y = 15; 2x - 4y = 20.</p>
+
+    <p>Ahogyan az a módszer elnevezéséből is következik, az eljárás lényege, hogy az egyenletekben szereplő egyik ismeretlen együtthatói ekvivalensek legyenek egymással. Ezt követően a két egyenletet összeadjuk vagy kivonjuk egymásból annak függvényében, miképp tudjuk az aktuális egyik ismeretlent kiejteni a rendszerből.</p>
+
+    <p>Küszöböljük ki az x-es ismeretlent! Ennek érdekében szorozzuk meg az első egyenletet 2-vel, a másodikat pedig 3-mal:</p>
+
+    <p>6x + 10y = 30; 6x - 12y = 60.</p>
+
+    <p>Vonjuk ki az egyik egyenletet a másikból: (I - II)</p>
+
+    <p>22y = -30; y = -30/22.</p>
+
+    <p>Helyettesítsünk vissza az eredeti egyenletrendszer egyik tetszőleges egyenletébe:</p>
+
+    <p>3x - 150/22 = 15; 66x - 150 = 330; 66x = 480; x = 80/11.</p>
+
+
+<h2>Behelyettesítés</h2>
+
+    <p>Vegyük alapul az előző egyenletrendszert:</p>
+
+    <p>3x + 5y = 15; 2x - 4y = 20.</p>
+
+    <p>Majd oldjuk meg a behelyettesítés módszerével! Az eljárás lényege abban merül ki, hogy legalább az egyik ismeretlen értékét kifejezzük, majd a kifejezett összefüggéssel behelyettesítünk az egyenletrendszer egy másik egyenletének megfelelő ismeretlenjének helyére:</p>
+
+    <p>3x + 5y = 15; → x = (15 - 5y):3; 2x - 4y = 20.</p>
+
+    <p>2(15 - 5y):3 - 4y = 20; 30 - 10y -12y = 60; -22y = 30</p>
+
+    <p>y = -30/22; x = 80/11.</p>
+    <h2>Példa</h2>
+
+<p><input type="number" value="3" id="a" oninput="szamol();">*x + <input type="number" value="5" id="b" oninput="szamol();">*y = <input type="number" value="15" id="c" oninput="szamol();"></p>
+<p><input type="number" value="2" id="d" oninput="szamol();">*x + <input type="number" value="-4" id="e" oninput="szamol();">*y = <input type="number" value="20" id="f" oninput="szamol();"></p>
+<p>x= <span id="x"></span></p>
+<p>y= <span id="y"></span></p>
+        </div>
+</body>
+</html>

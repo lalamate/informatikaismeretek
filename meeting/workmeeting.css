@@ -1,0 +1,52 @@
+body{
+    background-color: #ddffdd;
+    color:#002200;
+   
+ 
+}
+h1
+	{
+		text-align: center;
+		
+		
+	}
+h2,h4
+	{
+		text-align: center;
+		text-decoration-line: underline;
+		
+	}
+div#kozep{
+  margin: 0 auto 0 auto;
+   width: 600px;
+}
+div#kepkozep{
+  text-align: center;
+}
+p	{
+		line-height: 20%;
+    margin-left: 20px;
+    
+	}
+#zaszlok{
+    width: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+#balra{
+    float: left;
+}
+#balra img{
+    padding-top: 20px;
+    width: 20px;
+    height: 80px;
+}
+#jobbra{
+    float: right;
+}
+#jobbra img{
+    padding-top: 20px;
+    width: 20px;
+    height: 80px;
+}

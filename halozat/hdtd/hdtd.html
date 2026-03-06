@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>HD-TD feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+       td{
+           border: 1px solid yellow;
+            padding: 5px;
+       }
+       table{
+           border-collapse: collapse;
+           margin: 0 auto;
+       }
+       th{
+           border: 1px solid white;
+           background-color: yellow;
+           color: blue;
+       }
+       tr:hover {background-color:red;}
+       
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+       img{
+           width: 40%;
+       }
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+     <h1>HD-TD feladat</h1>
+        <p><a href="hdtd_alap.pkt">Forrás letöltése</a></p>
+        <p><a href="hdtd_alapkesz.pkt">Megoldás letöltése</a></p>
+
+<p> Ön egy magyarországi ügyfélszolgálati és hálózatüzemeltető cég rendszergazdája. A cég egy épületben több szinten is rendelkezik irodákkal és vannak távoli dolgozói is. A cégnél most terveznek egy nagyobb átalakítást. Feladata, hogy az új IP-címzési rendszert megtervezze és a szimulációs programmal elkészítse a cég teszthálózatát. A feladat megoldásához a HDTD_alap.pkt állományt használja! Munkáját HDTD néven mentse az Ön által használt program alapértelmezett formátumában!</p>
+        <h1>HD-TD topológiája</h1>
+ <img src="topologia.png" alt="topológia" title="Topológia"> 
+        <h1>Hálózati címzés</h1>
+        <p>A kiépülő új hálózatban az Ön feladata lesz az IP-címek meghatározása. A fejlesztési csapat a VLSM (változó hosszúságú alhálózati maszkok) használata mellett döntött. A cég méreteiből adódóan a 192.168.100.0/24 címtartományból kell a címeket kiosztania az alábbi táblázat alapján.</p>
+ <img src="tablazat1.png" alt="Hálózati címzés" title="Hálózati címzés">
+ 
+        <p>1. Számítsa ki az egyes hálózatok IP-címét a VLSM használatával! (Amennyiben a VLSM számítást nem képes elvégezni, akkor az alábbi táblázat címeivel dolgozzon tovább!)</p>
+ <img src="tablazat2.png" alt="Hálózati címzés" title="Hálózati címzés">
+          <h1>Tervezett hálózati címzés</h1>
+        <table>
+            <thead>
+        <tr><th>Hálózat</th><th>Hálózati cím</th><th>Maszk</th><th>címtartomány</th></tr></thead>
+        <tr><td>Ügyfélszolgálat</td><td>192.168.100.0/26</td><td>255.255.255.192</td><td>192.168.100.1-192.168.100.62</td></tr>
+        <tr><td>Menedzsment</td><td>192.168.100.64/27</td><td>255.255.255.224</td><td>192.168.100.65-192.168.100.94</td></tr>
+        <tr><td>Szerver és IT tech.</td><td>192.168.100.96/27</td><td>255.255.255.240</td><td>192.168.100.97-192.168.100.111</td></tr>
+        <tr><td>Foepulet – HDTD-BR</td><td>192.168.100.112/30</td><td>255.255.255.252</td><td>192.168.100.113-192.168.100.114</td></tr>
+       
+        </table>
+        
+                      <h1>Beállítások</h1>
+    <p>2. Töltse be a HDTD_alap.pkt állományt a szimulációs programba! A teszthálózat már tartalmazza a cég összes hálózati eszközét. A cég szerverén (HDTD Szerver) már a DNS- és webszerver szolgáltatások is be lettek állítva. Továbbá az internetszolgáltató (ISP) és az internetet elérés teszteléséhez használható szerver (inter.net) is be lett állítva.</p>
+    <p>3. A hálózati eszközökön (kapcsolók, forgalomirányítók) a konfigurációban megjelenő eszköznév a topológia ábrának megfelelő név legyen (kivéve a WRT300N forgalomirányítón)!</p>
+    <p>4. Állítsa be a Foepulet és a HDTD-BR forgalomirányítók, valamint az SW-DZ kapcsoló IP-címét a leírásnak megfelelően! Minden hálózatban a forgalomirányító kapja a hálózathoz rendelt IP-címtartományból az első IP-címet! Az SW-DZ kapcsoló számára az adott hálózatban kiosztható második IP-címet állítsa be! Két forgalomirányító közötti kapcsolatnál tetszőlegesen konfigurálja a címkiosztásnak megfelelő címeket!</p>
+         <img src="foepulet1.png" alt="Főépület forgalomirányító" title="Főépület forgalomirányító">
+         <img src="foepulet2.png" alt="Főépület forgalomirányító" title="Főépület forgalomirányító">
+         <img src="foepulet3.png" alt="Főépület forgalomirányító" title="Főépület forgalomirányító">
+         <img src="hdtdbr2.png" alt="HDTD-BR forgalomirányító" title="HDTD-BR forgalomirányító">
+         <img src="hdtdbr1.png" alt="HDTD-BR forgalomirányító" title="HDTD-BR forgalomirányító">
+        <p class="bekezdes">hostname SW-DZ</p>
+        <p class="bekezdes">interface Vlan1</p>
+        <p class="bekezdes">ip address 192.168.100.98 255.255.255.240</p>
+        <p class="bekezdes">no shutdown</p>
+        <p class="bekezdes">exit</p>
+        <p class="bekezdes">ip default-gateway 192.168.100.97</p>
+        
+    <p>5. A HDTD-BR forgalomirányító soros kapcsolatánál állítsa be az ábrának megfelelő hálózat második kiosztható IP-címét!</p>
+        <img src="hdtdbr3.png" alt="HDTD-BR forgalomirányító" title="HDTD-BR forgalomirányító">
+    <p>6. A HDTD-BR forgalomirányítónál és az SW-DZ kapcsolónál biztosítani kell a távoli – telnet protokollon keresztüli – elérést! A távoli eléréshez használt jelszó remotepass123 legyen!</p>
+    <p>7. A HDTD-BR forgalomirányítónál és az SW-DZ kapcsolónál a privilegizált módot védő jelszó az enapass123 legyen!</p>
+                <p class="bekezdes">hostname HDTD-BR</p>
+        <p class="bekezdes">enable password enapass123</p>
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password remotepass123</p>
+        <p class="bekezdes">login</p>
+       <br><br>
+        <p class="bekezdes">hostname SW-DZ</p>
+        <p class="bekezdes">enable password enapass123</p>
+        <p class="bekezdes">line vty 0 15</p>
+        <p class="bekezdes">password remotepass123</p>
+        <p class="bekezdes">login</p> 
+    <p>8. A HDTD Szerver és az Admin eszközök számára a hálózatban a kiosztható 4. és 5. címet állítsa be (a 4. cím a szerveré legyen)! A DNS szerver címe a HDTD Szerver címe legyen! (Amennyiben a VLSM címzés helyett a megadott címzést használja, úgy a céges weboldal hdtd.hu DNS névfeloldása nem fog működni.)</p>
+        <img src="adminpc.png" alt="Admin PC címe" title="Admin PC címe"> 
+        <img src="szerver.png" alt="HDTD Szerver címe" title="HDTD Szerver címe"> 
+    <p>9. A HDTD-BR forgalomirányítón állítson be PAT szolgáltatást, amely az ISP felé menő interfész IP-címére fordítja a teljes belső hálózatból kifelé menő csomagok IP-címét!</p>
+    <p>10. A HDTD-BR forgalomirányítón állítson be statikus NAT szolgáltatást is, amellyel biztosítja, hogy a HDTD Szerver a cég hálózatán kívülről (pl. az OtthoniPC-ről) a 100.100.100.70 IP-címmel legyen elérhető!</p>
+        
+        <p class="bekezdes">hostname HDTD-BR</p>
+        <p class="bekezdes">interface FastEthernet0/0</p>
+        <p class="bekezdes">ip address 192.168.100.114 255.255.255.252</p>
+        <p class="bekezdes">ip nat inside</p>
+<br>
+        <p class="bekezdes">interface FastEthernet0/1</p>
+        <p class="bekezdes">ip address 192.168.100.97 255.255.255.240</p>
+        <p class="bekezdes">ip nat inside</p>
+<br>
+        <p class="bekezdes">interface Serial0/0/0</p>
+        <p class="bekezdes">ip address 100.100.100.66 255.255.255.224</p>
+        <p class="bekezdes">ip nat outside</p>
+<br>
+        <p class="bekezdes">ip nat inside source list 1 interface Serial0/0/0 overload</p>
+        <p class="bekezdes">ip nat inside source static 192.168.100.100 100.100.100.70</p> 
+        <p class="bekezdes">ip route 0.0.0.0 0.0.0.0 100.100.100.65</p>
+        <p class="bekezdes">access-list 1 permit any</p>
+    <p>11. A Foepulet forgalomirányítón DHCP szerverszolgáltatást kell beállítania. A DHCP szerver az Ügyfélszolgálat és a Menedzsment hálózatba osszon a klienseknek IP-címet! A forgalomirányítón a DHCP konfigurációs beállításokat a következőképpen végezze el:</p>
+    <p>a. A rendelkezésre álló címtartományokból a forgalomirányító IP-címeit tiltsa le a kiosztható címek közül!</p>
+    <p>b. Az ügyfélszolgálaton lévő nyomtatónak statikusan a hálózat utolsó címét kell kiosztani majd. Ezért a nyomtató címét is le kell tiltani a kiosztható címek közül!</p>
+    <p>c. A DNS szolgáltatásokat a hálózatban a HDTD Szerver biztosítja.</p>
+        <p class="bekezdes"> hostname Foepulet</p>
+<br>
+        <p class="bekezdes">ip dhcp excluded-address 192.168.100.1</p>
+        <p class="bekezdes">ip dhcp excluded-address 192.168.100.62</p>
+        <p class="bekezdes">ip dhcp excluded-address 192.168.100.65</p>
+<br>
+        <p class="bekezdes">ip dhcp pool lan1</p>
+        <p class="bekezdes">network 192.168.100.0 255.255.255.192</p>
+        <p class="bekezdes">default-router 192.168.100.1</p>
+        <p class="bekezdes">dns-server 192.168.100.100</p>
+  <br>      
+        <p class="bekezdes">ip dhcp pool lan2</p>
+        <p class="bekezdes">network 192.168.100.64 255.255.255.224</p>
+        <p class="bekezdes">default-router 192.168.100.65</p>
+        <p class="bekezdes">dns-server 192.168.100.100</p>
+    <p>12. Állítsa be az Ügyfélszolgálat és a Menedzsment számítógépei számára, hogy az IP-címüket automatikusan kapják a DHCP szervertől! A nyomtatónak statikusan állítsa be az adott hálózat utolsó kiosztható IP-címét!</p>
+         <img src="hdpc1.png" alt="HD-PC1 címe" title="HD-PC1 címe"> 
+         <img src="hdpc2.png" alt="HD-PC2 címe" title="HD-PC2 címe"> 
+         <img src="hdpc3.png" alt="HD-PC3 címe" title="HD-PC3 címe"> 
+         <img src="hdpc4.png" alt="HD-PC4 címe" title="HD-PC4 címe"> 
+         <img src="mpc1.png" alt="M-PC1 címe" title="M-PC1 címe"> 
+         <img src="mpc2.png" alt="M-PC2 címe" title="M-PC2 címe"> 
+         <img src="nyomtato.png" alt="nyomtató címe" title="nyomtató címe"> 
+        
+    <p>13. A cégnél a RIP irányítóprotokoll 2-es verziójának használata mellett döntöttek. A forgalomirányítókon állítsa be a forgalomirányítást a következőképpen!</p>
+    <p>a. A HDTD-BR forgalomirányító az ISP felé menő hálózatát ne hirdesse!</p>
+    <p>b. A HDTD-BR forgalomirányítón állítson be alapértelmezett útvonalat az ISP felé! Biztosítsa, hogy az alapértelmezett útvonalat a többi forgalomirányító a RIP protokoll segítségével megtanulja!</p>
+        
+        <p class="bekezdes">hostname Foepulet </p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">passive-interface FastEthernet1/0</p>
+        <p class="bekezdes">passive-interface FastEthernet1/1</p>
+        <p class="bekezdes">network 192.168.100.0</p>
+        <br>
+        <p class="bekezdes">hostname HDTD-BR</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">passive-interface FastEthernet0/1</p>
+        <p class="bekezdes">passive-interface Serial0/0/0</p>
+        <p class="bekezdes">network 192.168.100.0</p>
+        <p class="bekezdes">default-information originate</p>
+    <p>14. A távmunkás az internethez egy WRT300N forgalomirányítóval és kábelmodemmel csatlakozik. A nyilvános IP-címét az ISP-től dinamikusan kapja! Csatlakoztassa a leírásnak és a topológiai ábrának megfelelően az eszközöket!</p>
+    <p>15. Az Otthoni forgalomirányítónak állítsa be a belső hálózaton a 192.168.200.100 IP-címet! Állítsa be a forgalomirányítót DHCP szervernek úgy, hogy az a 192.168.200.200 IP- címtől osszon címeket legfeljebb 5 kliens számára!</p>
+        <img src="otthoni.png" alt="Otthoni router címe" title="Otthoni router címe"> 
+    <p>16. Állítsa be az OtthoniPC számára, hogy az IP-címét automatikusan kapja a DHCP szervertől!</p>
+         <img src="otthonipc.png" alt="Otthoni PC címe" title="Otthoni PC címe"> 
+    <p>17. Az Otthoni WRT300N forgalomirányítón állítsa be a vezeték nélküli hálózatot a következőképpen!</p>
+    <p>a. Az SSID OtthoniWifi legyen!</p>
+         <img src="otthoni2.png" alt="Otthoni wifi SSID" title="Otthoni wifi SSID"> 
+    <p>b. A hitelesítés WPA2/PSK, a titkosítás TKIP segítségével történjen! A kulcs OtthoniTitok123 legyen!</p>
+        <img src="otthoni3.png" alt="Otthoni wifi hitelesítés" title="Otthoni wifi hitelesítés"> 
+    <p>18. Csatlakoztassa az Okostelefon klienst a vezeték nélküli hálózathoz!</p>
+         <img src="okostelefon.png" alt="Okostelefon csatlakoztatása" title="Okostelefon csatlakoztatása"> 
+    <p>19. Minden hálózati eszközön mentse el a konfigurációt, hogy azok az újraindításuk után is megőrizzék a beállításokat!</p>
+         <p class="bekezdes">copy running-config startup-config</p>
+    <p>A hálózat működését a következőképpen tesztelheti:</p>
+    <p>Az internet elérését tesztelheti a belső hálózat kliens gépeiről a webböngészőbe írt inter.net URL címmel vagy a 100.100.100.10 IP-címmel.</p>
+        <img src="teszt1.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt2.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt3.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt4.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt5.png" alt="Internet tesztelése" title="Internet tesztelése">
+    <p>A céges weboldal elérését a távmunkás OtthoniPC-jének webböngészőjében a hdtd.hu (100.100.100.70) címmel tesztelheti.</p>
+    <img src="teszt6.png" alt="A céges weboldal tesztelése" title="A céges weboldal tesztelése">
+    
+         
+    </body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+	<title>Számológép</title>
+    <script>
+    var a=0,b=0,c=0;
+        var muv=0,muvelet=0;
+        var vesz=0;
+        function beszamjegy(szam)
+        {
+            if(document.getElementById("kijelzo").value=="0")
+                document.getElementById("kijelzo").value=szam;
+            else
+                document.getElementById("kijelzo").value+=szam;
+        document.getElementById("hiba").innerHTML=" ";
+        }
+        function vesszo()
+        {
+          if(vesz==0) 
+              if(Math.round(Number(document.getElementById('kijelzo').value))==Number(document.getElementById('kijelzo').value))
+                  {
+                     document.getElementById("kijelzo").value+=".";
+                      vesz=1;
+                  }
+         document.getElementById('hiba').innerHTML=" ";   
+        }
+        function muveletvegzes(m)
+        {
+            switch(m)
+                {
+                    case 1:a=Number(document.getElementById('kijelzo').value);muvelet=1;muv=1;vesz=0;break;
+                    case 2:a=Number(document.getElementById('kijelzo').value);muvelet=2;muv=1;vesz=0;break;
+                    case 3:a=Number(document.getElementById('kijelzo').value);muvelet=3;muv=1;vesz=0;break;
+                    case 4:a=Number(document.getElementById('kijelzo').value);muvelet=4;muv=1;vesz=0;break;
+                }
+            
+            document.getElementById('kijelzo').value="0";
+             document.getElementById('hiba').innerHTML=" ";
+        }
+        function szamol()
+        {
+		 vesz=0;
+            document.getElementById('hiba').innerHTML=" ";   
+            if(muv==1)
+                {
+                    b=Number(document.getElementById('kijelzo').value);
+                    switch(muvelet)
+                        {
+                            case 1:c=a+b;break;
+                            case 2:c=a-b;break;
+                            case 3:c=a*b;break;
+                            case 4:
+                                if(b==0)
+                                    {
+                                        document.getElementById('hiba').innerHTML="0-val nem lehet osztani!"; 
+                                        document.getElementById('kijelzo').value="";
+                                    }
+                                else c=a/b;
+                                break;
+                        }
+                    
+                    document.getElementById('kijelzo').value=c.toString();
+                }
+            
+        }
+        function torles()
+        {
+            document.getElementById('kijelzo').value="0";
+            muv=0;
+            vesz=0;
+            muvelet=0;
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function elojelvalto()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+            c=c*(-1);
+            document.getElementById('kijelzo').value=c.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function negyzet()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+            c=c*c;
+            document.getElementById('kijelzo').value=c.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function negyzetgyok()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+            if(c<0)
+             document.getElementById('hiba').innerHTML="Nem lehet negatív";  
+            else{
+                c=Math.sqrt(c);
+            document.getElementById('kijelzo').value=c.toString();
+            document.getElementById('hiba').innerHTML="";
+            }
+        }
+        function pi()
+        {
+            
+            document.getElementById('kijelzo').value=Math.PI.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function reciprok()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+            if(c==0)
+             document.getElementById('hiba').innerHTML="0-val nem lehet osztani";  
+            else
+            {
+               c=1/c;
+            document.getElementById('kijelzo').value=c.toString(); 
+                document.getElementById('hiba').innerHTML=" ";
+            }
+        }
+        function sin()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+            c=Math.sin(c*Math.PI/180);
+            document.getElementById('kijelzo').value=c.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function cos()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+             c=Math.cos(c*Math.PI/180);
+            document.getElementById('kijelzo').value=a.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+        function tan()
+        {
+            c=Number(document.getElementById('kijelzo').value);
+             c=Math.tan(c*Math.PI/180);
+            document.getElementById('kijelzo').value=c.toString();
+             document.getElementById('hiba').innerHTML=" ";  
+        }
+    </script>
+  <style>
+      .nyomogomb{
+          background-color: green;
+          color: white;
+          padding: 15px 30px;          
+          font-size: 16px;
+          margin: 5px;
+          width: 40px;
+      }
+      input[type=text]{
+          width: 100%;
+          padding: 10px;
+          margin: 5px;
+          text-align: right;
+          font-size: 16px;
+          box-sizing: border-box;
+      }
+      #szamologep{
+          width: 450px;
+          margin: 0 auto;
+          background-color: aquamarine;
+          padding: 10px;
+      }
+      h1{
+          text-align: center;
+      }
+    </style>  
+</head>
+<body>
+<h1>Számológép</h1>
+ <form id="szamologep">
+   <input type="text" id="kijelzo" value="0" readonly> <br>
+     <input type="button" class="nyomogomb" value="X*X" onclick="negyzet()">
+<input type="button" class="nyomogomb" value="sqrt" onclick="negyzetgyok()">
+<input type="button" class="nyomogomb" value="PI" onclick="pi()">
+<input type="button" class="nyomogomb" value="1/X" onclick="reciprok()">
+     <input type="button" class="nyomogomb" value="C" onclick="torles()">
+<br>
+     
+<input type="button" class="nyomogomb" value="7" onclick="beszamjegy(7)">
+<input type="button" class="nyomogomb" value="8" onclick="beszamjegy(8)">
+<input type="button" class="nyomogomb" value="9" onclick="beszamjegy(9)">
+<input type="button" class="nyomogomb" value="/" onclick="muveletvegzes(4)">
+  <input type="button" class="nyomogomb" value="sin" onclick="sin()">   
+   
+<br>
+
+     <input type="button" class="nyomogomb" value="4" onclick="beszamjegy(4)">
+<input type="button" class="nyomogomb" value="5" onclick="beszamjegy(5)">
+<input type="button" class="nyomogomb" value="6" onclick="beszamjegy(6)">
+<input type="button" class="nyomogomb" value="*" onclick="muveletvegzes(3)">
+      <input type="button" class="nyomogomb" value="cos" onclick="cos()"> 
+     <br>
+     
+        <input type="button" class="nyomogomb" value="1" onclick="beszamjegy(1)">
+<input type="button" class="nyomogomb" value="2" onclick="beszamjegy(2)">
+<input type="button" class="nyomogomb" value="3" onclick="beszamjegy(3)">
+<input type="button" class="nyomogomb" value="-" onclick="muveletvegzes(2)">
+         <input type="button" class="nyomogomb" value="tan" onclick="tan()"> <br>
+     
+        <input type="button" class="nyomogomb" value="+-" onclick="elojelvalto()">
+        <input type="button" class="nyomogomb" value="0" onclick="beszamjegy(0)">
+<input type="button" class="nyomogomb" value="," onclick="vesszo()">
+<input type="button" class="nyomogomb" value="+" onclick="muveletvegzes(1)">
+<input type="button" class="nyomogomb" value="=" onclick="szamol()"><br>
+     <p id="hiba"></p>
+    </form>   
+</body>
+</html>

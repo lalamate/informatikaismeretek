@@ -1,0 +1,8 @@
+label,input{
+    font-size: 26px;
+}
+input{
+    width: 80px;
+    padding: 2px;
+    border-radius: 5px;
+}

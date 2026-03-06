@@ -1,0 +1,70 @@
+@charset "utf-8";
+/* CSS Document */
+
+body
+{
+    background-image: url(2cellos.jpg);
+    background-repeat:repeat-y;
+    background-position: top;
+    background-position: left;
+    background-color: #1C2222;
+	background-size: auto 35%;
+	line-height:2em;
+    font-family: "Lucida Console", Monaco, monospace ;
+}
+.kepek{
+    width: 20%;
+    float: right;
+    margin-left: 5%;
+}
+#tartalom
+{
+	background-color: rgba(255,255,255,0.7);
+	box-shadow: 10px 10px 10px 5px rgba(0,0,0,0.7);
+    width: 45%;
+    margin-left: 45%;
+    margin-top: 2%;
+    padding: 25px;
+}
+#bal{
+    width: 20%;
+}
+h2, dt
+{
+	font-variant:small-caps;
+    color: #16203b;
+    font-size: x-large;
+    font-weight: bold;
+}
+dd,p{
+    text-align: justify;
+}
+ul
+{
+	list-style-position:inside;
+    list-style-image: url(BassKey.png);
+}
+
+ol
+{
+	list-style-type:georgian;
+	list-style-position:inside;
+}
+
+.tabla
+{
+	width:100%;
+}
+
+hr
+{
+	width:100%;
+	border-color:#16203b;	
+}
+
+iframe
+{
+	width:560px;
+	height:315px; 
+}
+

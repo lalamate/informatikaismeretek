@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+<title>Autóbérlés adatbázis feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       img{
+           width: 600px;
+       }
+       
+       
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+      <a href="index.html"> vissza a kezdőlapra</a>   
+    
+    <h1>Autóbérlés adatbázis feladat</h1>
+         <a href="https://drive.google.com/open?id=1t5BXO-W4YUT53t_zPq2HzFT-DAWddgc9" target="_blank">feladat letöltése</a><br>
+         <a href="autoberlesadatbazis/autoberlesadatbazis.zip">forrás és megoldás letöltése</a><br>
+        
+        <img src="autoberlesadatbazis/kapcsolatok.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        <h1>Feladatok</h1>
+        <p>Hozzon létre egy megoldas.sql nevű szöveges állományt!</p>
+        <p>Hozzon létre egy új adatbázist autoberles néven, a létrehozó SQL utasítást másolja be a megoldas.sql fájlba!</p>
+        <p>CREATE DATABASE autoberles DEFAULT CHARACTER SET utf8 COLLATE utf8_hungarian_ci;</p>
+        <p>Hozza létre az alábbi táblákat, ügyeljen arra, hogy a táblák közötti kapcsolatok, idegen kulcsok is definiálásra kerüljenek! A létrehozó SQL utasításokat másolja be a megoldas.sql fájlba!</p>
+       <img src="autoberlesadatbazis/berloktablaterv.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        <p>CREATE TABLE `autoberles`.`berlok` ( `id` INT NOT NULL AUTO_INCREMENT ,  `nev` VARCHAR(100) NOT NULL ,  `jogositvanyszama` VARCHAR(15) NOT NULL ,  `telefonszam` VARCHAR(20) NULL ,  `szuletesiido` DATE NOT NULL ,  `lakcim` VARCHAR(50) NOT NULL ,    PRIMARY KEY  (`id`)) ENGINE = InnoDB;</p>
+         <img src="autoberlesadatbazis/autoktablaterv.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        <p>CREATE TABLE `autoberles`.`berlok` ( `id` INT NOT NULL AUTO_INCREMENT ,  `nev` VARCHAR(100) NOT NULL ,  `jogositvanyszama` VARCHAR(15) NOT NULL ,  `telefonszam` VARCHAR(20) NULL ,  `szuletesiido` DATE NOT NULL ,  `lakcim` VARCHAR(50) NOT NULL ,    PRIMARY KEY  (`id`)) ENGINE = InnoDB;</p>
+        <img src="autoberlesadatbazis/kolcsonzestablaterv.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        <p>CREATE TABLE `autoberles`.`berlok` ( `id` INT NOT NULL AUTO_INCREMENT ,  `nev` VARCHAR(100) NOT NULL ,  `jogositvanyszama` VARCHAR(15) NOT NULL ,  `telefonszam` VARCHAR(20) NULL ,  `szuletesiido` DATE NOT NULL ,  `lakcim` VARCHAR(50) NOT NULL ,    PRIMARY KEY  (`id`)) ENGINE = InnoDB;</p>
+         <p>Az autókölcsönzőnek jelenleg 4 autója van. Hozza létre a négy rekordot az autok táblában! A rekordok beszúrását végző SQL utasítás(oka)t másolja be a megoldas.sql állományba!</p>
+        <img src="autoberlesadatbazis/autoktablafeladat.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        
+        <p>INSERT INTO `autok` (`id`, `rendszam`, `tipus`, `evjarat`, `szin`) VALUES (NULL, 'ABC456', 'Ford Ka', '2003', 'Pink'), (NULL, 'ABC123', 'Volkswagen Golf', '2011', 'Fehér'), (NULL, 'ABC157', 'Ford Mondeo', '2015', 'Fekete'),(NULL, 'ABC448', 'Volkswagen Golf', '2012', 'Kék');</p>
+        <p>Szúrja be a berlok táblába az alábbi két ügyfelet, a művelethez szükséges SQL utasítás(oka)t másolja be a megoldas.sql állományba!</p>
+    <img src="autoberlesadatbazis/berloktablafeladat.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+   
+        <p>INSERT INTO `berlok` (`id`, `nev`, `jogositvanyszama`, `telefonszam`, `szuletesiido`, `lakcim`) VALUES (NULL, 'Kandúr Károly', 'LR337157', '06-41-334112', '', ''), (NULL, 'Gipsz Jakab', 'VE445112', '06-41-555223', '', '');</p>
+        <p>Rögzítse a kolcsonzes táblába az alábbi eseményeket, a művelethez szükséges SQL utasítás(oka)t másolja be a megoldas.sql állományba!
+            </p>
+        <ul>
+            <li> Kandúr Károly kikölcsönözte 2017. 04. 23-án az ABC157 rendszámú Ford Mondeót. A napi díj: 12 500 Ft.</li>
+            <li> Gipsz Jakab 2017. 04. 25-én bérbe vette az ABC123 rendszámú Golfot, a napi díja: 9999 Ft.</li>
+            <li> Kandúr Károly visszahozta a nála lévő autót 2017. 04. 28-án, így összesen 6 napot volt nála.</li>
+       </ul> 
+        <p> INSERT INTO `kolcsonzes` (`id`, `berloid`, `autoid`, `berletkezdete`, `napokszama`, `napidij`) VALUES (NULL, '1', '4', '2017-04-23', NULL, '12500'), (NULL, '2', '3', '2017-04-25', NULL, '9999');</p>
+        <p>UPDATE `kolcsonzes` SET `napokszama` = '6' WHERE `kolcsonzes`.`id` = 1;</p>
+         <img src="autoberlesadatbazis/kolcsonzestabla.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+        
+        <p>Készítse el az alábbi lekérdezéseket, a művelethez szükséges SQL utasítás(oka)t másolja be a megoldas.sql állományba!
+            </p>
+        <ul>
+            <li>Készítsen lekérdezést, amely megjeleníti, hogy Kandúr Károlynak mekkora bérleti díjat kellett fizetnie!</li>
+            <li>Készítsen lekérdezést, amely megjeleníti az éppen kölcsönzés alatt lévő autó rendszámát és a bérlő nevét!</li>
+       </ul>
+        <p>Megoldás</p>
+        <p>SELECT berlok.nev,kolcsonzes.napokszama*kolcsonzes.napidij AS bérletidíj FROM berlok INNER JOIN kolcsonzes ON berlok.id=kolcsonzes.berloid WHERE berlok.nev="Kandúr Károly"</p>
+         <img src="autoberlesadatbazis/lekerdezes1.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+          <p>SELECT berlok.nev,autok.rendszam FROM berlok INNER JOIN kolcsonzes ON berlok.id=kolcsonzes.berloid INNER JOIN autok ON autok.id=kolcsonzes.autoid WHERE kolcsonzes.napokszama IS NULL</p>
+         <img src="autoberlesadatbazis/lekerdezes2.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">
+    </body>
+</html>

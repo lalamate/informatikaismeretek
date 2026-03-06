@@ -1,0 +1,344 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>K&eacute;pgal&eacute;ria K&eacute;sz&iacute;tette: Borsos Lajos</title>
+    <script type="text/javascript" src="js/prototype.js"></script>
+    <script type="text/javascript" src="js/scriptaculous.js?load=effects"></script>
+    <script type="text/javascript" src="js/lightbox.js"></script>
+    <link rel="stylesheet" href="css/lightbox.css" type="text/css" media="screen" />
+
+<style type="text/css">
+<!--
+body {
+	background-color: #000033;
+}
+body,td,th {
+	color: #99FFCC;
+	font-size: 18px;
+}
+-->
+</style>
+<script>
+
+  var ido = new Date();
+  var ev = ido.getYear();
+  var ho = ido.getMonth();
+  var nap = ido.getDate();
+  var napszam = ido.getDay();
+
+  if (ev<1900) {
+    ev+=1900;
+  }
+
+  function honev(ho) {
+    var month = new Array("január", "február", "március", "április", "május", "június",
+    "július", "augusztus", "szeptember", "október", "november", "december");
+    return month[ho];
+  }
+
+  function napnev(szam) {
+    var napnevek = new Array("vasárnap", "hétfo", "kedd", "szerda", "csütörtök",
+    "péntek", "szombat", "vasárnap");
+    return napnevek[szam];
+  }
+
+  function nevnap(evben,hoban,napon) {
+    if (hoban==1) {
+      var napok = new Array("Fruzsina", "Ábel", "Genovéva és Benjámin", "Titusz és Leona",
+      "Simon", "Boldizsár", "Attila és Ramóna", "Gyöngyvér", "Marcell", "Melánia", "Ágota",
+      "Erno", "Veronika", "Bódog", "Lóránt és Loránd", "Gusztáv", "Antal és Antónia",
+      "Piroska", "Sára és Márió", "Fábián és Sebestyén", "Ágnes", "Vince és Artúr",
+      "Zelma és Rajmund", "Timót", "Pál", "Vanda és Paula", "Angelika", "Károly és Karola",
+      "Adél", "Martina és Gerda", "Marcella", "Ignác");
+    }
+    else if (hoban==2) {
+      if (evben!=2008 && evben!=2012) {
+        var napok=new Array("Ignác", "Karolina és Aida", "Balázs", "Ráhel és Csenge",
+          "Ágota és Ingrid",
+          "Dorottya és Dóra", "Tódor és Rómeó", "Aranka", "Abigél és Alex", "Elvira",
+          "Bertold és Marietta", "Lívia és Lídia", "Ella és Linda", "Bálint és Valentin",
+          "Kolos és Georgina", "Julianna és Lilla", "Donát", "Bernadett", "Zsuzsanna",
+          "Aladár és Álmos", "Eleonóra", "Gerzson", "Alfréd",
+          "Mátyás", "Géza", "Edina", "Ákos és Bátor", "Elemér", "Albin")
+      }
+      else {
+        var napok=new Array("Ignác", "Karolina és Aida", "Balázs", "Ráhel és Csenge",
+          "Ágota és Ingrid",
+          "Dorottya és Dóra", "Tódor és Rómeó", "Aranka", "Abigél és Alex", "Elvira",
+          "Bertold és Marietta", "Lívia és Lídia", "Ella és Linda", "Bálint és Valentin",
+          "Kolos és Georgina", "Julianna és Lilla", "Donát", "Bernadett", "Zsuzsanna",
+          "Aladár és Álmos", "Eleonóra", "Gerzson", "Alfréd",
+          "senki sem (szokonap)", "Mátyás", "Géza", "Edina", "Ákos és Bátor", "Elemér",
+          "Albin")
+      }
+    }
+    else if (hoban==3) {
+      var napok=new Array("Albin", "Lujza", "Kornélia", "Kázmér", "Adorján és Adrián",
+        "Leonóra és Inez",
+        "Tamás", "Zoltán", "Franciska és Fanni", "Ildikó", "Szilárd",
+        "Gergely", "Krisztián és Ajtony", "Matild", "Kristóf",
+        "Henrietta", "Gertrúd és Patrik", "Sándor és Ede", "József és Bánk", "Klaudia",
+        "Benedek", "Beáta és Izolda", "Emoke", "Gábor és Karina", "Irén és Irisz",
+        "Emánuel", "Hajnalka", "Gedeon és Johanna", "Auguszta", "Zalán", "Árpád", "Hugó")
+    }
+    else if (hoban==4) {
+      var napok=new Array("Hugó", "Áron", "Buda és Richárd", "Izidor", "Vince",
+        "Vilmos és Bíborka",
+        "Herman", "Dénes", "Erhard", "Zsolt", "Leó és Szaniszló", "Gyula", "Ida",
+        "Tibor", "Anasztázia és Tas", "Csongor", "Rudolf", "Andrea és Ilma", "Emma",
+        "Tivadar", "Konrád", "Csilla és Noémi", "Béla", "György", "Márk", "Ervin",
+        "Zita", "Valéria", "Péter", "Katalin és Kitti", "Fülöp és Jakab")
+    }
+    else if (hoban==5) {
+      var napok=new Array("Fülöp és Jakab", "Zsigmond", "Tímea és Irma", "Mónika és Flórián",
+        "Györgyi", "Ivett és Frida", "Gizella", "Mihály", "Gergely", "Ármin és Pálma",
+        "Ferenc", "Pongrác", "Szervác és Imola", "Bonifác", "Zsófia és Szonja",
+        "Mózes és Botond", "Paszkál", "Erik és Alexandra", "Ivó és Milán",
+        "Bernát és Felícia", "Konstantin", "Júlia és Rita", "Dezso", "Eszter és Eliza",
+        "Orbán", "Fülöp és Evelin", "Hella", "Emil és Csanád", "Magdolna",
+        "Janka és Zsanett", "Angéla és Petronella", "Tünde")
+    }
+    else if (hoban==6) {
+      var napok=new Array("Tünde", "Kármen és Anita", "Klotild", "Bulcsú", "Fatime",
+        "Norbert és Cintia",
+        "Róbert", "Medárd", "Félix", "Margit és Gréta", "Barnabás", "Villo",
+        "Antal és Anett", "Vazul", "Jolán és Vid", "Jusztin", "Laura és Alida",
+        "Arnold és Levente", "Gyárfás", "Rafael", "Alajos és Leila", "Paulina",
+        "Zoltán", "Iván", "Vilmos", "János és Pál", "László", "Levente és Irén",
+        "Péter és Pál", "Pál", "Tihamér és Annamária")
+    }
+    else if (hoban==7) {
+      var napok=new Array("Tihamér és Annamária", "Ottó", "Kornél és Soma", "Ulrik",
+        "Emese és Sarolta",
+        "Csaba", "Appolónia", "Ellák", "Lukrécia", "Amália", "Nóra és Lili",
+        "Izabella és Dalma", "Jeno", "Ors és Stella", "Henrik és Roland", "Valter",
+        "Endre és Elek", "Frigyes", "Emília", "Illés", "Dániel és Daniella",
+        "Magdolna", "Lenke", "Kinga és Kincso", "Kristóf és Jakab", "Anna és Anikó",
+        "Olga és Liliána", "Szabolcs", "Márta és Flóra", "Judit és Xénia", "Oszkár", "Boglárka")
+    }
+    else if (hoban==8) {
+      var napok=new Array("Boglárka", "Lehel", "Hermina", "Domonkos és Dominika", "Krisztina",
+        "Berta és Bettina", "Ibolya", "László", "Emod", "Lörinc",
+        "Zsuzsanna és Tiborc", "Klára", "Ipoly", "Marcell", "Mária", "Ábrahám",
+        "Jácint", "Ilona", "Huba", "István", "Sámuel és Hajna",
+        "Menyhért és Mirjam", "Bence", "Bertalan", "Lajos és Patrícia", "Izsó",
+        "Gáspár", "Ágoston", "Beatrix és Erna", "Rózsa", "Erika és Bella", "Egyed és Egon")
+    }
+    else if (hoban==9) {
+      var napok= new Array("Egyed és Egon", "Rebeka és Dorina", "Hilda", "Rozália",
+        "Viktor és Lorinc",
+        "Zakariás", "Regina", "Mária és Adrienn", "Ádám", "Nikolett és Hunor",
+        "Teodóra", "Mária", "Kornél", "Szeréna és Roxána", "Eniko és Melitta", "Edit",
+        "Zsófia", "Diána", "Vilhelmina", "Friderika", "Máté és Mirella", "Móric",
+        "Tekla", "Gellért és Mercédesz", "Eufrozina és Kende", "Jusztina", "Adalbert",
+        "Vencel", "Mihály", "Jeromos", "Malvin")
+    }
+    else if (hoban==10) {
+      var napok= new Array("Malvin", "Petra", "Helga", "Ferenc", "Aurél", "Brúnó és Renáta",
+        "Amália",
+        "Koppány", "Dénes", "Gedeon", "Brigitta", "Miksa", "Kálmán és Ede", "Helén",
+        "Teréz", "Gál", "Hedvig", "Lukács", "Nándor", "Vendel", "Orsolya", "Elod",
+        "Gyöngyi", "Salamon", "Blanka és Bianka", "Dömötör",
+        "Szabina", "Simon és Szimonetta", "Nárcisz", "Alfonz", "Farkas", "Marianna")
+    }
+    else if (hoban==11) {
+      var napok=new Array("Marianna", "Achilles", "Gyozo", "Károly", "Imre", "Lénárd",
+        "Rezso",
+        "Zsombor", "Tivadar", "Réka", "Márton", "Jónás és Renátó", "Szilvia",
+        "Aliz", "Albert és Lipót", "Ödön", "Hortenzia és Gergo", "Jeno", "Erzsébet",
+        "Jolán", "Olivér", "Cecília", "Kelemen és Klementina", "Emma", "Katalin",
+        "Virág", "Virgil", "Stefánia", "Taksony", "András és Andor", "Elza")
+    }
+    else if (hoban==12) {
+      var napok=new Array("Elza", "Melinda és Vivien", "Ferenc és Olívia", "Borbála és Barbara",
+        "Vilma",
+        "Miklós", "Ambrus", "Mária", "Natália", "Judit", "Árpád", "Gabriella",
+        "Luca és Otília", "Szilárda", "Valér", "Etelka és Aletta", "Lázár és Olimpia",
+        "Auguszta", "Viola", "Teofil", "Tamás", "Zéno", "Viktória", "Ádám és Éva",
+        "Eugénia", "István", "János", "Kamilla", "Tamás és Tamara", "Dávid", "Szilveszter",
+        "Fruzsina")
+    }
+
+    return napok[napon];
+  }
+
+</script>
+</head>
+
+<body>
+<div align="center">
+  <p><em><strong>Képgaléria Készítette: Borsos Lajos </strong></em></p>
+  <table width="800" border="0">
+    <tr>
+      <td><object id ="flashMovie" 
+   codebase = "http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" 
+   height = "172" 
+   width = "148"
+   classid = "clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" viewastext>
+        <param name="Movie" value="ora_1.swf" />
+        <param name="Src" value="ora_1.swf" />
+        <param name="BGColor" value="#FFFFFF" />
+        <embed id = "EmbedflashMovie"
+          src = "ora_1.swf" 
+          quality = "high" 
+          bgcolor = "#FFFFFF" 
+          width = "148" 
+          height = "172" 
+          type = "application/x-shockwave-flash" 
+          pluginspace = "http://www.macromedia.com/go/getflashplayer"> </embed>
+      </object></td>
+      <td> <script language="JavaScript" type="text/javascript">
+document.write('A mai dátum: <b>' + ev + '. ' + honev(ho) + ' ' + nap +
+  '</b>,  ' + napnev(napszam) + '.<br><br> Ezen a' +
+  ' napon <font color="crimson"><b>' +  nevnap(ev,ho+1,nap-1) +
+  '</b></font> ünnepli névnapját.');
+
+  </script>&nbsp;</td>
+      <td><script language="JavaScript" type="text/javascript">
+monthnames = new Array(
+"Január",
+"Februrár",
+"Március",
+"Április",
+"Május",
+"Június",
+"Július",
+"Augusztus",
+"Szeptember",
+"Október",
+"November",
+"December");
+var linkcount=0;
+function addlink(month, day, href) {
+var entry = new Array(3);
+entry[0] = month;
+entry[1] = day;
+entry[2] = href;
+this[linkcount++] = entry;
+}
+Array.prototype.addlink = addlink;
+linkdays = new Array();
+monthdays = new Array(12);
+monthdays[0]=31;
+monthdays[1]=28;
+monthdays[2]=31;
+monthdays[3]=30;
+monthdays[4]=31;
+monthdays[5]=30;
+monthdays[6]=31;
+monthdays[7]=31;
+monthdays[8]=30;
+monthdays[9]=31;
+monthdays[10]=30;
+monthdays[11]=31;
+todayDate=new Date();
+thisday=todayDate.getDay();
+thismonth=todayDate.getMonth();
+thisdate=todayDate.getDate();
+thisyear=todayDate.getYear();
+thisyear = thisyear % 100;
+thisyear = ((thisyear < 50) ? (2000 + thisyear) : (1900 + thisyear));
+if (((thisyear % 4 == 0) 
+&& !(thisyear % 100 == 0))
+||(thisyear % 400 == 0)) monthdays[1]++;
+startspaces=thisdate;
+while (startspaces > 7) startspaces-=7;
+startspaces = thisday - startspaces + 1;
+if (startspaces < 0) startspaces+=7;
+document.write("<table border=2 bgcolor=blue ");
+document.write("bordercolor=black><font color=black>");
+document.write("<tr><td colspan=7><center><strong>" 
++ monthnames[thismonth] + " " + thisyear 
++ "</strong></center></font></td></tr>");
+document.write("<tr>");
+document.write("<td align=center>V</td>");
+document.write("<td align=center>H</td>");
+document.write("<td align=center>K</td>");
+document.write("<td align=center>Sze</td>");
+document.write("<td align=center>Cs</td>");
+document.write("<td align=center>P</td>");
+document.write("<td align=center>Szo</td>"); 
+document.write("</tr>");
+document.write("<tr>");
+for (s=0;s<startspaces;s++) {
+document.write("<td>&nbsp</td>");
+}
+count=1;
+while (count <= monthdays[thismonth]) {
+for (b = startspaces;b<7;b++) {
+linktrue=false;
+document.write("<td>");
+for (c=0;c<linkdays.length;c++) {
+if (linkdays[c] != null) {
+if ((linkdays[c][0]==thismonth + 1) && (linkdays[c][1]==count)) {
+document.write("<a href=\"" + linkdays[c][2] + "\">");
+linktrue=true;
+      }
+   }
+}
+if (count==thisdate) {
+document.write("<font color='FF0000'><strong>");
+}
+if (count <= monthdays[thismonth]) {
+document.write(count);
+}
+else {
+document.write("&nbsp");
+}
+if (count==thisdate) {
+document.write("</strong></font>");
+}
+if (linktrue)
+document.write("</a>");
+document.write("</td>");
+count++;
+}
+document.write("</tr>");
+document.write("<tr>");
+startspaces=0;
+}
+document.write("</table></p>");
+      </script></td>
+    </tr>
+  </table>
+  </div>
+<div align="center">
+ 
+  <table width="200" border="0">
+    <tr>
+      <td><div align="center"><a href="galeria_1/kep_1.jpg" rel="lightbox[csoport]" title="Alaszkai jéghegyek">
+      <img src="galeria_1/kicsik/kep_1.jpg" border="0">
+    </a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_2.jpg" rel="lightbox[csoport]" title="Amazonia"><img src="galeria_1/kicsik/kep_2.jpg" width="121" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_3.jpg" rel="lightbox[csoport]" title="Bagoly"><img src="galeria_1/kicsik/kep_3.jpg" width="96" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_4.jpg" rel="lightbox[csoport]" title="Bálna"><img src="galeria_1/kicsik/kep_4.jpg" width="108" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_5.jpg" rel="lightbox[csoport]" title="Cica"><img src="galeria_1/kicsik/kep_5.jpg" width="96" height="80" border="0" /></a></div></td>
+    </tr>
+    <tr>
+      <td><div align="center"><a href="galeria_1/kep_6.jpg" rel="lightbox[csoport]" title="Daruk"><img src="galeria_1/kicsik/kep_6.jpg" width="112" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_7.jpg" rel="lightbox[csoport]" title="Homokdunék"><img src="galeria_1/kicsik/kep_7.jpg" width="99" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_8.jpg" rel="lightbox[csoport]" title="jéghegyek"><img src="galeria_1/kicsik/kep_8.jpg" width="111" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_9.jpg" rel="lightbox[csoport]" title="Kenguruk"><img src="galeria_1/kicsik/kep_9.jpg" width="120" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_10.jpg" rel="lightbox[csoport]" title="Laptop"><img src="galeria_1/kicsik/kep_10.jpg" width="121" height="80" border="0" /></a></div></td>
+    </tr>
+    <tr>
+      <td><div align="center"><a href="galeria_1/kep_11.jpg" rel="lightbox[csoport]" title="oroszlán"><img src="galeria_1/kicsik/kep_11.jpg" width="120" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_12.jpg" rel="lightbox[csoport]" title="Malom"><img src="galeria_1/kicsik/kep_12.jpg" width="108" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_13.jpg" rel="lightbox[csoport]" title="Kongó"><img src="galeria_1/kicsik/kep_13.jpg" width="120" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_14.jpg" rel="lightbox[csoport]" title="Páva"><img src="galeria_1/kicsik/kep_14.jpg" width="99" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_15.jpg" rel="lightbox[csoport]" title="Sydney"><img src="galeria_1/kicsik/kep_15.jpg" width="120" height="80" border="0" /></a></div></td>
+    </tr>
+    <tr>
+      <td><div align="center"><a href="galeria_1/kep_16.jpg" rel="lightbox[csoport]" title="táncosok"><img src="galeria_1/kicsik/kep_16.jpg" width="121" height="80" border="0" /></a></div></td>
+      <td><div align="center"><a href="galeria_1/kep_17.jpg" rel="lightbox[csoport]" title="villámlás"><img src="galeria_1/kicsik/kep_17.jpg" width="121" height="80" border="0" /></a></div></td>
+      <td><div align="center">
+       
+      </div></td>
+      <td><div align="center"></div></td>
+      <td><div align="center"></div></td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>

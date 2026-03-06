@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hu">
+    
+    <head>
+        <meta charset="utf-8">
+       
+        <title>2Cellos</title>
+       <style>
+           .kep{
+               width: 20%;
+           }
+           .kozepre{
+               text-align: center;
+           }
+        </style> 
+       <script>
+        function kepcsere(){
+            document.kepek.src="hauser.jpg";
+            document.kepek.title="Stjepan Hauser";
+        }
+           function eredetikep(){
+             document.kepek.src="luka.jpg";
+            document.kepek.title="Luka Sulic";  
+           }
+        </script>
+    </head>
+    <body>
+        
+         <p class="kozepre">
+       <img onmousemove="kepcsere();" onmouseout="eredetikep();" src="luka.jpg" name="kepek" id="kepek" alt="Luka Sulic" title="Luka Sulic" class="kep"> 
+        </p>
+
+    </body>
+</html>

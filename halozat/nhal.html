@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>NHal-O feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+      
+       
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+     <h1>NHal-O feladat</h1>
+        <p><a href="nhalforras.pkt">Forrás letöltése</a></p>
+        <p><a href="nhalkesz.pkt">Megoldás letöltése</a></p>
+<p>Egy magyarországi vállalat hálózatának tervezésével bízták meg. A cég két épületben rendelkezik irodákkal, és egy üzlete is van. Az üzletben csak vezeték nélküli hozzáférést kell biztosítani. Feladata, hogy a megadott tervek alapján szimulációs programmal elkészítse a vállalat teszthálózatát. Munkáját nhalo néven mentse az Ön által használt szimulációs program alapértelmezett formátumában!</p>
+ <img src="nhal1.png" alt="topológia" title="Topológia">
+ <img src="nhal2.png" alt="Hálózati címzés" title="Hálózati címzés">
+ 
+        <h1>Beállítások</h1>
+        <p>1. A szimulációs programban válassza ki a feladat megoldásához szükséges eszközöket a következő információk alapján:</p>
+        <p>a. A forgalomirányítók rendelkezzenek minimum két Ethernet interfésszel, amelyek legalább 100 Mb/s sebességűek, valamint két szinkron soros interfésszel!</p>
+        <p>b. A kapcsolók legalább 8 portosak legyenek!</p>
+        <p>c. A vezeték nélküli hálózatot az üzletben egy vezeték nélküli forgalomirányító (SOHO forgalomirányító) biztosítsa!</p>
+        <p>2. A kiválasztott eszközöket kösse össze a topológiai ábrának megfelelően!</p>
+        <p>3. A hálózati eszközökön (kapcsolók, forgalomirányítók) a konfigurációban megjelenő eszköznév a topológiai ábrának megfelelő név legyen (kivéve a vezeték nélküli forgalomirányítón)!</p>
+        <p>4. Állítsa be a forgalomirányítók és a kapcsolók, illetve az UZLET vezeték nélküli forgalomirányító IP-címeit a táblázatnak és a topológiai ábrának megfelelően!</p>
+        <img src="hatar1.png" alt="Hatar forgalomirányító" title="Hatar forgalomirányító">
+        <img src="hatar2.png" alt="Hatar forgalomirányító" title="Hatar forgalomirányító">
+        <img src="hatar3.png" alt="Hatar forgalomirányító" title="Hatar forgalomirányító">
+        <img src="hatar4.png" alt="Hatar forgalomirányító" title="Hatar forgalomirányító">
+        <p class="bekezdes">Swh Switch</p>
+        <p class="bekezdes">interface Vlan1</p>
+ <p class="bekezdes">ip address 192.168.0.2 255.255.255.0</p>
+ <p class="bekezdes">no shutdown</p>
+ <p class="bekezdes">exit</p>
+<p class="bekezdes">ip default-gateway 192.168.0.1</p>
+        <img src="hpc1.png" alt="hpc1" title="hpc1"><br>
+        <img src="epulet11.png" alt="Epület1 forgalomirányító" title="Epület1 forgalomirányító">
+        <img src="epulet12.png" alt="Epület1 forgalomirányító" title="Epület1 forgalomirányító">
+        <img src="epulet22.png" alt="Epület2 forgalomirányító" title="Epület2 forgalomirányító">
+        <img src="epulet22.png" alt="Epület2 forgalomirányító" title="Epület2 forgalomirányító">
+         <img src="pc21.png" alt="pc21" title="pc21"><br>
+         <img src="uzlet1.png" alt="Üzlet forgalomirányító" title="Üzlet forgalomirányító">
+        <img src="uzlet2.png" alt="Üzlet forgalomirányító" title="Üzlet forgalomirányító">
+        <p>5. A HATAR forgalomirányítónál és az SWH kapcsolónál biztosítani kell a távoli – telnet protokollon keresztüli – elérést. A távoli eléréshez használt jelszó Hal-0vty legyen!</p>
+        <p>6. A HATAR forgalomirányítónál és az SWH kapcsolónál a privilegizált módot védő jelszó a Hal-0ena legyen!</p>
+        <p class="bekezdes">hostname Hatar</p>
+        <p class="bekezdes">enable password Hal-0ena</p>
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password Hal-0vty</p>
+        <p class="bekezdes">login</p>
+       <br><br>
+        <p class="bekezdes">hostname Swh</p>
+        <p class="bekezdes">enable password Hal-0ena</p>
+        <p class="bekezdes">line vty 0 15</p>
+        <p class="bekezdes">password Hal-0vty</p>
+        <p class="bekezdes">login</p>
+        <p>7. Állítsa be a PC21 és a HPC1 számára az IP konfigurációt a táblázat alapján! A DNS szerver címe 4.4.4.4 legyen!</p>
+        <p>8. Az 1-es épületben a 192.168.1.0 hálózatban az EPULET1 forgalomirányító DHCP szerverfunkciókat lát el. A DHCP szervernél a következő beállításokat kell elvégeznie:</p>
+        <p>a. Az első 99 címet ne ossza ki a kliensek számára!</p>
+        <p>b. A DNS szerver címe: 4.4.4.4 legyen!</p>
+        <p class="bekezdes">hostname Epulet1</p>
+
+        <p class="bekezdes">ip dhcp excluded-address 192.168.1.1 192.168.1.99</p>
+
+        <p class="bekezdes">ip dhcp pool lan1</p>
+        <p class="bekezdes">network 192.168.1.0 255.255.255.0</p>
+        <p class="bekezdes">default-router 192.168.1.1</p>
+        <p class="bekezdes">dns-server 4.4.4.4</p>
+        <p>9. Állítsa be a PC11 és a PC12 számítógép számára, hogy IP-címét automatikusan kapja a DHCP szervertől!</p>
+        <img src="pc11.png" alt="pc11" title="pc11"><br>
+        <img src="pc12.png" alt="pc12" title="pc12"><br>
+        <p>10. A cégnél dinamikus forgalomirányítást kívánnak alkalmazni. Állítsa be a RIP forgalomirányító protokoll 2-es verzióját a forgalomirányítókon!</p>
+        <p class="bekezdes">
+        hostname Epulet1<br>
+router rip<br>
+ version 2<br>
+ passive-interface GigabitEthernet0/0<br>
+ network 172.30.0.0<br>
+ network 192.168.1.0<br>
+<br>
+hostname Epulet1<br>
+router rip<br>
+ version 2<br>
+ passive-interface GigabitEthernet0/0<br>
+ network 172.30.0.0<br>
+ network 192.168.2.0<br>
+<br>
+hostname Hatar<br>
+router rip<br>
+ version 2<br>
+ passive-interface GigabitEthernet0/0<br>
+ passive-interface GigabitEthernet0/1<br>
+ network 172.30.0.0<br>
+ network 192.168.0.0<br></p>
+<p>11. Az UZLET vezeték nélküli forgalomirányító esetén a következő általános beállításokat kell elvégeznie:
+    a. A belső hálózatban a forgalomirányító DHCP szerver funkciókat lát el. Állítsa be úgy a DHCP szolgáltatást, hogy a 192.168.3.10-es IP-címtől a 192.168.3.25-ös IP-címig osszon IP-címet a forgalomirányító! A DNS szerver címe 4.4.4.4 legyen!</p>
+        <img src="uzlet2.png" alt="Üzlet forgalomirányító" title="Üzlet forgalomirányító">
+        <p>12. Az UZLET vezeték nélküli forgalomirányítón vezeték nélküli hozzáférést is biztosítanak. Állítsa be a vezeték nélküli hálózatot a következőképpen!</p>
+        <p>a. Az SSID nhalowifi legyen!</p>
+        <img src="uzlet3.png" alt="Üzlet forgalomirányító wifi beállítás" title="Üzlet forgalomirányító wifi beállítás">
+        <p>b. A hitelesítés WPA2/PSK, a titkosítás AES segítségével történjen! A kulcs nvezhal0 legyen!</p>
+        <img src="uzlet4.png" alt="Üzlet forgalomirányító wifi beállítás" title="Üzlet forgalomirányító wifi beállítás">
+        <p>13. Csatlakoztassa a Laptop klienst a vezeték nélküli hálózathoz, és állítsa be, hogy IP-címét automatikusan kapja az UZLET DHCP szervertől!</p>
+         <img src="laptop.png" alt="laptop beállítás" title="laptop beállítás">
+        <p>14. Minden hálózati eszközön mentse el a konfigurációt, hogy azok újraindításuk után is megőrizzék a beállításokat!</p>
+        <p class="bekezdes">copy running-config startup-config</p>
+
+      
+    
+         
+    </body>
+</html>

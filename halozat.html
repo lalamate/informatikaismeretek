@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+    <title>Hálózatfeladatok</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+    <style>
+        .banner {
+
+            height: 100px;
+
+        }
+
+        nav {
+            background-color: blue;
+            position: fixed;
+            z-index: 5;
+        }
+
+        nav a {
+            color: white;
+        }
+
+        nav a:hover {
+            color: white;
+            text-decoration: none;
+        }
+
+        .kistabla {
+
+            margin: 0 auto 0 auto;
+        }
+
+        .kistabla td {
+            height: 86px;
+            background-color: rgba(0, 0, 0, .1);
+        }
+
+        .orakepek {
+            height: 50px;
+            width: 29;
+            opacity: 0.4;
+        }
+
+        .nagytablazat {
+            width: auto;
+            border: 1px solid red;
+            border-radius: 8px;
+            box-shadow: 4px 4px 4px white;
+            margin: 0 auto 0 auto;
+
+        }
+
+        tr,
+        td {
+            padding: 20px;
+        }
+
+        body {
+            background: black url('sky.jpg');
+            background-repeat: repeat;
+            background-position: 0 0;
+            color: white;
+
+        }
+
+        .kozepre {
+            text-align: center;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, .3);
+        }
+
+        .card:hover {
+            box-shadow: 0px 0px 5px #1f5b25;
+        }
+
+        a {
+            background-color: rgba(255, 255, 255, .3);
+            color: black;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 5px;
+
+        }
+
+        a:hover {
+            background-color: rgba(255, 0, 0, .3);
+            color: white;
+            text-decoration: none;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .kepek {
+            width: 300px;
+            max-width: 300px;
+        }
+
+        .kepek:hover {
+            box-shadow: 3px 3px 5px green;
+        }
+
+        #fejlec img {
+            max-width: 400px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Verdana, sans-serif;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+    </style>
+
+</head>
+
+<body id='lap' onLoad=' a=b=0; bgX=bgY=0; kering();getTime(); '>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <a class="nav-link" href="javascript/lalamate/index.html" target="_blank"
+                    title="Javascript képgaléria készítés">Javascript</a>
+                <a class="nav-link" href="scratch.html" target="_blank" title="Scratch programok készítése">Scratch</a>
+                <a class="nav-link" href="kepgaleria_bessenyei/galeria.html" target="_blank"
+                    title="Bessenyei György Szakgimnázium képgaléria">Bessenyei képek</a>
+                <a class="nav-link" href="weblapfeladatok.html">Weblapfeladatok</a>
+                <a class="nav-link" href="adatbazis.html">Adatbáziskezelés</a>
+                <a class="nav-link" href="programozas.html">Programozás</a>
+                <a class="nav-link" href="halozat.html">Hálózat</a>
+                <a class="nav-link" href="irodaiinformatikus.html"
+                    title="Irodai Informatikus mellékszakképesítés vizsgafeladatok">Irodai inf</a>
+                <a class="nav-link"
+                    href="https://drive.google.com/drive/folders/11PFIVXZGy_91BMoePV0JChAG9ZYkKiOs?usp=sharing"
+                    title="Virtuális gépszerelés">Virtuális gépszerelés</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="banner"></div>
+
+    <main class="container">
+        <div class="row">
+            <div class="col-12">
+                <div id="fejlec">
+                    <h1>Hálózati ismeretek mintafeladatok</h1>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/Dbsb64DyUec" frameborder="0"
+                        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe><br>
+                    <a href="https://www.youtube.com/watch?v=Dbsb64DyUec&t=2s" target="_blank">Hálózati ismeretek -
+                        Középszintű informatika ismeretek, minta érettségi feladatsor, 2020</a><br>
+                    <a href="https://drive.google.com/open?id=11FjQB9TLPL4doE2K7QwnTshFcJYuRN7X" target="_blank">
+                        <h1>Planet-LAN feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/open?id=1ofU3OnsPHEJrjou1FNCicA2M8IVYAFzu" target="_blank">
+                        <h1>Planet-LAN feladat megoldási útmutatóval</h1>
+                    </a>
+                    <a href="halozat/planet_lan.pkt"><img src="halozat/planet-lan-minta.png"
+                            alt="Planet-LAN feladat letöltése" title="Planet-LAN feladat letöltése"></a><br>
+
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/A4TeL64Q5W0"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe><br>
+                    <a href="https://youtu.be/A4TeL64Q5W0" target="_blank">Hálózati ismeretek - Középszintű informatika
+                        ismeretek, minta érettségi feladatsor, 2021</a><br>
+                    <a href="https://drive.google.com/file/d/14xy3Ynp5ghQsiikzC4vVWsVPUsSj-za9/view?usp=sharing"
+                        target="_blank">
+                        <h1>Mintafeladat 2021</h1>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1rJF7t2fFXfK_BZFGADQDaq6wFxe62cWS/view?usp=sharing"
+                        target="_blank">
+                        <h1>Mintafeladat 2021 megoldási útmutatóval</h1>
+                    </a>
+                    <a href="halozat/minta2021.pkt"><img src="halozat/minta2021.jpg" alt="Mintafeladat 2021 letöltése"
+                            title="Mintafeladat 2021 letöltése"></a><br>
+
+                </div>
+                <h1>A 2025-26-os tanév végéig hátralevő idő (nap:óra:perc:másodperc)</h1>
+
+                <table class="kistabla">
+                    <tr>
+                        <td>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=nap1>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=nap2>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=nap3>
+                            <img class="orakepek" src="cc.gif" alt="kép" id=nap>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=y>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=z>
+                            <img class="orakepek" src="cc.gif" alt="kép" id=cz>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=d>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=e>
+                            <img class="orakepek" src="cc.gif" alt="kép" id=f>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=g>
+                            <img class="orakepek" src="0c.gif" alt="kép" id=h>
+                        </td>
+                    </tr>
+                </table>
+                <h1>Informatikai ismeretek Érettségi mintafeladatok</h1>
+            </div>
+        </div>
+        <h1>Középszintű és Emeltszintű feladatok</h1>
+
+
+
+        <div class="row row-cols-1 row-cols-md-3">
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/probaerettsegi2021/probaerettsegi2021.pdf" target="_blank">
+                        <h1>Próbaérettségi 2021</h1>
+                    </a>
+                    <a href="halozat/probaerettsegi2021/probaerettsegi2021.pdf" target="_blank"><img class="kepek"
+                            src="halozat/probaerettsegi2021/probaerettsegi2021.jpg" alt="Próbaérettségi 2021"
+                            title="Próbaérettségi 2021"></a>
+                    <a href="https://youtu.be/A4TeL64Q5W0" target="_blank">
+                        <h1>Próbaérettségi 2021 megoldás videón</h1>
+                    </a>
+                    <iframe width="300" height="215" src="https://www.youtube.com/embed/A4TeL64Q5W0"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                    <a href="halozat/probaerettsegi2021/probaerettsegi2021.pkt">Próbaérettségi 2021 megoldás</a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/utpbt.pkt"><img class="kepek" src="halozat/utpbt-minta.jpg"
+                            alt=" UTP Bt. feladat letöltése" title=" UTP Bt. feladat letöltése"></a>
+                    <a href="https://drive.google.com/open?id=1EWNG3OspIHrC1a2Y7FLHQ2lNVIHr2Y8Z" target="_blank">
+                        <h1> UTP Bt. feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/file/d/13a-VWCsZ0dlW_p9AKj6uDImKsgvbccRW/view?usp=sharing"
+                        target="_blank">
+                        <h1> UTP Bt. feladat megoldással</h1>
+                    </a>
+                    <a href="https://drive.google.com/drive/u/3/folders/1Amt44OOtdKijoIm9mfBw07UEEMLxfTly"
+                        target="_blank">
+                        <h1> UTP Bt. feladat megoldás videón</h1>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+
+                    <a href="https://drive.google.com/open?id=14tTNs7g-yQF1k5wySs-WXC13Xjj8OFmI" target="_blank">
+                        <h1>PNP COM feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1WMW1KI1fjgM1fB3kKp4CYYibnt4UNA3Y/view?usp=sharing"
+                        target="_blank">
+                        <h1>PNP COM feladat megoldással</h1>
+                    </a>
+                    <a href="halozat/pnpcom.pkt"><img class="kepek" src="halozat/pnpcom.png"
+                            alt="PNP COM feladat letöltése" title="PNP COM feladat letöltése"></a>
+                    <a href="https://drive.google.com/file/d/183QHkdvQv2lQa2tiRzx-WtUP4HhrORUx/view?usp=sharing"
+                        target="_blank">
+                        <h1>PNP COM feladat RIPv2 NAT SSH</h1>
+                    </a>
+                    <a href="halozat/pnpcomnat/pnpcomripv2.pkt"><img class="kepek"
+                            src="halozat/pnpcomnat/pnpcomripv2.jpg" alt="PNP COM feladat letöltése"
+                            title="PNP COM feladat letöltése"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/11QkR1FNzKqkkGCI6tp_2gdSZo40_8e_h/view?usp=sharing"
+                        target="_blank">
+                        <h1>PNP COM feladat OSPF NAT SSH</h1>
+                    </a>
+                    <a href="halozat/pnpcomnat/pnpcomospf.pkt"><img class="kepek" src="halozat/pnpcomnat/pnpcomospf.jpg"
+                            alt="PNP COM feladat letöltése" title="PNP COM feladat letöltése"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1cJ000900lYQ5SiqdrEVEd7PRTFmcjNWB/view?usp=sharing"
+                        target="_blank">
+                        <h1>PNP COM feladat EIGRP NAT SSH</h1>
+                    </a>
+                    <a href="halozat/pnpcomnat/pnpcomeigrp.pkt"><img class="kepek"
+                            src="halozat/pnpcomnat/pnpcomeigrp.jpg" alt="PNP COM feladat letöltése"
+                            title="PNP COM feladat letöltése"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=12HPvG-UgPVMvvsAXkKHZHQYnXjZpuFvx" target="_blank">
+                        <h1>Planet-LAN feladat</h1>
+                    </a>
+                    <a href="halozat/planet_lan.pkt"><img class="kepek" src="halozat/planet-lan-minta.png"
+                            alt="Planet-LAN feladat letöltése" title="Planet-LAN feladat letöltése"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=1lAKMu1e8y_PS2xGR2BfMCOn1lSuTQmwv" target="_blank">
+                        <h1>Távcég feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1YV6y9CgUl25vaL2GHlqRYkqJddxdOcJJ/view?usp=sharing"
+                        target="_blank">
+                        <h1>Távcég feladat megoldással</h1>
+                    </a>
+                    <a href="halozat/tavceg.pkt"><img class="kepek" src="halozat/tavceg.png"
+                            alt="Távcég feladat letöltése" title="Távcég feladat letöltése"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=1t6YAq-SQFcqln23PcsKecQwBUQ76uzXB" target="_blank">
+                        <h1>BajaWebNet feladat</h1>
+                    </a>
+                    <a href="halozat/bajawebnet.pkt"><img class="kepek" src="halozat/bajawebnet.png"
+                            alt="BajaWebNet feladat letöltése" title="BajaWebNet feladat letöltése"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/nhal.html" target="_blank">
+                        <h1>NHal-O feladat</h1>
+                    </a>
+                    <a href="halozat/nhal.html" target="_blank"><img class="kepek" src="halozat/nhalkesz.png"
+                            alt="NHal-O feladat" title="NHal-O feladat"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/netfact/netfact.html" target="_blank">
+                        <h1>NetFact 16 feladat</h1>
+                    </a>
+                    <a href="halozat/netfact/netfact.html" target="_blank"><img class="kepek"
+                            src="halozat/netfact/netfact.png" alt="NetFact 16 feladat" title="NetFact 16 feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/network/network.html" target="_blank">
+                        <h1>Network feladat</h1>
+                    </a>
+                    <a href="halozat/network/network.html" target="_blank"><img class="kepek"
+                            src="halozat/network/topologia.png" alt="Network feladat" title="Network feladat"></a>
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/nat/nat-feladat.pdf" target="_blank">
+                        <h1>NAT feladat</h1>
+                    </a>
+                    <a href="halozat/nat/nat.pkt"><img class="kepek" src="halozat/nat/nat-minta.jpg"
+                            alt="NAT feladat letöltése" title="NAT feladat letöltése"></a>
+                </div>
+            </div>
+
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=1eA01btcorEqsN7hEPBDQOauuKz3A2-9S" target="_blank">
+                        <h1>HS-GRAD feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1WmwyTenYkv7-CWqP8M96ZV4332PGcaat/view?usp=sharing"
+                        target="_blank">
+                        <h1>HS-GRAD feladat megoldással</h1>
+                    </a>
+                    <a href="https://drive.google.com/drive/u/3/folders/1Dhx9f7UrtmUHS40V789ZB1u_vZj-SPIX"
+                        target="_blank">
+                        <h1>HS-GRAD feladat videók</h1>
+                    </a>
+                    <a href="halozat/hsgrad.pkt" target="_blank"><img class="kepek" src="halozat/hsgrad.png"
+                            alt="HS-GRAD feladat" title="HS-GRAD feladat"></a>
+                    <a href="halozat/hsgradforrashalo.pkt" target="_blank">forrás letöltése</a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=1OKBgE9OMI28E57KFitO2KkDwmfM8R5Q_" target="_blank">
+                        <h1>Planet-Net feladat</h1>
+                    </a>
+                    <a href="halozat/planet_net.pkt" target="_blank"><img class="kepek"
+                            src="halozat/planet-net-minta.png" alt="Planet-Net feladat" title="Planet-Net feladat"></a>
+                    <a href="halozat/planet_net_forras.pkt" target="_blank">forrás letöltése</a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/earl/earlnet.html" target="_blank">
+                        <h1>Earl-Net feladat</h1>
+                    </a>
+                    <a href="halozat/earl/earlnet.html" target="_blank"><img class="kepek"
+                            src="halozat/earl/topologia2.png" alt="Earl-Net feladat" title="Earl-Net feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/hdtd/hdtd.html" target="_blank">
+                        <h1>HD-TD feladat</h1>
+                    </a>
+                    <a href="halozat/hdtd/hdtd.html" target="_blank"><img class="kepek"
+                            src="halozat/hdtd/hdtdfeladat.png" alt="HD-TD feladat" title="HD-TD feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/open?id=1aLjhGi2lNGEgfCou0lLmta3B5XR9vrQW" target="_blank">
+                        <h1>Telephely feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/open?id=1aLjhGi2lNGEgfCou0lLmta3B5XR9vrQW" target="_blank"><img
+                            class="kepek" src="halozat/telephely/telephelyminta.jpg" alt="Telephely feladat"
+                            title="Telephely feladat"></a> <br>
+                    <a href="halozat/telephely/telephely-forras.pka">Telephely forrás</a><br>
+                    <a href="halozat/telephely/telephely-megoldas.pka">Telephely megoldás</a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="halozat/starwars/starwarszene.html" target="_blank">
+                        <h1>StarWars feladat</h1>
+                    </a>
+                    <a href="halozat/starwars/starwarszene.html" target="_blank"><img class="kepek"
+                            src="halozat/starwars/topologia.png" alt="StarWars feladat" title="StarWars feladat"></a>
+
+                </div>
+            </div>
+
+
+
+            <div class="col mb-4">
+                <div class="card">
+
+
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+
+
+                </div>
+            </div>
+
+
+
+        </div>
+        <h1>Órai feladatok 2021</h1>
+        <div class="row row-cols-1 row-cols-md-3">
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1_c0ulAdfmHlSMqk-utumFE7rgwjxuex3/view?usp=sharing"
+                        target="_blank">
+                        <h1>Iroda-NET feladat</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/irodaNET.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/irodanet.jpg" alt="Iroda-NET feladat"
+                            title="Iroda-NET feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1yQYH-BoD3eVOPDF0-cxqif6lttP5GgTu/view?usp=sharing"
+                        target="_blank">
+                        <h1>Kozi-Net feladat</h1>
+                    </a>
+                    <a href="https://drive.google.com/drive/u/3/folders/1VFEXwPXwogQ1akoWUIgD6lfP7ICLbsc1"
+                        target="_blank">
+                        <h1>Kozi-Net feladat videó</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/kozinet.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/kozinet.jpg" alt="Kozi-Net feladat"
+                            title="Kozi-Net feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1xeZIMCz8Lv7dlOz9Gv4IOW1m2M_2qHT9/view?usp=sharing"
+                        target="_blank">
+                        <h1>Dcex feladat</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/dcex.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/dcex.png" alt="Dcex feladat" title="Dcex feladat"></a>
+                </div>
+            </div>
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1x11bM768cqgOyO3gbCdVpbscYUkWF18D/view?usp=sharing"
+                        target="_blank">
+                        <h1>REZF16 COM RIPv2 feladat</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/rezf16comRIPv2.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/rezf16com.jpg" alt="REZF16 COM feladat"
+                            title="REZF16 COM feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1x11bM768cqgOyO3gbCdVpbscYUkWF18D/view?usp=sharing"
+                        target="_blank">
+                        <h1>REZF16 COM OSPF feladat</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/rezf16comOSPF.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/rezf16com.jpg" alt="Dcex feladat"
+                            title="REZF16 COM feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1x11bM768cqgOyO3gbCdVpbscYUkWF18D/view?usp=sharing"
+                        target="_blank">
+                        <h1>REZF16 COM EIGRP feladat</h1>
+                    </a>
+                    <a href="halozat/oraifeladatok2021/rezf16comEIGRP.pkt" target="_blank"><img class="kepek"
+                            src="halozat/oraifeladatok2021/rezf16com.jpg" alt="REZF16 COM feladat"
+                            title="REZF16 COM feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/127nFLS2CX3AOcWEbPyFAgyAK3WCy8i4c/view?usp=sharing"
+                        target="_blank">
+                        <h1>NetCatX feladat</h1>
+                    </a>
+                    <a href="halozat/netcatx.pkt" target="_blank"><img class="kepek" src="halozat/netcatx.jpg"
+                            alt="NetCatX feladat" title="NetCatX feladat"></a>
+                </div>
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1ZWSTSQ1MxHfTFUTe6C5xeXPRRZhoNDgT/view?usp=sharing"
+                        target="_blank">
+                        <h1>Telep feladat</h1>
+                    </a>
+                    <a href="halozat/Telep.pkt" target="_blank"><img class="kepek" src="halozat/telep.png"
+                            alt="Telep feladat" title="Telep feladat"></a>
+                </div>
+            </div>
+
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/15uWZHp-n6LgCDXTkB9XZVB95aoH_6VJH/view?usp=sharing"
+                        target="_blank">
+                        <h1>Tel-Net feladat</h1>
+                    </a>
+                    <a href="halozat/tel-net.pkt" target="_blank"><img class="kepek" src="halozat/telnet.png"
+                            alt="Tel-Net feladat" title="Tel-Net feladat"></a>
+                </div>
+            </div>
+
+
+            <div class="col mb-4">
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1vgOLwNE24p4c_YmNW4C0GwPoZRN_Hk0A/view?usp=sharing"
+                        target="_blank">
+                        <h1>Link-el feladat</h1>
+                    </a>
+                    <a href="halozat/Link-el.pkt" target="_blank"><img class="kepek" src="halozat/link-el.png"
+                            alt="Link-el  feladat" title="Link-el  feladat"></a>
+                </div>
+            </div>
+
+
+
+        </div>
+
+    </main>
+
+
+    <p class="kozepre"> Készítette: <a href="mailto:borsoslajos66@gmail.com"><img class="emailkep" src="email.jpg"
+                alt="email"></a> &copy; <span id="evszam"></span></p>
+    <script>
+        var d = new Date();
+        var n = d.getFullYear();
+        document.getElementById("evszam").innerHTML = n;
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js"
+        integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s"
+        crossorigin="anonymous"></script>
+    <script src="ido.js">   </script>
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>  
+<html lang="hu">
+<head>
+<title>vízilabda meccs jegyár</title>
+<meta charset="utf-8">
+    <style>
+        body{
+            width: 900px;
+            margin: 0 auto;
+        }
+        input,select{
+            font-weight: bold;
+    border-radius: 5px; 
+    width: 80px;
+    font-size: 18px;
+    color:forestgreen;   
+        }
+        #szektor{
+          width: 200px;  
+        }
+        .bal{
+            float: left;
+            width: 350px;
+        }
+        .jobb{
+            float: right;
+            width: 500px;
+            line-height:1.5;
+             font-size: large;
+        }
+        .gomb{
+            font-weight: bold;
+    border-radius: 5px; 
+    width: 200px;
+    font-size: 18px;
+    color:forestgreen; 
+        }
+        .megjelenit{
+            display:inline-block;
+        }
+    </style>
+        <script>
+        function szamol(){
+            var fo=document.getElementById('fo').value;
+            if(fo<1) alert("A létszám nem lehet kevesebb 1-nél");
+            else
+            {
+              var szektor = document.getElementById('szektor').value;    
+            var jegyar=parseInt(szektor);
+            if(document.getElementById("arcfestes").checked) jegyar+=700;
+            if(document.getElementById("zaszlo").checked) jegyar+=3000;
+            if(document.getElementById("tapsolorud").checked) jegyar+=450;
+            if(document.getElementById("megafon").checked) jegyar+=9000;
+            if(document.getElementById("sal").checked) jegyar+=2500;
+            jegyar=jegyar*fo;
+            document.getElementById("eredmeny").innerText = jegyar;  
+            }
+            
+        }
+        </script>
+</head>
+<body onload="szamol();">
+<h1>vízilabda meccs jegyár</h1>
+    <form>
+    <p>hány fő szeretne részt venni a meccsen <input  oninput="szamol();" type="number" value="1" id="fo" min="1" step="1" ></p>
+        
+        
+
+<div class="megjelenit">
+
+<div class="bal">
+    <h2>Melyik szektorba kéri a jegyet:</h2>
+    
+        <select id="szektor" oninput="szamol();">         
+   <option value="3000" selected>A szektor 3000 Ft/fő</option>
+   <option value="2400">B szektor 2400 Ft/fő</option>
+   <option value="2000">C szektor 2000 Ft/fő</option>
+   <option value="1600">D szektor 1600 Ft/fő</option>   
+  </select>
+  </div>
+        
+    <div class="jobb"  oninput="szamol();">
+      <h2>Extra szurkoló kellékek:</h2>
+      
+      <input type="checkbox" name="arcfestes" id="arcfestes" value="Arcfestés 700 Ft/fő">
+     <label for="arcfestes">Arcfestés 700 Ft/fő</label><br>
+
+        <input type="checkbox" name="zaszlo" id="zaszlo" value="Body flag 3000 Ft/fő">
+     <label for="zaszlo">Body flag 3000 Ft/fő</label><br>
+        
+        <input type="checkbox" name="tapsolorud" id="tapsolorud" value="Tapsolórúd 450 Ft/fő">
+     <label for="tapsolorud">Tapsolórúd 450 Ft/fő</label><br>
+        
+        <input type="checkbox" name="megafon" id="megafon" value="Megaphone 9000 Ft/fő">
+     <label for="megafon">Megaphone 9000 Ft/fő</label><br>
+        
+        <input type="checkbox" name="sal" id="sal" value="Nemzeti színű kötött sál 2500 Ft/fő">
+     <label for="sal">Nemzeti színű kötött sál 2500 Ft/fő</label><br>
+ 
+    </div> 
+    </div>
+        <div class="megjelenit">
+        <input class="gomb" type="button" value="Jegyvásárlás" onclick="szamol();"> 
+      <h1>Az eredmény: <span id="eredmeny"></span> Ft</h1>  
+            <h1>(szektor ára + összes kellékek ára) * létszám</h1>
+        </div>
+     
+    
+        
+    </form>
+</body>
+</html>

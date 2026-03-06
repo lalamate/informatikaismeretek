@@ -1,0 +1,21 @@
+label,input{
+    font-size: 26px;
+}
+input{
+    width: 80px;
+    padding: 2px;
+    margin: 5px;
+    border-radius: 5px;
+}
+#uzenet{
+    font-size: 26px;
+}
+.zold{
+    background-color: lightgreen;
+}
+.cian{
+    background-color: darkcyan;
+}
+#keret{
+    width: 600px;
+}

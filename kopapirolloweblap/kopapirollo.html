@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+	<title>Kő-papír-olló</title>
+   <style>
+       body{
+           background-color: azure;
+       }
+       #keret{
+            background-color:blue;
+           margin: 0 auto;
+           max-width: 600px;
+           width: 600px;
+       }
+       h1,h2{
+           text-align: center;
+           color: white;
+       }
+       p{
+           text-align: center;
+       }
+       #bal{
+            background-color: lightgreen;
+           float: left;
+           max-width: 250px;
+           width: 250px;
+       }
+       #jobb{
+            background-color: lightcoral;
+           float: right;
+           max-width: 250px;
+           width: 250px;
+       }
+       input{
+           background-color: black;
+           color: white;
+           padding: 10px;
+           font-weight: bold;
+           font-size: 16px;
+           border-radius: 10px;
+           box-shadow: 5px 5px 10px white;
+       }
+    </style> 
+    <script>
+        var geppont = 0;
+            var jatekospont = 0;
+    function szamol(jatekos)
+        {
+            
+            switch(jatekos)
+                    {
+                        case 1:jatekosvalaszt = "kő";document.jatekosvalasztkep.src="ko.jpg";break;
+                        case 2:jatekosvalaszt = "papír";document.jatekosvalasztkep.src="papir.jpg";break;
+                        case 3:jatekosvalaszt = "olló";document.jatekosvalasztkep.src="ollo.jpg";break;
+                    }
+            var szam=Math.floor(Math.random()*3)+1;
+            switch (szam)//számítógép választása: 1, 2 és 3 lehet
+                    {
+                        case 1: gepvalaszt = "kő";document.gepvalasztkep.src="ko.jpg";  break;
+                        case 2: gepvalaszt = "papír";document.gepvalasztkep.src="papir.jpg"; break;
+                        case 3: gepvalaszt = "olló";document.gepvalasztkep.src="ollo.jpg";  break;
+                    }
+            if((jatekosvalaszt=="kő" && gepvalaszt=="papír") 
+                        || (jatekosvalaszt == "papír" && gepvalaszt == "olló") ||
+                        (jatekosvalaszt == "olló" && gepvalaszt == "kő"))
+                {
+                    geppont++;
+                    document.getElementById('eredmeny').innerHTML="Vesztettél. "+geppont.toString()+"-"+jatekospont.toString();
+                }                       
+                    else if(jatekosvalaszt==gepvalaszt)
+                        {
+                          document.getElementById('eredmeny').innerHTML="Döntetlen. "+geppont.toString()+"-"+jatekospont.toString();  
+                        }                        
+                    else
+                        {
+                           jatekospont++;
+                            document.getElementById('eredmeny').innerHTML="Nyertél. "+geppont.toString()+"-"+jatekospont.toString(); 
+                        }
+                       
+        }
+        function reset()
+        {
+              geppont = 0;
+             jatekospont = 0;
+            document.getElementById('eredmeny').innerHTML="0-0";
+            document.gepvalasztkep.src="kopapirollojatek.png";
+            document.jatekosvalasztkep.src="kopapirollojatek.png";
+        }
+    </script>
+</head>
+<body>
+<div id="keret">
+    <h1>Kő-papír-olló játék</h1>
+    <p><img src="kopapirollo.png" alt="Kő-papír-olló játék" title="Kő-papír-olló játék"></p>
+    <h2>Eredmény: Számítógép-Játékos</h2>
+    <h2 id="eredmeny">0:0</h2>
+    <p><input type="button" value="Új játék" onclick="reset();"></p>
+   <div id="bal">
+    <p><img name="gepvalasztkep" id="gepvalasztkep"  src="kopapirollojatek.png" alt="Számítógép választása" title="Számítógép választása"></p>
+        <p>A számítógép választása</p>
+    </div> 
+    <div id="jobb">
+     <p><img name="jatekosvalasztkep" id="jatekosvalasztkep" src="kopapirollojatek.png" alt="Játékos választása" title="Játékos választása"></p>
+        <p>A játékos választása</p>
+        <p>
+        <img src="ko.jpg" onclick="szamol(1);" alt="kő" title="kő">
+        <img src="papir.jpg" onclick="szamol(2);" alt="papír" title="papír">
+        <img src="ollo.jpg" onclick="szamol(3);" alt="olló" title="olló">
+        </p>
+        <p>Válassz a képekre kattintva!</p>
+    </div> 
+</div>
+    
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>Adatbázis</title>   
+   <link rel="stylesheet" type="text/css" href="stilus.css">
+    
+</head>
+    <body>
+      
+<script>
+    napok=new Array("vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat");
+    function frissit()
+    {
+        most=new Date();
+        erettsegi = new Date("marc 31 2021 14:30:00");
+kulonbseg=erettsegi - most;
+if (kulonbseg>0) 
+        {
+nap = (erettsegi - most) / 1000 / 60 / 60 / 24;
+napRound = Math.floor(nap);
+ora = (erettsegi - most) / 1000 / 60 / 60 - (24 * napRound);
+oraRound = Math.floor(ora);
+perc = (erettsegi - most) / 1000 /60 - (24 * 60 * napRound) - (60 * oraRound);
+percRound = Math.floor(perc);
+sec = (erettsegi - most) / 1000 - (24 * 60 * 60 * napRound) - (60 * 60 * oraRound) - (60 * percRound);
+secRound = Math.round(sec);
+     kijelzo1.innerHTML=napRound+" nap "+oraRound+" óra "+percRound+" perc "+secRound+" sec";
+      
+     
+       
+        }
+        else
+        {
+          kijelzo1.innerHTML="Már elmult az időpont";     
+        }
+       
+    }
+    setInterval("frissit()",1000);
+    frissit();
+    </script>
+       <div id="keret">
+        <div id="fejlec">
+         
+             <h1>Adatbázis mintafeladatok</h1>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/lS9hq1Aqp1w" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+        <a href="https://www.youtube.com/watch?v=lS9hq1Aqp1w&feature=youtu.be" target="_blank">informatikai érettségi adatbázis feladatrésze (videó)</a><br>
+        <a href="papirgyujtes_feladat.zip">forrás és megoldás</a><br>
+            
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/w2O7Xrbj7Uo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+        <a href="https://www.youtube.com/watch?v=w2O7Xrbj7Uo&list=PL33QRGR_RKtI99_C1kDDTEIb8nd-UveFS&index=3" target="_blank">2020 Középszintű informatika érettségi mintafeladat megoldás - Adatbázis-kezelés feladat</a><br>
+            <a href="adatbazis/napsutes.zip">forrás és megoldás</a><br>
+            <br>
+      <a href="index.html"> vissza a kezdőlapra</a>
+             
+       <h1>A 2020/2021-es tanév tavaszi szünetig hátralevő idő (nap:óra:perc:másodperc)</h1>
+    <h1 id="kijelzo1"></h1>
+ 
+   
+   
+            </div>
+           <div id="bal">
+               
+               
+                <h1>Állatgyógyászati centrum adatbázisfeladat</h1>
+               <a href="adatbazis/allatgyogyaszati_centrum_forras_megoldas.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1D2woZ6UBKITg6yIXGSUDUut4kQzP6ROn" target="_blank"><img src="adatbazis/allatgyogyaszati_centrum.png" alt="Állatgyógyászati centrum adatbázisfeladat" title="Állatgyógyászati centrum adatbázisfeladat"> A feladatleírás letöltése</a> 
+               
+               <h1>Katica Büfé  adatbázisfeladat</h1>
+               <a href="adatbazis/katicabufe.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1qmqL7ZvX4kpH-Qt1CPxN9J0Li5xIyWPg" target="_blank"><img src="adatbazis/katicabufe.png" alt="Katica Büfé adatbázisfeladat" title="Katica Büfé adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+                <h1>Tanfolyam adatbázisfeladat</h1>
+               <a href="adatbazis/tanfolyam_megoldas.zip">megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1vmcD62a3Rbq-DoCIBAq8Ikr6JTu-3OoO" target="_blank"><img src="adatbazis/tanfolyam.png" alt="Tanfolyam adatbázisfeladat" title="Tanfolyam adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+                
+               
+                <h1>Euroskills 2018 adatbázisfeladat</h1>
+               <a href="adatbazis/euroskills2018.zip">forrás letöltése</a>
+               <a href="https://drive.google.com/open?id=1mjYlokcPClvjunaCZFD5vRJLq0Ewc0la" target="_blank"><img src="adatbazis/euroskills2018_minta.png" alt="Euroskills 2018 adatbázisfeladat" title="Euroskills 2018 adatbázisfeladat"> A feladatleírás letöltése</a> 
+               
+                             <h1>Maratonváltó feladat</h1>
+               <a href="adatbazis/maratonvalto.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1FvIzpGakKYuMZLWB37GxAopxpkPccNkS" target="_blank"><img src="adatbazis/maratonvalto.png" alt="Maratonváltó feladat" title="Maratonváltó feladat"> A feladatleírás letöltése</a> 
+               
+               <h1>Vízvezeték-szerelők feladat</h1>
+               <a href="adatbazis/viz.sql">viz.sql adatbázis letöltése</a>
+               <a href="https://drive.google.com/open?id=1sHn2BBUkVCK4fkzf0fkbTTcMPV6k8uqW" target="_blank"><img src="adatbazis/viz.png" alt="Vízvezeték-szerelők feladat" title="Vízvezeték-szerelők feladat"> A feladatleírás letöltése</a>
+     <a href="eurofoci.html"><h1>Eurofoci feladat</h1></a>
+    <a href="eurofoci.html"> <img src="adatbazis/eurofocikapcsolatok.png" alt="Eurofoci feladat" title="Eurofoci feladat">  </a> 
+    <a href="ostermelo.html"><h1>Őstermelő feladat</h1></a>
+    <a href="ostermelo.html"> <img src="ostermelo/kapcsolatok.png" alt="Őstermelő feladat" title="Őstermelő feladat">  </a> 
+    <a href="beiskolazas.html"><h1>Beiskolázás feladat</h1></a>
+    <a href="beiskolazas.html"> <img src="adatbazis/beiskolazaskapcsolatok.png" alt="Beiskolázás feladat" title="Beiskolázás feladat">  </a> 
+           <h1>Egytáblás feladatok</h1>    
+               
+               <a href="adatbazis/egytablas/konferencia-sql-feladat.pdf" target="_blank"><h1>Előadások feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1oN_sN8XPzq-SW8RrDnn0nwHkmJRAx96c" target="_blank"> <img src="adatbazis/egytablas/konferencia.jpg" alt="Előadások feladat" title="Előadások feladat">  </a><br>
+               <a href="adatbazis/egytablas/eloadasok.sql">forrás</a><br>
+               
+                <a href="https://drive.google.com/open?id=1zY1Svltys4RdWi_PGsTifAANiFdGQYgL" target="_blank"><h1>Étterem feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1zY1Svltys4RdWi_PGsTifAANiFdGQYgL" target="_blank"> <img src="adatbazis/egytablas/etterem.jpg" alt="Étterem feladat" title="Étterem feladat">  </a><br>
+               <a href="adatbazis/egytablas/etlap.sql">forrás</a><br>
+               
+                <a href="https://drive.google.com/open?id=1BXDbwzUi3PvsetAt4c1v8A4HNYRNmxg7" target="_blank"><h1>Oscar-díj feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1BXDbwzUi3PvsetAt4c1v8A4HNYRNmxg7" target="_blank"> <img src="adatbazis/egytablas/oscar.jpg" alt="Oscar-díj feladat" title="Oscar-díj feladat">  </a><br>
+               <a href="adatbazis/egytablas/filmek.sql">forrás</a><br>
+    </div>
+           
+    <div id="jobb">
+        
+         <h1>Autóverseny  adatbázisfeladat</h1>
+               <a href="adatbazis/autoverseny.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1o3BbKZUCC4SFFendchYUWVyPVHaLefT0" target="_blank"><img src="adatbazis/autoverseny.png" alt="Autóverseny adatbázisfeladat" title="Autóverseny adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+         <h1>Monthy Python  adatbázisfeladat</h1>
+               <a href="adatbazis/MonthyPython.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1rsWGH6UO7FdpvcqJrIoOdfba5dMI9XfQ" target="_blank"><img src="adatbazis/MonthyPython.png" alt="Monthy Python adatbázisfeladat" title="Monthy Python adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+         <h1>Törpe tárnák adatbázisfeladat</h1>
+               <a href="adatbazis/torpetarnak.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=1LQ4sSe9LZN3bV0WVg_Fdw-RsLUVmMva8" target="_blank"><img src="adatbazis/torpetarnak.png" alt="Törpe tárnák adatbázisfeladat" title="Törpe tárnák adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+        <h1>Webshop adatbázisfeladat</h1>
+               <a href="adatbazis/webshop.zip">forrás és megoldás letöltése</a>
+               <a href="https://drive.google.com/open?id=10NmZkqrvunn3hv64GprvC3OEuhN-Keuz" target="_blank"><img src="adatbazis/webshop.png" alt="Webshop adatbázisfeladat" title="Webshop adatbázisfeladat"> A feladatleírás letöltése</a> 
+        
+        
+         <h1>Csudijo Adatbázis feladat</h1>
+               <a href="adatbazis/csudijo.zip">forrás letöltése</a>
+               <a href="https://drive.google.com/open?id=1tg113SS4j7jCVRekAB8TgA6KWRYUh2oL" target="_blank"><img src="adatbazis/csudijo_minta.png" alt="Csudijo Adatbázis feladat" title="Csudijo Adatbázis feladat"> A feladatleírás letöltése</a> 
+        
+        <a href="https://drive.google.com/open?id=1lqKCyvkmk0Q3Z2KCeB99q91EiWRTNOUq" target="_blank"><h1>Diafilmek adatbázis feladat</h1></a>
+        <a href="adatbazis/diafilmforras.zip">forrás letöltése</a>
+        <a href="https://drive.google.com/open?id=1lqKCyvkmk0Q3Z2KCeB99q91EiWRTNOUq" target="_blank"> <img src="adatbazis/diafilmek.png" alt="Diafilmek adatbázis feladat" title="Diafilmek adatbázis feladat">  </a> 
+         <a href="autoberles.html"><h1>Autóbérlés adatbázis feladat</h1></a>
+    <a href="autoberles.html"> <img src="autoberlesadatbazis/kapcsolatok.png" alt="Autóbérlés adatbázis feladat" title="Autóbérlés adatbázis feladat">  </a>  
+      <a href="movarosai.html"><h1>Magyarország városai feladat</h1></a>
+    <a href="movarosai.html"> <img src="adatbazis/movarosaikapcsolatok2.png" alt="Magyarország városai feladat" title="Magyarország városai feladat">  </a>  
+     <a href="fogado.html"><h1>Fogadó feladat</h1></a>
+    <a href="fogado.html"> <img src="adatbazis/fogadokapcsolatok2.png" alt="Fogadó feladat" title="Fogadó feladat">  </a> 
+    
+        
+        <h1>Többtáblás feladatok</h1>    
+               
+               <a href="https://drive.google.com/open?id=1_MhyJZZtP_jWyyoMDD77p8F_azHlNLS9" target="_blank"><h1>Cukrászda feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1_MhyJZZtP_jWyyoMDD77p8F_azHlNLS9" target="_blank"> <img src="adatbazis/tobbtablas/cukraszda-feladat/cukraszdaminta.jpg" alt="Cukrászda feladat" title="Cukrászda feladat">  </a><br>
+               <a href="adatbazis/tobbtablas/cukraszda-feladat/cukraszda-feladat.zip">forrás és megoldás</a><br>
+               
+                 <a href="https://drive.google.com/open?id=1aR5iGTb6ZJIt_uVmNk1xo2JxspOOvahO" target="_blank"><h1>Netfit felmérés feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1aR5iGTb6ZJIt_uVmNk1xo2JxspOOvahO" target="_blank"> <img src="adatbazis/tobbtablas/netfit-feladat/netfitminta.jpg" alt="Netfit felmérés feladat" title="Netfit felmérés feladat">  </a><br>
+               <a href="adatbazis/tobbtablas/netfit-feladat/netfit-feladat.zip">forrás és megoldás</a><br>
+        
+         <a href="https://drive.google.com/open?id=1DPgKOoM9pAo7xggLiV_nVd16Oj8atqBI" target="_blank"><h1>Vízilabda  feladat</h1></a>
+    <a href="https://drive.google.com/open?id=1DPgKOoM9pAo7xggLiV_nVd16Oj8atqBI" target="_blank"> <img src="adatbazis/tobbtablas/vizilabda-feladat/vizilabdaminta.jpg" alt="vízilabda  feladat" title="vízilabda  feladat">  </a><br>
+               <a href="adatbazis/tobbtablas/vizilabda-feladat/vizilabda-feladat.zip">forrás és megoldás</a><br>
+
+ </div>
+ </div>
+         
+    </body>
+</html>

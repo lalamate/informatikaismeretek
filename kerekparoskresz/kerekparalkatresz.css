@@ -1,0 +1,70 @@
+body{
+    background-color: #6E6E6E;
+    color: white;
+    width: 1000px;
+    margin: 0 auto;
+}
+a{
+    color: #FF5A09;
+    text-decoration: none;
+    font-weight: bold;
+}
+#fejlec{
+    background-color: #F3843E;
+    height: 60px;
+    padding: 20px;
+    width: 950px;
+    margin: 5px 5px 5px 5px;
+}
+.logo{
+    float: right;
+    width: 100px;
+    margin-right: 100px;
+}
+#keret{
+   width: 1000px;
+    background-color: white;
+}
+#tartalom{
+    background-color: #393939;
+    padding: 20px;
+    width: 950px;
+     margin: 5px 5px 5px 5px;
+    display: inline-block;
+}
+li{
+    list-style: circle;
+}
+p{
+    text-align: justify;
+}
+#bal{
+    background-color: #393939;
+    padding: 20px;
+    width: 400px;
+    float: left;
+   margin: 5px 5px 5px 5px;
+    
+}
+#jobb{
+    background-color: #393939;
+    padding: 20px;
+    width: 400px;
+    float: right;
+     margin: 5px 5px 5px 5px;
+}
+#kep2{
+    width: 400px;
+}
+#kepjobb{
+    float: right;
+    margin-left: 20px;
+}
+#lablec{
+    color: white;
+    width: 950px;
+   background-color: #F3843E;
+    text-align: center;
+    padding: 20px;
+     margin: 5px 5px 5px 5px;
+}

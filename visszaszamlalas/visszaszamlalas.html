@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+	<title>Digitális óra</title>
+   
+    <style>
+        #orakeret{
+          margin: auto;
+            width: 80%;
+            background-color: #fec;
+            border: 4px solid #861;
+            border-radius: 36px;
+            text-align: center;
+            box-shadow: 8px 8px 8px #a95;
+            
+        } 
+        #kijelzo1{
+            padding: 24px;
+            font-size: 32px;
+            color: #860;
+            
+        }
+        #kijelzo2{
+            padding-bottom: 24px;
+            font-size: 36px;
+            color: #a95;
+            
+        }
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+        a:hover{
+            color: red;           
+        }
+    </style>
+</head>
+<body>
+   <div id="orakeret">
+       <h1>VISSZASZÁMLÁLÁS...</h1>
+       <h1>az írásbeli érettségiig.</h1>
+       <h2>2020. 5. 4. - reggel 8 óra</h2>
+       <a href="http://www.informatikaismeretek.nhely.hu/index.html"><h2>vissza a kezdőlapra</h2></a>
+    <div id="kijelzo1"></div>
+    <div id="kijelzo2"></div>
+   
+    </div>
+<script>
+    napok=new Array("vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat");
+    function frissit()
+    {
+        most=new Date();
+        erettsegi = new Date("may 04 2020 08:00:00");
+kulonbseg=erettsegi - most;
+if (kulonbseg>0) 
+        {
+nap = (erettsegi - most) / 1000 / 60 / 60 / 24;
+napRound = Math.floor(nap);
+ora = (erettsegi - most) / 1000 / 60 / 60 - (24 * napRound);
+oraRound = Math.floor(ora);
+perc = (erettsegi - most) / 1000 /60 - (24 * 60 * napRound) - (60 * oraRound);
+percRound = Math.floor(perc);
+sec = (erettsegi - most) / 1000 - (24 * 60 * 60 * napRound) - (60 * 60 * oraRound) - (60 * percRound);
+secRound = Math.round(sec);
+     kijelzo1.innerHTML=napRound+" nap "+oraRound+" óra "+percRound+" perc "+secRound+" sec";
+        
+       
+        }
+        else
+        {
+          kijelzo1.innerHTML="Már elmult az időpont";     
+        }
+        ev=most.getYear();
+        ho=most.getMonth()+1;
+        nap=most.getDate();
+        sorszam=most.getDay();
+        ora=most.getHours();
+        perc=most.getMinutes();
+        sec=most.getSeconds();
+        if(ev<1900) ev=ev+1900;
+        if(ho<10) ho="0"+ho;
+        if(nap<10) nap="0"+nap;
+        if(ora<10) ora="0"+ora;
+        if(perc<10) perc="0"+perc;
+        if(sec<10) sec="0"+sec;
+     
+        kijelzo2.innerHTML="Mai dátum: "+ev+"."+ho+"."+nap+" "+napok[sorszam]+" "+ora+":"+perc+":"+sec;   
+    }
+    setInterval("frissit()",1000);
+    frissit();
+    </script>
+</body>
+</html>

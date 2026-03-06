@@ -1,0 +1,387 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="hu" lang="hu">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-2" />
+<title>A magyar kutyafajták bemutatása</title>
+    <script type="text/javascript" src="js/prototype.js"></script>
+    <script type="text/javascript" src="js/scriptaculous.js?load=effects"></script>
+    <script type="text/javascript" src="js/lightbox.js"></script>
+    <link rel="stylesheet" href="css/lightbox.css" type="text/css" media="screen" />
+
+<script language="JavaScript" type="text/javascript">
+var rotate_delay = 2000; 
+akt = 1;
+function komondorprev(){
+akt=akt-1;
+if (akt<1) akt=5;
+document.komondor.kepek.src="kep/komondor"+akt+".jpg";
+}
+function utolso(){
+akt=5;
+document.komondor.kepek.src="kep/komondor"+akt+".jpg";
+}
+function komondornext(){
+akt=akt+1;
+if (akt>5) akt=1;
+document.komondor.kepek.src="kep/komondor"+akt+".jpg";
+}
+function elso(){
+akt=1;
+document.komondor.kepek.src="kep/komondor"+akt+".jpg";
+}
+function vetit(text) {
+document.komondor.playButton.value = (text == "Stop") ? "Start" : "Stop";
+rotate();
+}
+function rotate() {
+if (document.komondor.playButton.value == "Stop") {
+akt=akt+1;
+if (akt>5) akt=1;
+document.komondor.kepek.src="kep/komondor"+akt+".jpg";
+window.setTimeout("rotate()", rotate_delay);
+   }
+}
+vizslaakt = 1;
+function vizslaprev(){
+vizslaakt=vizslaakt-1;
+if (vizslaakt<1) vizslaakt=8;
+document.vizsla.vizslakepek.src="kep/vizsla"+vizslaakt+".jpg";
+}
+function vizslautolso(){
+vizslaakt=8;
+document.vizsla.vizslakepek.src="kep/vizsla"+vizslaakt+".jpg";
+}
+function vizslanext(){
+vizslaakt=vizslaakt+1;
+if (vizslaakt>8) vizslaakt=1;
+document.vizsla.vizslakepek.src="kep/vizsla"+vizslaakt+".jpg";
+}
+function vizslaelso(){
+vizslaakt=1;
+document.vizsla.vizslakepek.src="kep/vizsla"+vizslaakt+".jpg";
+}
+function vizslavetit(text) {
+document.vizsla.vizslaplayButton.value = (text == "Stop") ? "Start" : "Stop";
+vizslarotate();
+}
+function vizslarotate() {
+if (document.vizsla.vizslaplayButton.value == "Stop") {
+vizslaakt=vizslaakt+1;
+if (vizslaakt>8) vizslaakt=1;
+document.vizsla.vizslakepek.src="kep/vizsla"+vizslaakt+".jpg";
+window.setTimeout("vizslarotate()", rotate_delay);
+   }
+}
+puliakt = 1;
+function puliprev(){
+puliakt=puliakt-1;
+if (puliakt<1) puliakt=5;
+document.puli.pulikepek.src="kep/puli"+puliakt+".jpg";
+}
+function puliutolso(){
+puliakt=5;
+document.puli.pulikepek.src="kep/puli"+puliakt+".jpg";
+}
+function pulinext(){
+puliakt=puliakt+1;
+if (puliakt>5) puliakt=1;
+document.puli.pulikepek.src="kep/puli"+puliakt+".jpg";
+}
+function pulielso(){
+puliakt=1;
+document.puli.pulikepek.src="kep/puli"+puliakt+".jpg";
+}
+function pulivetit(text) {
+document.puli.puliplayButton.value = (text == "Stop") ? "Start" : "Stop";
+pulirotate();
+}
+function pulirotate() {
+if (document.puli.puliplayButton.value == "Stop") {
+puliakt=puliakt+1;
+if (puliakt>5) puliakt=1;
+document.puli.pulikepek.src="kep/puli"+puliakt+".jpg";
+window.setTimeout("pulirotate()", rotate_delay);
+   }
+}
+kuvaszakt = 1;
+function kuvaszprev(){
+kuvaszakt=kuvaszakt-1;
+if (kuvaszakt<1) kuvaszakt=6;
+document.kuvasz.kuvaszkepek.src="kep/kuvasz"+kuvaszakt+".jpg";
+}
+function kuvaszutolso(){
+kuvaszakt=6;
+document.kuvasz.kuvaszkepek.src="kep/kuvasz"+kuvaszakt+".jpg";
+}
+function kuvasznext(){
+kuvaszakt=kuvaszakt+1;
+if (kuvaszakt>6) kuvaszakt=1;
+document.kuvasz.kuvaszkepek.src="kep/kuvasz"+kuvaszakt+".jpg";
+}
+function kuvaszelso(){
+kuvaszakt=1;
+document.kuvasz.kuvaszkepek.src="kep/kuvasz"+kuvaszakt+".jpg";
+}
+function kuvaszvetit(text) {
+document.kuvasz.playButton.value = (text == "Stop") ? "Start" : "Stop";
+kuvaszrotate();
+}
+function kuvaszrotate() {
+if (document.kuvasz.playButton.value == "Stop") {
+kuvaszakt=kuvaszakt+1;
+if (kuvaszakt>6) kuvaszakt=1;
+document.kuvasz.kuvaszkepek.src="kep/kuvasz"+kuvaszakt+".jpg";
+window.setTimeout("kuvaszrotate()", rotate_delay);
+   }
+}
+</script>
+
+<link href="cikk.css" rel="stylesheet" type="text/css" media="screen" />
+<script type="text/javascript" src="cikk.js" ></script>
+<style type="text/css">
+<!--
+body {
+	background-image: url(frame-left.gif);
+	background-repeat: repeat-y;
+	background-color: #FFCCFF;
+}
+-->
+</style>
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+<STYLE type=text/css>BODY {
+	OVERFLOW-X: hidden; OVERFLOW: scroll
+}
+.popper {
+	POSITION: absolute; VISIBILITY: hidden
+}
+</STYLE>
+</head>
+<body>
+<DIV id=topdeck class=popper></DIV>
+<SCRIPT>
+
+  var fejlec = "Súgó ablak";
+
+  var nav = (document.layers); 
+  var iex = (document.all);
+  var skn = (nav) ? document.topdeck : topdeck.style;
+  if (nav) document.captureEvents(Event.MOUSEMOVE);
+  document.onmousemove = get_mouse;
+
+  function pop(msg,bak,clr) 
+  {
+
+  var content ="<TABLE WIDTH=130 BORDER=0 CELLPADDING=2 CELLSPACING=0 BGCOLOR=#000000>";
+  content = content + "<TR><TD><TABLE WIDTH=100% BORDER=0 CELLPADDING=0 CELLSPACING=0><TR>";
+  content = content + "<TD><CENTER><FONT COLOR=white SIZE=2><B>"+fejlec+"</B>";
+  content = content + "</FONT></CENTER></TD></TR></TABLE><TABLE WIDTH=100% BORDER=0";
+  content = content + " CELLPADDING=2 CELLSPACING=0 BGCOLOR="+bak+"><TR><TD><FONT COLOR="+clr;
+  content = content + " SIZE=2><CENTER>"+msg+"</CENTER></FONT></TD></TR></TABLE>";
+  content = content + "</TD></TR></TABLE>";
+
+    if (nav) 
+    { 
+      skn.document.write(content); 
+      skn.document.close();
+      skn.visibility = "visible";
+    }
+      else if (iex) 
+    {
+      document.all("topdeck").innerHTML = content;
+      skn.visibility = "visible";  
+    }
+  }
+
+  function get_mouse(e) 
+  {
+    var x = (nav) ? e.pageX : event.x+document.body.scrollLeft; 
+    var y = (nav) ? e.pageY : event.y+document.body.scrollTop;
+    skn.left = x - 60;
+    skn.top  = y+20;
+  }
+
+  function kill() 
+  {
+    skn.visibility = "hidden";
+  }
+
+</SCRIPT>
+
+<div id="header">
+<h1>Magyar kutyafajták<a name="eleje" id="eleje"></a></h1>
+</div>
+<div id="toolbar"></div>
+
+<div id="menu">
+<ul>
+<li><a ONMOUSEOVER="pop('ugrás a komondor kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#komondor">Komondor</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a kuvasz kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#kuvasz">Kuvasz</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a puli kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#puli">Puli</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a pumi kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#pumi">Pumi</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a mudi kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#mudi">Mudi</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a Rövidszőrű magyar vizsla kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#rvizsla">Rövidszőrű magyar vizsla</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a Drótszőrű magyar vizsla kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#dvizsla">Drótszőrű magyar vizsla</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a Erdélyi kopó kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#kopo">Erdélyi kopó</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a Magyar agár kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#agar">Magyar agár</a></li>
+<li><a ONMOUSEOVER="pop('ugrás a képgaléria bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="kepgaleria.html">Képgaléria</a>
+  
+</li>
+</ul>
+
+</div>
+
+<p>&nbsp;</p>
+<div id="content">
+<h2 align="center">Magyar kutyafajták bemutatása </h2>
+<p align="center"><a ONMOUSEOVER="pop('ugrás a komondor kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#komondor">Komondor</a><br />
+  <a ONMOUSEOVER="pop('ugrás a kuvasz kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#kuvasz">Kuvasz</a><br />
+  <a ONMOUSEOVER="pop('ugrás a puli kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#puli">Puli</a><br />
+  <a ONMOUSEOVER="pop('ugrás a pumi kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#pumi">Pumi</a><br />
+  <a ONMOUSEOVER="pop('ugrás a mudi kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#mudi">Mudi</a><br />
+  <a ONMOUSEOVER="pop('ugrás a Rövidszőrű magyar vizsla kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#rvizsla">Rövidszőrű magyar vizsla</a><br />
+  <a ONMOUSEOVER="pop('ugrás a Drótszőrű magyar vizsla kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#dvizsla">Drótszőrű magyar vizsla</a><br />
+  <a ONMOUSEOVER="pop('ugrás az Erdélyi kopó kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#kopo">Erdélyi kopó</a><br />
+  <a ONMOUSEOVER="pop('ugrás a Magyar agár kutya bemutatásához','lightgreen','black')"
+  ONMOUSEOUT="kill()"href="#agar">Magyar agár</a></p>
+<p align="center">&nbsp;</p>
+<h3 align="center">A komondor<a name="komondor" id="komondor"></a></h3>
+<form id="komondor" name="komondor" method="post" action="">
+  <div align="center">
+    <p><img src="kep/komondor1.jpg" name="kepek" width="250" height="200" id="kepek" />    </p>
+    <p>
+      <input type="button" name="Button" value="|&lt;&lt;" onclick="elso();" />
+      <input type="button" name="Button" value="&lt;&lt;" onclick="komondorprev();" /> 
+        <input name="playButton" type="button" id="playButton" onClick="vetit(this.value);" value="Start" />
+        <input type="button" name="Button" value="&gt;&gt;" onclick="komondornext();" />
+        <input type="button" name="Button" value="&gt;&gt;|" onclick="utolso();" />
+    </p>
+  </div>
+</form>
+<p align="center">&nbsp;</p>
+<p>A komondor ázsiai eredetű, ősi magyar pásztorkutyafajta. Nem túlzottan kedveskedő fajta. Robosztus testét mindenütt nemezesedésre hajlamos, gubancos, dús, hosszú szőrzet fedi.<br />
+  Egy találó mondás szerint a komondor olyan, mint a tavaszi szél. Könnyed, kényelmes és kimért. Lépése nyugodt, térölelő. Nappal szeret elfeküdni, de úgy, hogy területét ellenőrizhesse. Éjjel rendületlenül mozog. Vérmérséklete élénk, ezt bizonyítja, hogy mindent észrevesz, mindenről véleménye van, és hihetetlenül gyorsan cselekszik, ezért használati típusa őrző-védő. Nem barátkozó természetű, alapvetően bizalmatlan. Gazdájához feltétel nélkül ragaszkodó, de rendkívül önálló. Jelleme határozott. Hang nélkül, vakmerően támad.<br />
+  A szélsőséges időjárást igen jól tűri. Hideg ellen nincs szüksége védelemre. A láncra kötése nem javasolható, mert idegrendszeri problémákat okoz.<br />
+  Az öt évnél idősebb állatokat csak mérsékelten etessük csonttal, mert bélelzáródást okozhat. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A kuvasz<a name="kuvasz" id="kuvasz"></a> </h3>
+<p><form id="kuvasz" name="kuvasz" method="post" action="">
+  <div align="center">
+    <p><img src="kep/kuvasz1.jpg" name="kuvaszkepek" width="250" height="200" id="kuvaszkepek" />    </p>
+    <p>
+      <input type="button" name="Button" value="|&lt;&lt;" onclick="kuvaszelso();" />
+      <input type="button" name="Button" value="&lt;&lt;" onclick="kuvaszprev();" /> 
+        <input name="playButton" type="button" id="playButton" onClick="kuvaszvetit(this.value);" value="Start" />
+        <input type="button" name="Button" value="&gt;&gt;" onclick="kuvasznext();" />
+        <input type="button" name="Button" value="&gt;&gt;|" onclick="kuvaszutolso();" />
+    </p>
+  </div>
+</form>&nbsp; </p>
+<p>Talán a legszebb magyar juhászkutyafajtánk. Egyes feltételezések szerint a honfoglaló magyarokkal érkezett hazánkba. Történelmünk e korai, viharos időszakában őseink valószínűleg kutyákat használtak az élő állatok terelésére, mozgatására, azok őrzésére.<br />
+  Nagy termete miatt azonban a kuvaszt az állatok őrzésére, védelmére használták. Fehér színe, hullámos szőrzete, tetszetős külseje, nemességet, erőt sugároz. Lépése lassú, ügetése lendületes. Futva nagy távok (25 - 30 km.) megtételére képes különösebb fáradság nélkül. Vágtája nem kitartó, viszonylag hosszabb idő alatt éri el a végsebességét, de akkor szinte úszik a levegőben. Terület, objektum vagy személy őrzésére-védelmére egyaránt alkalmas.<br />
+  A kuvasz maga az egészség, ellenálló képesség. Egészségének köszönhetően ma sem ritka a 13 - 15 éves kort megélt egyed. A kisigényűség, a szervezeti szilárdság a természetes szelekció eredményeként alakult ki. A szélsőséges időjárást rendkívül jól tűri. A szél és nagy meleg ellen védelmet keres.<br />
+  Rendkívüli intelligenciája a pásztorok szelekciójának következménye. Nagyon könnyen játszva tanul és nem felejt. Nem szabad azonban megfeledkezni arról, hogy önálló gondolkodásra, döntésre és cselekvésre nevelték. A kuvaszok tartásánál gyakori hiba, hogy megkötik, vagy futóláncon tartják egész életében. Egyik kutyafajtánál sem szerencsés megoldás de a kuvasznál bűn. Lakásban sem tartható.<br />
+  A magyar kutyafajták egyike sem így a kuvasz sem válogatós az élelmezésében. Természetesen rossz táplálással, rossz szokások kialakításával minden fajtát el lehet rontani.</p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A puli<a name="puli" id="puli"></a> </h3>
+<p align="center"><form id="puli" name="puli" method="post" action="">
+  <div align="center">
+    <p><img src="kep/puli1.jpg" name="pulikepek" width="250" height="200" id="kepek" />    </p>
+    <p>
+      <input type="button" name="Button" value="|&lt;&lt;" onclick="pulielso();" />
+      <input type="button" name="Button" value="&lt;&lt;" onclick="puliprev();" /> 
+        <input name="puliplayButton" type="button" id="puliplayButton" onClick="pulivetit(this.value);" value="Start" />
+        <input type="button" name="Button" value="&gt;&gt;" onclick="pulinext();" />
+        <input type="button" name="Button" value="&gt;&gt;|" onclick="puliutolso();" />
+    </p>
+  </div>
+</form>&nbsp;</p>
+<p> A puli múltja minden bizonnyal a honfoglalás előtti időkre, messzi Ázsiába nyúlik vissza. Elődeink közel 100 évet töltöttek a Don és a Dnyeper közötti Levédia, majd attól délebbre fekvő, Etelköz területén.<br />
+  Az előző fajtákkal szemben a puli kifejezetten terelőkutya fajta. Az őshonos fajtája a fekete színű nemezes szőrzetű egyed, de a hatvanas évektől nemesítés folytán kitenyésztették a fehér és a fakó színváltozatát is.<br />
+  A mozgása igen élénk, temperamentumos. Lépése rövid, vágtája gyors, rendkívül fordulékony. Gyakran jellegzetesen aprózó. A fajtár az igen élénk vérmérséklet és a nagy aktivitás a jellemző. Mindenre figyel, és reagál. A testfelépítése alapján a puli a finomabb szerkezetű kutyák csoportjába tartozik, de ugyanakkor szilárd alkat jellemzi.<br />
+  A ˝pusztai múlt˝ magyarázza, hogy a puli igénytelen az elhelyezkedésével szemben, csak télen, a hideg szél ellen keres menedéket. A pulinak nem természetes közege a lakás. Legmegfelelőbb kint a szabadban tartani.<br />
+  A puli sem válogatós az élelmezésében. Kis igényű, sőt az elhízás jelensége egyáltalán nem jellemző a fajtára. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A pumi<a name="pumi" id="pumi"></a></h3>
+<p align="center"><a href="kep/pumi.jpg"    rel="lightbox" ><img src="kep/pumi2.jpg" width="178" height="207" border="0" title="kattints a képre a nagyításhoz" /></a></p>
+<p>A pumi kialakulásának idejét a XVII. - XVIII. Századra tehetjük. Ennek alapján nem tartozik a régi magyar kutyafajták közé. Ugyanakkor nemzeti kulturális örökségünk része, s mint a fajtát kitenyésztő országnak, Magyarországnak a feladata és egyben kötelessége a fajta fenntartása, gondozása. A puli és a francia eredetű terrier jellegű pásztorkutya spontán kereszteződéséből alakult ki.<br />
+  A nagytestű, nyájak őrzését végző juhászkutyák mellett a pásztoroknak szükségük volt olyan kistermetű kutyákra, amelyek a terelést látták el, azaz az emberi erőt váltották ki.<br />
+  A küllemében és természetében is megjelenek a két fajta jellemzői, külsőleg inkább a terrier fajtákhoz hasonló, természetében a puli ős jellemzői a dominánsabbak. Értelmes, rámenős természetű, azonnal magára vonja a figyelmet. Hangos, jó szimatú fajta.<br />
+  A szőrzete a puliéval ellentétben nem nemezesedik és rövidebb, színe lehet: fekete, a szürke különböző árnyalata, fakó, vörös, sárga, krémszín. De a tarka szín nem megengedett.<br />
+  Fáradhatatlan állandóan mozog, mindig talál magának elfoglaltságot. Szinte mindenre megtanítható, ami erejéhez és testtartásához képest megvalósítható.<br />
+  A pumi eredeti használatának megfelelően edzett, ellenálló fajta, emiatt télen-nyáron a szabadban tartható. A puminak nem természetes közege a lakás. Legmegfelelőbb tehát a szabadban tartani. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A mudi<a name="mudi" id="mudi"></a> </h3>
+<p align="center"><a href="kep/mudi.jpg" rel="lightbox"><img src="kep/mudi2.jpg" width="181" height="186" border="0" title="kattints a képre a nagyításhoz"/></a></p>
+<p>A mudi eredetét tekintve biztosat nem tudunk, csak feltételezésekre hagyatkozunk. Ez annak köszönhető, hogy az 1930-as évekig terelő pásztorkutyafajtáinkat nem különböztették meg egymástól nem voltak fajtaleírások. A mudi név 1936 óta használatos.<br />
+  Középnagy pásztorkutyafajta, élénk vérmérsékletű. A szőrzet színei: fényes fekete, fehér, maszkos fakó, szürke márványozott, de a legelterjedtebb a fekete. Ezeknél a színeknél az orrtükör és a szájszél feketén pigmentált. Ha a szőrzet elveszti fényét, borzolttá válik, hullani kezd, ha a bőr száraz és erősen korpásodik, az valamilyen betegségre utal. Ezért fontos a kutya bundájának rendszeres ellenőrzése és ápolása.<br />
+  A pásztorok mellett eltöltött évtizedek alatt a mudi rendkívül szilárd szerkezet fajtává vált, hiszen csak a legéletrevalóbb egyedek maradhattak életen és szaporodhattak. A mudi a mai napig egészséges fajta maradt, de az egyes egyedek egészségének megőrzése a gazda feladata is.<br />
+  Mudi első ránézésre nem tartozik a legesztétikusabb kutyák közé. A felületes szemlélő jelentéktelen falusi kutyának tartaná addig, amíg fel nem fedezi kedvességét, értelmét, hűséget sugárzó gesztenyebarna szemét. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A rövidszőrű magyar vizsla<a name="rvizsla" id="rvizsla"></a> </h3>
+<p align="center"><form id="vizsla" name="vizsla" method="post" action="">
+  <div align="center">
+    <p><img src="kep/vizsla1.jpg" name="vizslakepek" width="250" height="200" id="vizslakepek" />    </p>
+    <p>
+      <input type="button" name="Button" value="|&lt;&lt;" onclick="vizslaelso();" />
+      <input type="button" name="Button" value="&lt;&lt;" onclick="vizslaprev();" /> 
+        <input name="vizslaplayButton" type="button" id="vizslaplayButton" onClick="vizslavetit(this.value);" value="Start" />
+        <input type="button" name="Button" value="&gt;&gt;" onclick="vizslanext();" />
+        <input type="button" name="Button" value="&gt;&gt;|" onclick="vizslautolso();" />
+    </p>
+  </div>
+</form>&nbsp;</p>
+<p>A magyar vizsla ősei a vándorló magyar törzsekkel együtt került hazánkba. Írásos emlékeket, ábrázolásokat már a XIV. századi dokumentumokban is találunk. Vadászati jelentősége a XVIII. századtól fokozott.<br />
+  Középnagy, elegáns, nemes megjelenésű, zsemlesárga, rövidszőrű vadászkutya. Inkább könnyed felépítésű, szikár izomzatú, a szépség és az erő harmóniáját tükrözi.<br />
+  A vizsla jellegzetes járásmódja a lendületes, könnyed, elegáns térölelő ügetés nagy tolóerővel és ennek megfelelő előrelépésekkel. Mezei kereséskor kitartó vágta.<br />
+  A magyar vizslától megköveteljük, hogy legelsősorban is a mezei és erdei apróvad-vadászatához, másodsorban pedig a vízi vadászathoz, föld feletti dúvadvadászathoz, vérebmunkához és esetleg a vaddisznó vadászatához is használni tudjuk. Mindenes vizsla csakis intelligens állat lehet, mert a fent felhozott néha ellentétes követelményeknek megfelelni csakis nagy intelligenciával bíró kutya tudhat. Bár rövidszőrű fajta, bírja a hideget is, ha kellő kondícióban van és nincs elkényeztetve.</p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A drótszőrű magyar vizsla <a name="dvizsla" id="dvizsla"></a></h3>
+<p align="center"><a href="kep/drótszőrűmagyarvizsla2.jpg" rel="lightbox"><img src="kep/drótszőrűmagyarvizsla.jpg" width="228" height="184" border="0" title="kattints a képre a nagyításhoz"/></a></p>
+<p>A drótszőrű magyar vizsla fiatal fajta, hiszen alig fél évszázada jelent meg a magyar nemzeti vadászkutya-fajták palettáján. Létrehozásának gondolata abból indult ki, hogy a kiváló képességű, rövid szőrű magyar vizsla a téli nagy hidegben, havas, vizes, nehéz terepeken megérdemelne egy védőruhát, egy erős sűrű drótszőrt, a mindenes drótszőrű német vizslához hasonlóan.<br />
+  Sajnos mára egyes tenyésztők pillanatnyi anyagi érdekeik alapján többnyire külföldieknek eladták tenyészállataikat, méghozzá a legjobb egyedeket. Ezért a legjobbak hiányában a hazai tenyésztést ismételten helyreállítani úgyszólván lehetetlen. Ma Szlovákia élenjárója a magyar drótszőrű vizsla tenyésztésének.<br />
+  A nehéz terepet és a szélsőséges időjárási viszonyokat egyaránt jól tűri. Problémamentes természete és alkalmazkodó képessége miatt lakásban is könnyen tartható. Élénk, barátságos, kiegyensúlyozott, könnyen tanítható. Alapvető tulajdonságai közé tartozik a kiemelkedő kapcsolattartó képessége. A durva bánásmódot nem viseli el. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">Az erdélyi kopó<a name="kopo" id="kopo"></a></h3>
+<p align="center"><a href="kep/erdélyikopó2.jpg" rel="lightbox"><img src="kep/erdélyikopó.jpg" width="270" height="212" border="0" title="kattints a képre a nagyításhoz"/></a></p>
+<p>Az erdélyi kopó régi fajta, amely a történelmi Magyarországon alakult ki. Eredete a régmúlt századokba nyúlik vissza. Az erdélyi magyarság dolga volt a kopók tenyésztése és alkalmazása a vadászatokon. Az általuk végzett hajtóvadászat orrjóságot, kitartóságot, bátorságot, a nyomkövetést lehetővé tevő éles szimatot, kiváló memóriát és tájékozódó képességet kívánta meg, és ez a követelmény segítette a fajtát. Itt érdemes megjegyezni, hogy az erdélyi kopó a gyalogvadászat mestere.<br />
+  A falkavadászat alapja az, hogy a menekülő vad: róka, szarvas, nyúl szagot hagy maga után, amely az időjárási viszonyoktól függően több-kevesebb ideig a föld felett lebeg. A kiváló orrú kopók ezt a szagot követik és a vadat tulajdonképpen csak a hajsza végén pillantják meg.<br />
+  Mára a nagy vad visszaszorulásával és a vadászati módok megváltozásával háttérbe került.<br />
+  Testfelépítése hosszútávfutáshoz alkalmazkodott, atletikus, nem durva nem is vékony csontú. Szőrének alapszíne fekete. Nem túl sötét, cserszínű jegy pont formájában mindig található a szembolt íven. A fangon és a végtagokon cserszínű jegyek vannak. A cserszín határozottan elkülönül a feketétől. Fehér jelzés lehet az orron, mely homlokcsíkban folytatódik, továbbá a nyakon gallér formájában, a mellen, a mellkas alján, a mancsokon, a végtagokra is felhúzódva és a farok végén. A túl sok fehér szín nemkívánatos. Jó indulatú, bátor, nyugodt, alaptermészete kiegyensúlyozott, ugyanakkor határozott, temperamentumos. Igénytelen a szélsőséges időjárást is bírja.<br />
+  Az erdélyi kopó tenyésztésének helyzete ma még nem mondható rendezettnek, sőt sok tekintetben bíztatónak sem. A mai vadászati szokások a klasszikus alkalmazását nem teszik lehetővé, azonban ez a csodálatos ösztönkészletű, ősi nemzeti kutyafajtánk kulturális örökségünk része és kiemelt támogatást érdemelne. </p>
+<p align="center"><a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<h3 align="center">A magyar agár<a name="agar" id="agar"></a></h3>
+<p align="center"><a href="kep/magyaragár.jpg" rel="lightbox"><img src="kep/magyaragár2.jpg" width="193" height="161" border="0" title="kattints a képre a nagyításhoz"/></a></p>
+<p align="center">Régi nemzeti kutyafajtánk, amelynek mai formája Magyarországon alakult ki. Eredete az erdélyi kopóéhoz hasonlóan a távoli időkbe nyúlik vissza. Közismert, hogy az agár a legősibb típusú vadászkutya, amelyet az ókori, ötezer éves sumér ékszereken, négyezer éves egyiptomi falfestményeken, thébai sziklasírokon talált ábrázolások bizonyítanak. A ma élő agárfajták közös őstől származnak. Ez az ős az egyiptomi agár, amely a tengeri kereskedelem révén sok országba eljutott, és ott a helyi fajták kialakulásában jelentős szerepet játszott évezredes felhalmozott genetikai értékénél fogva.<br />
+  A sztyepék vadállománya rendkívül gyors hajtókutyákat kívánt meg a lovas vadászathoz, ezen igénynek felelt meg az agár. Az magyar agár aranykora a XVIII-XIX. század volt, amikor is a vadbőség kiváló lehetőséget nyújtott számára. Ebben az időben ez volt a magyarok nemzeti kutyája.<br />
+  A XX. század elején elkezdődött nagymértékben az angol agarak behozatala és egyben keresztezése a magyar agárral, így alig maradt a hagyományosan magyar agárból. Nagy szerencse, hogy a keresztezési láz nem mindenkin tudott úrrá lenni és egyes tenyésztők és bizonyos területek megőrizték agaraikat.<br />
+  Szőrzetének színei számos agárszínt és színkombinációt tartalmaz. Fáradhatatlan, kitartó, gyors. Edzett és ellenálló. Versenypályán kiváló versenyző. Kissé tartózkodó természetű, értelmes, intelligens, hűséges. Éber, személy-és házőrző ösztöne fejlett, de ez nem vezethet oda, hogy agresszív vagy harapós legyen. <br />
+  <a href="#eleje"><img src="vissza.gif" width="65" height="73" border="0" title="vissza az elejére" /></a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</div>
+
+<div id="footer">
+Ide jön a lábléc
+</div>
+
+</body>
+</html>

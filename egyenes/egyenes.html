@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egyenes ábrázolása</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body onload="rajzol();">
+    <form id="urlap">
+        <label for="meredekseg">y=m </label><input type="number" id="meredekseg" value="1" oninput="rajzol()">
+        <label for="metszespont">*x+b </label><input type="number" id="metszespont" value="0" oninput="rajzol()">
+    </form>
+    <canvas id="rajzvaszon" width="500" height="500">
+    </canvas>
+    <script>
+        function rajzol()
+        {
+            x=500;
+        y=500;
+        m1 = 1;
+        b1 = 0; 
+        
+         
+           
+        var id = document.getElementById("rajzvaszon");
+        
+var rajz = id.getContext("2d");
+rajz.clearRect(0, 0, y, x);
+rajz.beginPath();
+rajz.lineWidth=1;           // Vonal vastagság.
+for ( i = 0; i < x; i += 25)
+{    
+      rajz.moveTo(i, 0);     // függ. vonal, kezdő pozíciója.
+        rajz.lineTo(i, y);      // függ. vonal, vég pozíciója.
+        rajz.moveTo(0, i);     // függ. vonal, kezdő pozíciója.
+        rajz.lineTo(x, i);      // függ. vonal, vég pozíciója.        
+}
+
+
+rajz.closePath()
+rajz.strokeStyle = "red";   // Vonalak színe, piros.
+rajz.stroke();
+
+var rajz = id.getContext("2d");
+rajz.beginPath();
+rajz.lineWidth=3;
+rajz.moveTo(250, 0);     // tengely. vonal, kezdő pozíciója.
+        rajz.lineTo(250, y);      // tengely. vonal, vég pozíciója.
+        rajz.moveTo(0, 250);     // tengely. vonal, kezdő pozíciója.
+        rajz.lineTo(x, 250);      // tengely. vonal, vég pozíciója.
+
+        rajz.closePath()
+rajz.strokeStyle = "blue";   // tengelyek színe, kék.
+rajz.stroke();
+
+            m1 = Number(document.getElementById("meredekseg").value);
+            b1 = Number(document.getElementById("metszespont").value);
+            var rajz = id.getContext("2d");
+rajz.beginPath();
+rajz.lineWidth=3;
+rajz.moveTo(0, 250 + 250 * m1 - b1 * 25);     // egyenes. vonal, kezdő pozíciója.
+        rajz.lineTo(500, 250 - (250 * m1) - b1 * 25);      // egyenes. vonal, vég pozíciója.
+       
+
+        rajz.closePath()
+rajz.strokeStyle = "green";   // egyenes színe, kék.
+rajz.stroke();
+
+
+var rajz = id.getContext("2d");
+rajz.beginPath();
+rajz.lineWidth=3;
+rajz.arc(250,250-b1*25 ,5,0,2*Math.PI);
+rajz.closePath();
+rajz.strokeStyle = "red";  
+rajz.stroke();
+
+var rajz = id.getContext("2d");
+rajz.beginPath();
+rajz.font="30px Arial";
+rajz.fillText("b="+b1,260,250-b1*25);
+rajz.closePath();
+rajz.stroke();
+
+
+        }
+        
+            
+          </script>
+        
+</body>
+</html>

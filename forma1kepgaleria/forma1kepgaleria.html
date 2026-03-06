@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <title>Forma 1 pilóták</title>
+    <style>
+        body{
+            text-align: center;
+            background-image: url(logo2.jpg);
+            background-repeat: repeat-y;
+          background-color: black;
+            color: aliceblue;
+        }
+        img{
+            padding: 5px;
+        }
+    </style>
+    
+    <script>
+        var pilotanevek=new Array("Lewis Hamilton","Valtteri Bottas","Max Verstappen","Sergio Pérez","Daniel Ricciardo","Carlos Sainz","Alexander Albon","Charles Leclerc","Lando Norris","Pierre Gasly");
+var pilotakepek=new Array("Hamilton.jpg","Bottas.jpg","Verstappen.jpg","Perez.jpg","Ricciardo.jpg","Sainz.jpg","Albon.jpg","Leclerc.jpg","Norris.jpg","Gasly.jpg");
+    var i=0;
+    var j=0;
+    </script>
+</head>
+<body>
+    <form id="galeria" name="galeria">
+        <h1>Forma 1 2020 1-10 helyezések</h1>
+        <p>
+        <script>
+            for (i=0;i<=9;i++) 
+                {
+                    j=i+1;
+                    document.write('<img src="kepek/'+pilotakepek[i]+'"width="80" height="100" onmouseover=document.kep.src="kepek/'+pilotakepek[i]+'"; title="'+pilotanevek[i]+" "+ j+". hely"+'" >');
+                    
+                    
+                }
+        </script>
+        </p>
+        
+    <p><img src="kepek/Hamilton.jpg" width="320" id="kep" name="kep"></p>
+       
+    </form>
+    
+</body>
+
+</html>

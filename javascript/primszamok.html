@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<title>prímszámok</title>
+    <meta charset="utf-8">
+    <style>
+        #primlista{
+            width: 200px;
+            height: 300px;
+            margin: 12px auto;
+            border: 3px solid #aac;
+            overflow-y: scroll;
+            box-shadow: 4px 4px 4px #336;
+            background-color: #cce;
+            text-align: right;
+            padding-right: 32px;
+            color: #006;
+        }  
+        
+    </style>
+</head>
+<body>
+    <div id="primlista">
+  <script>
+   /*eldöntés*/
+      function prim(p){
+          var i=2;
+          while((i*i<=p) && (p%i>0)) i++;
+          return i*i<=p?false:true;
+      }
+      /*kiválogatás */
+      for(i=2;i<=10000;i++){
+          if(prim(i)) document.write(i,"<br>");
+      }
+    </script>
+        </div>
+</body>
+</html>

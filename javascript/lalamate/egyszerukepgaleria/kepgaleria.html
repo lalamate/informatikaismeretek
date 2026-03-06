@@ -1,0 +1,54 @@
+<head>
+  <script language=javascript>
+
+    var sorszam = 1;
+    var maxkepszam=9;
+    var lathatokepszam=5;
+
+    function frissit(sorszam){
+      document.kep1.src=sorszam+0+".jpg";
+      document.kep2.src=sorszam+1+".jpg";
+      document.kep3.src=sorszam+2+".jpg";
+      document.kep4.src=sorszam+3+".jpg";
+      document.kep5.src=sorszam+4+".jpg";
+    }
+
+    function balnyilfrissit(fajlnev){
+      document.kepbal.src=fajlnev;
+    }
+
+    function jobbnyilfrissit(fajlnev){
+      document.kepjobb.src=fajlnev;
+    }
+
+  </script>
+</head>
+
+<body>
+  <p align=center>
+    <b>
+      <font face="Arial" size=3 color="#0000FF">Képgaléria Készítette: Borsos Lajos</font>    </b>  </p>
+  <p align="center"><a href="http://lalamate.uw.hu/" title="http://lalamate.uw.hu/" target="_blank">vissza a honlapomra</a></p>
+  <p align=center>
+
+    <a href="javascript:
+      if(sorszam>1){sorszam=sorszam-1;frissit(sorszam)};
+      if(sorszam<2){balnyilfrissit('bal_off.jpg')};
+      jobbnyilfrissit('jobb_on.jpg')"><img src="bal_off.jpg" name=kepbal border=0>
+    </a>
+
+    <img src="1.jpg" width=10% name=kep1 onMouseOver=document.kep.src=sorszam+0+".jpg">
+    <img src="2.jpg" width=10% name=kep2 onMouseOver=document.kep.src=sorszam+1+".jpg">
+    <img src="3.jpg" width=10% name=kep3 onMouseOver=document.kep.src=sorszam+2+".jpg">
+    <img src="4.jpg" width=10% name=kep4 onMouseOver=document.kep.src=sorszam+3+".jpg">
+    <img src="5.jpg" width=10% name=kep5 onMouseOver=document.kep.src=sorszam+4+".jpg">
+
+    <a href="javascript:
+      if(sorszam<maxkepszam-(lathatokepszam-1)){sorszam=sorszam+1;frissit(sorszam)}
+      if(sorszam>maxkepszam-lathatokepszam){jobbnyilfrissit('jobb_off.jpg')};
+      balnyilfrissit('bal_on.jpg')"><img src="jobb_on.jpg" name=kepjobb border=0>
+    </a><br>
+
+    <br>
+  <img src="1.jpg" width=60% name=kep>  </p>
+</body>

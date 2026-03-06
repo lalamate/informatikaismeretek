@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+<title>Informatika ismeretek feladatsorok</title> 
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+ <style>
+     @import url('https://fonts.googleapis.com/css?family=Work+Sans:300&subset=latin-ext');
+     html, body{
+       /*border: 1px solid red;*/  
+         height: 100%;
+         overflow: hidden;/*ami kilóg nem látszik*/
+         margin: 0;
+     }  
+     body{
+         background-image: url(havas3.jpg);
+         background-repeat: no-repeat;
+         background-size: cover;
+         background-position: center;
+         color: white;
+         font-size: 50px;
+         font-family: 'work sans'
+     }
+     h1{
+       color: white;
+         font-size: 40px;   
+     }
+     .pirosvonal{
+         border: 1px solid red;
+     }
+     .szovegkozepre{
+         text-align: center;
+     }
+     .fuggkozepre{
+         position: absolute;
+         top: 50%;
+         transform: translate(0, -50%);
+     }
+     .vizszkozepre{
+         position: absolute;
+         left: 50%;
+         transform: translate(-50%, 0);
+         margin-right: -50%;
+     }
+     .totalkozepre{
+         position: absolute;
+         top: 50%;
+         left: 50%;
+         transform: translate(-50%, -50%);
+         margin-right: -50%;
+     }
+     .lablec{
+         bottom: 0;
+     }
+     .kisbetu{
+         font-size: 16px;
+         font-family: arial;
+     }
+     .fejlec{
+         width: 800px;
+         text-align: center;
+     }
+     a{
+         color: white;
+         text-decoration: none;
+     }
+     .gomb{
+         font-size: 16px;
+         font-family: arial;
+         background-color: rgba(0,0,0, .7);
+         padding:10px  20px;
+         width: 150px;
+         display: inline-block;
+        
+         /*opacity: .7;*/
+     }
+     .gomb:hover{
+       background-color: red;  
+     }
+     .gombocska{
+         font-size: 16px;
+         font-family: arial;
+         background-color: rgba(0,0,0, .5);
+         padding:5px  10px;
+         width: 150px;
+         display: inline-block;
+        
+         /*opacity: .7;*/
+     }
+     .gombocska:hover{
+       background-color: red;  
+     }
+     .videomeret{
+         width: auto;
+         height: auto;
+         min-width: 100%;
+         min-height: 100%;
+         
+     }
+     a:hover{
+         background-color: black;
+         color: yellow;
+     }
+     @media (max-height: 450px){
+         .fejlec{
+             display: none;
+         }
+         .gomb{
+             background-color: #a3b177;
+         }
+     }
+    
+     
+     .fejlec2 {position: relative;}
+       .snowContainer { width: 100%; height: 100%; position: absolute; top: 0; left: 0; z-index: 0;}
+#snow {width: 100%; height: 100%; background-image: url("1.png"), url("2.png"), url("3.png"); -webkit-animation: snow 20s linear infinite;-moz-animation: snow 20s linear infinite;-ms-animation: snow 20s linear infinite;animation: snow 20s linear infinite;}
+@keyframes snow {0% {background-position: 0px 0px, 0px 0px, 0px 0px;} 100% {background-position: 500px 1000px, 400px 400px, 300px 300px;}}
+@-moz-keyframes snow {0% {background-position: 0px 0px, 0px 0px, 0px 0px;} 100% {background-position: 500px 1000px, 400px 400px, 300px 300px;}}
+@-webkit-keyframes snow {0% {background-position: 0px 0px, 0px 0px, 0px 0px;} 100% {background-position: 500px 1000px, 400px 400px, 300px 300px;}}
+@-ms-keyframes snow {0% {background-position: 0px 0px, 0px 0px, 0px 0px;} 100% {background-position: 500px 1000px, 400px 400px, 300px 300px;}}
+</style>   
+   
+</head> 
+    <body>
+        
+        <div class="fejlec2">
+         
+           </div> 
+        
+            <div class="snowContainer">
+<div id="snow">
+
+        
+        <div class="vizszkozepre kisbetu fejlec">
+        <a class="gombocska" href="http://lalamate.uw.hu/" target="_blank">Javascript képgaléria készítés</a>
+        <a class="gombocska" href="http://13anyagok.uw.hu/" target="_blank">Scratch programok készítése</a>
+        <a class="gombocska" href="teszt11a/11ateszt.html" target="_blank">11a tesztoldala</a>
+        </div>
+      <div class="totalkozepre szovegkozepre"><h1>Informatika ismeretek feladatok</h1>
+          <div>
+          <a class="gomb" href="weblapfeladatok.html">Weblapfeladatok</a>
+        <a class="gomb" href="adatbazis.html">Adatbáziskezelés</a>
+        <a class="gomb" href="programozas.html">Programozás</a>
+        <a class="gomb" href="halozat.html">Hálózat</a>
+           </div>
+         
+        </div>  
+         <div class="vizszkozepre lablec kisbetu">&copy;  <span id="evszam"></span></div>
+        <script>
+        var d=new Date();
+            var n=d.getFullYear();
+            document.getElementById("evszam").innerHTML=n;
+        </script>
+    
+    
+          </div>
+            
+               
+</div>
+    </body>
+</html>

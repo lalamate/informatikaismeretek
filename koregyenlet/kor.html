@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kör ábrázolása</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body onload="rajzol();">
+    
+    <h1>A C(u;v) középpontú r sugarú kör egyenlete.(x-u)<sup>2</sup>+(y-v)<sup>2</sup>=r<sup>2</sup>.</h1>
+    
+    <form id="urlap">
+        <label for="cu">C(u</label><input type="number" id="cu" value="6" oninput="rajzol()">
+        <label for="cv">;v </label><input type="number" id="cv" value="-3" oninput="rajzol()">)<br>
+        <label for="r">sugár(r)</label><input type="number" id="r" value="3" min="0" oninput="rajzol()">
+        
+    </form>
+    <canvas id="rajzvaszon" width="500" height="500">
+    </canvas>
+  
+   <script src="kor.js"></script>     
+</body>
+</html>

@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+	<title>Programozás</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+    <style>
+        .banner{
+   
+    height: 100px;
+
+}
+        nav{
+    background-color:  blue;   
+    position: fixed;
+    z-index: 5;
+}
+
+nav a{
+    color: white;   
+}
+
+nav a:hover{
+    color: white;
+    text-decoration: none;
+}
+        .kistabla{
+            
+            margin: 0 auto 0 auto;
+        }
+        .kistabla td{
+            height: 86px;
+            background-color: rgba(0,0,0, .1);
+        }
+        .orakepek{
+            height:50px;
+            width:29;
+          opacity: 0.4;
+        }
+        .nagytablazat{
+            width:auto;
+            border: 1px solid red;
+            border-radius: 8px;
+            box-shadow: 4px 4px 4px white;
+            margin: 0 auto 0 auto;
+            
+        }
+        tr,td{
+            padding: 20px;
+        }
+        body{
+            background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+           color: white;
+            
+        }
+        .kozepre{
+            text-align: center;
+        }
+        .card{
+            background-color: rgba(255,255,255, .3);
+        }
+        .card:hover {
+    box-shadow: 0px 0px 5px #1f5b25;
+}
+        a{
+            background-color: rgba(255,255,255, .3);
+            color: black;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 5px;
+           
+        }
+        a:hover{
+             background-color: rgba(255,0,0, .3);
+            color: white;
+            text-decoration: none;
+        }
+        p{
+             text-align: center;
+        }
+        
+        .kepek{
+            width: 200px;
+        }
+        .kepek:hover{
+            box-shadow: 3px 3px 5px green;
+        }
+        #fejlec img{
+            max-width: 400px;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        * {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+
+
+
+    </style>
+   <script>
+     function getTime() {
+c1 = new Image(); c1.src = "1c.gif";
+c2 = new Image(); c2.src = "2c.gif";
+c3 = new Image(); c3.src = "3c.gif";
+c4 = new Image(); c4.src = "4c.gif";
+c5 = new Image(); c5.src = "5c.gif";
+c6 = new Image(); c6.src = "6c.gif";
+c7 = new Image(); c7.src = "7c.gif";
+c8 = new Image(); c8.src = "8c.gif";
+c9 = new Image(); c9.src = "9c.gif";
+c0 = new Image(); c0.src = "0c.gif";
+Cc = new Image(); Cc.src = "Cc.gif";
+now = new Date();
+
+later = new Date("jun 21 2024 12:30:00");
+kulonbseg=later - now;
+if (kulonbseg>0) {
+days = (later - now) / 1000 / 60 / 60 / 24;
+daysRound = Math.floor(days);
+hours = (later - now) / 1000 / 60 / 60 - (24 * daysRound);
+hoursRound = Math.floor(hours);
+minutes = (later - now) / 1000 /60 - (24 * 60 * daysRound) - (60 * hoursRound);
+minutesRound = Math.floor(minutes);
+seconds = (later - now) / 1000 - (24 * 60 * 60 * daysRound) - (60 * 60 * hoursRound) - (60 * minutesRound);
+secondsRound = Math.round(seconds);
+
+if (secondsRound <= 9) {
+document.images.g.src = c0.src;
+document.images.h.src = eval("c"+secondsRound+".src");
+}
+else {
+document.images.g.src = eval("c"+Math.floor(secondsRound/10)+".src");
+document.images.h.src = eval("c"+(secondsRound%10)+".src");
+}
+if (minutesRound <= 9) {
+document.images.d.src = c0.src;
+document.images.e.src = eval("c"+minutesRound+".src");
+}
+else {
+document.images.d.src = eval("c"+Math.floor(minutesRound/10)+".src");
+document.images.e.src = eval("c"+(minutesRound%10)+".src");
+}
+if (hoursRound <= 9) {
+document.images.y.src = c0.src;
+document.images.z.src = eval("c"+hoursRound+".src");
+}
+else {
+document.images.y.src = eval("c"+Math.floor(hoursRound/10)+".src");
+document.images.z.src = eval("c"+(hoursRound%10)+".src");
+}
+
+
+if (daysRound <= 9) {
+document.images.nap1.src = c0.src;
+document.images.nap2.src = c0.src;
+document.images.nap3.src = eval("c"+daysRound+".src");
+}
+else { if (daysRound <= 99) {document.images.nap1.src = c0.src;
+document.images.nap2.src = eval("c"+Math.floor(daysRound/10)+".src");
+document.images.nap3.src = eval("c"+(daysRound%10)+".src");}
+else {
+document.images.nap1.src = eval("c"+Math.floor(daysRound/100)+".src");
+kul=daysRound%100;
+
+document.images.nap2.src = eval("c"+Math.floor(kul/10)+".src");
+document.images.nap3.src = eval("c"+(kul%10)+".src");
+}}
+
+
+newtime = window.setTimeout("getTime();", 1000);
+
+} else {
+document.images.y.src = c0.src;
+document.images.z.src = c0.src;
+document.images.d.src = c0.src;
+document.images.e.src = c0.src;
+document.images.g.src = c0.src;
+document.images.h.src = c0.src;
+
+}
+}
+       function kering() 
+    {
+      szelesseg = window.innerWidth                                 //  aktuális ablakszélessége
+      magassag  = window.innerHeight                                //  aktuális ablakmagasság
+     
+
+      document.body.style.backgroundPosition = bgX + 'px ' + bgY + 'px'
+
+      bgX=bgX+.25                                                   // háttér mozgatása jobbra
+      bgY=bgY-.125                                                  // háttér mozgatása felfele
+
+      setTimeout('kering()',15);                                    // a keringés sebessége itt állítható
+
+    }
+    </script>
+</head>
+<body id='lap'  onLoad=' a=b=0; bgX=bgY=0; kering();getTime(); '>
+           <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+       
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+             <a class="nav-link" href="javascript/lalamate/index.html" target="_blank" title="Javascript képgaléria készítés">Javascript</a>
+             <a class="nav-link" href="scratch.html" target="_blank" title="Scratch programok készítése">Scratch</a>
+            <a class="nav-link" href="kepgaleria_bessenyei/galeria.html" target="_blank" title="Bessenyei György Szakgimnázium képgaléria">Bessenyei képek</a>
+             <a class="nav-link" href="weblapfeladatok.html">Weblapfeladatok</a>
+               <a class="nav-link" href="adatbazis.html">Adatbáziskezelés</a>
+              <a class="nav-link" href="programozas.html">Programozás</a>
+               <a class="nav-link" href="halozat.html">Hálózat</a>
+               <a class="nav-link" href="irodaiinformatikus.html"  title="Irodai Informatikus mellékszakképesítés vizsgafeladatok">Irodai inf</a>
+               <a class="nav-link" href="https://drive.google.com/drive/folders/11PFIVXZGy_91BMoePV0JChAG9ZYkKiOs?usp=sharing"  title="Virtuális gépszerelés">Virtuális gépszerelés</a>
+          </div>
+         
+        </div>
+      </nav>
+    
+  <div class="banner"></div> 
+    
+        <main class="container">
+        <div class="row">
+            <div class="col-12">
+                <div id="fejlec"> 
+                   
+                     <h1>Programozás <br>Mintafeladatok</h1>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/9KZzUAVjc0Q" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+               <a href="https://www.youtube.com/watch?v=9KZzUAVjc0Q&feature=youtu.be" target="_blank">informatikai érettségi programozás feladatrésze (videó)</a><br>
+        <a href="kekturafeladat.zip">kéktúra feladat c# nyelven (megoldás)</a><br>
+            
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/SbFfooFqjg0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+               <a href="https://www.youtube.com/watch?v=SbFfooFqjg0&list=PL33QRGR_RKtI99_C1kDDTEIb8nd-UveFS&index=7" target="_blank">2020 Középszintű informatika érettségi <br>Mintafeladat megoldás - Programozas feladat | C#</a><br>
+        <a href="https://drive.google.com/open?id=1mbMzF0M3BW5FoyniuQddfUyVACmhH2BV" target="_blank">Egyszámjáték feladat c# és Java nyelven (megoldás)</a><br>
+                </div>
+     <h1>A 2023-24-es tanév végéig hátralevő idő (nap:óra:perc:másodperc)</h1>
+
+<table class="kistabla"><tr><td>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap1>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap2>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap3>
+<img class="orakepek" src="cc.gif" alt="kép" id=nap>
+<img class="orakepek" src="0c.gif" alt="kép" id=y>
+<img class="orakepek" src="0c.gif" alt="kép" id=z>
+<img class="orakepek" src="cc.gif" alt="kép" id=cz>
+<img class="orakepek" src="0c.gif" alt="kép" id=d>
+<img class="orakepek" src="0c.gif" alt="kép" id=e>
+<img class="orakepek" src="cc.gif" alt="kép" id=f>
+<img class="orakepek" src="0c.gif" alt="kép" id=g>
+<img class="orakepek" src="0c.gif" alt="kép" id=h>
+</td>
+</tr></table>
+                 <h1>Informatikai ismeretek Érettségi <br>Mintafeladatok</h1>
+            </div>
+        </div>
+
+            
+ 
+        <div class="row row-cols-1 row-cols-md-3">
+            <div class="col mb-4">
+                    <div class="card">
+            <h2>Rendszerüzemeltető vizsga feladatok</h2>
+                </div>
+            </div>
+                 <div class="col mb-4">
+                    <div class="card">
+                        <h1>Bérek 2020 Programozásfeladat</h1>
+     
+     
+    <p><a href="programozas/Berek2020.pdf" target="_blank"><img class="kepek" src="programozas/berek2020.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/Berek2020_2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Bérek 2020 Programozásfeladat megoldás letöltése</a>
+                    </div>              
+            </div>
+                        <div class="col mb-4">
+                    <div class="card">
+                        <h1>Bérek 2020 Programozásfeladat (GUI)</h1>
+     
+     
+    <p><a href="programozas/BerekGUI2020.pdf" target="_blank"><img class="kepek" src="programozas/berekGUI2020.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Bérek 2020 Programozásfeladat (GUI) megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>FIFA-világranglista</h1>
+     
+     
+    <p><a href="programozas/fifafeladat.pdf" target="_blank"><img class="kepek" src="programozas/fifavilagranglista.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">FIFA-világranglista megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+               <div class="col mb-4">
+                    <div class="card">
+                        <h1>Snooker világranglista program</h1>
+     
+     
+    <p><a href="programozas/snooker/snooker.pdf" target="_blank"><img class="kepek" src="programozas/snooker/snookerminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/snooker/snooker2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Snooker világranglista program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                     <div class="col mb-4">
+                    <div class="card">
+                        <h1>EU tagállamai program</h1>
+     
+     
+    <p><a href="programozas/euminta.pdf" target="_blank"><img class="kepek" src="programozas/euminta.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">EU tagállamai program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                                <div class="col mb-4">
+                    <div class="card">
+                        <h1>csudh.edu program</h1>
+     
+     
+    <p><a href="programozas/csudh.edu.pdf" target="_blank"><img class="kepek" src="programozas/csudh.edu.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">csudh.edu program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                   <div class="col mb-4">
+                    <div class="card">
+                         <h1>Köridők <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/autoverseny_minta.pdf" target="_blank"><img class="kepek" src="programozas/autoverseny_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                         <p><a href="programozas/autoverseny_minta2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/autoverseny.csv" target="_blank">Forrás letöltése</a></p> 
+        
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Köridők megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                 
+            
+                         <div class="col mb-4">
+                    <div class="card">
+                        <h1>Magyarország hegyei programozásfeladat</h1>
+     
+     
+    <p><a href="programozas/hegyek_minta.pdf" target="_blank"><img class="kepek" src="programozas/hegyseg_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/hegyek_minta2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+         <a href="programozas/hegyekMo.txt">Magyarország hegyei forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Magyarország hegyei megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Magyarország hegyei programozásfeladat grafikus változat</h1>
+    
+     
+    <p><a href="programozas/hegyek_mintaGUI.pdf" target="_blank"><img class="kepek" src="programozas/hegyseg_mintaGUI.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+         <a href="programozas/hegyekMo.txt">Magyarország hegyei forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Magyarország hegyei grafikus változat megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                        <div class="col mb-4">
+                    <div class="card">
+                        <h1>Hiányzások programozásfeladat </h1>
+     
+     
+    <p><a href="programozas/hianyzas_minta.pdf" target="_blank"><img class="kepek" src="programozas/hianyzas_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+         <a href="programozas/szeptember.csv">Hiányzások forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Hiányzások megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Hiányzások programozásfeladat grafikus változat</h1>
+    
+     
+    <p><a href="programozas/hianyzasGUI_minta.pdf" target="_blank"><img class="kepek" src="programozas/hianyzasgui_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+         <a href="programozas/szeptember.csv">Hiányzások forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Hiányzások megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                        <div class="col mb-4">
+                    <div class="card">
+                        <h1>vb 2018 <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/vb2018_feladat.pdf" target="_blank"><img class="kepek" src="programozas/vb2018_feladat.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/vb2018_feladat2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/vb2018.txt" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">vb 2018 megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                         <div class="col mb-4">
+                    <div class="card">
+                        <h1>Rendszerüzemeltető <br>Mintafeladat</h1>
+    
+     
+    <p><a href="programozas/vasmegyemegoldassal.pdf" target="_blank"><img class="kepek" src="programozas/vasmegye.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Vasmegye megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+                         <div class="col mb-4">
+                    <div class="card">
+                         <h1>Rendszerüzemeltető vizsga program</h1>   
+     
+    <p><a href="programozas/vizsgagui/vizsgaGUI.pdf" target="_blank"><img class="kepek" src="programozas/vizsgagui/vizsgagui-minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>       
+        
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Rendszerüzemeltető vizsga program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            
+            
+            
+ 
+            
+            
+        </div>
+            
+            <div class="row row-cols-1 row-cols-md-3">
+            
+             <div class="col mb-4">
+                    <div class="card">
+           <h2>Szoftverfejlesztő vizsga feladatok</h2>
+                </div>
+            </div> 
+                
+                
+                
+                
+               <div class="col mb-4">
+                    <div class="card">
+                        <h1>TopCars2022 program</h1>
+     
+     
+    <p><a href="programozas/topcars2022/topcars2022_feladat.pdf" target="_blank"><img class="kepek" src="programozas/topcars2022/topcarsminta.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">TopCars2022 program megoldás letöltése</a>
+                    </div>              
+            </div>                  
+                
+               <div class="col mb-4">
+                    <div class="card">
+                        <h1>Vízibicikli-kölcsönző program</h1>
+     
+     
+    <p><a href="programozas/vizibicikli_programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/vizibicikli_minta.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Vízibicikli-kölcsönző program megoldás letöltése</a>
+                    </div>              
+            </div>   
+                
+                                   <div class="col mb-4">
+                    <div class="card">
+                        <h1>Felfedezesek program</h1>
+     
+     
+    <p><a href="programozas/felfedezesek.pdf" target="_blank"><img class="kepek" src="programozas/felfedezesek.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Felfedezesek program megoldás letöltése</a>
+                    </div>              
+            </div> 
+                
+                         <div class="col mb-4">
+                    <div class="card">
+                        <h1>Jackie Stewart statisztika program</h1>
+     
+     
+    <p><a href="programozas/Jackie_Stewart_statisztika.pdf" target="_blank"><img class="kepek" src="programozas/jackie.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/jackiestewartstatisztika2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Jackie Stewart statisztika program megoldás letöltése</a>
+                    </div>              
+            </div>   
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <h1>Pilóták programozás feladat</h1>
+     
+     
+    <p><a href="programozas/pilotak.pdf" target="_blank"><img class="kepek" src="programozas/pilotak.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Pilóták programozás feladat megoldás letöltése</a>
+                    </div>              
+            </div>   
+                
+                                  <div class="col mb-4">
+                    <div class="card">
+                        <h1>ACB kosárlabdaliga program</h1>
+     
+     
+    <p><a href="programozas/kosar2004.pdf" target="_blank"><img class="kepek" src="programozas/kosar2004.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">ACB kosárlabdaliga program megoldás letöltése</a>
+                    </div>              
+            </div> 
+                
+                  <div class="col mb-4">
+                    <div class="card">
+                        <h1>Balkezesek program</h1>
+     
+     
+    <p><a href="programozas/balkezesek.pdf" target="_blank"><img class="kepek" src="programozas/balkezesek.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Balkezesek program megoldás letöltése</a>
+                    </div>              
+            </div>  
+                
+                        <div class="col mb-4">
+                    <div class="card">
+                         <h1>Fuvar <br>Mintafeladat</h1>
+    
+     
+    <p><a href="programozas/fuvar_minta.pdf" target="_blank"><img class="kepek" src="programozas/fuvar_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                         <p><a href="programozas/fuvar2.pdf" target="_blank">Mintafeladat letöltése 2. megoldás</a></p>
+       <p><a href="programozas/fuvar.csv" target="_blank">Forrás letöltése</a></p> 
+         <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Fuvar megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Kémiai elemek felfedezése <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/kemiaielemekminta.pdf" target="_blank">
+        <img class="kepek" src="programozas/kemiaielemek_minta.png" alt="program minta">
+        <img class="kepek" src="programozas/kemiaielemek_minta2.png" alt="program minta">
+        <br>Mintafeladat letöltése</a></p>
+                         <p><a href="programozas/kemiaielemek2.pdf" target="_blank">Mintafeladat letöltése 2. megoldás</a></p>
+       <p><a href="programozas/felfedezesek.csv" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Kémiai elemek felfedezése megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                        
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Telekocsi  <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/telekocsi_minta.pdf" target="_blank"><img class="kepek" src="programozas/telekocsi_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                         <p><a href="programozas/telekocsi_minta2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/autok.csv" target="_blank">autok.csv Forrás letöltése</a></p> 
+       <p><a href="programozas/igenyek.csv" target="_blank">igenyek.csv Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Telekocsi  megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                                   <div class="col mb-4">
+                    <div class="card">
+                        <h1>Nobel-díjak program</h1>
+     
+     
+    <p><a href="programozas/nobel.pdf" target="_blank"><img class="kepek" src="programozas/nobel.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/nobel2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Nobel-díjak program megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Kutyák program</h1>
+     
+     
+    <p><a href="programozas/kutyak.pdf" target="_blank"><img class="kepek" src="programozas/kutyak.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Kutyák program megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+                          <div class="col mb-4">
+                    <div class="card">
+                        <h1>Műkorcsolya 2017 program</h1>
+     
+     
+    <p><a href="programozas/helsinki2017.pdf" target="_blank"><img class="kepek" src="programozas/helsinki.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Műkorcsolya 2017 program megoldás letöltése</a>
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <h1>DHCP szerver program</h1>
+     
+     
+    <p><a href="programozas/dhcpszerver.pdf" target="_blank"><img class="kepek" src="programozas/dhcpminta.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                       
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">DHCP szerver program megoldás letöltése</a>
+                    </div>              
+            </div>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-3">
+            
+             <div class="col mb-4">
+                    <div class="card">
+           <h2>Programozás órán készített munkák</h2>
+                </div>
+            </div> 
+
+            <div class="col mb-4">
+                <div class="card">
+                     <h1>Alonsó program</h1>
+ 
+ 
+<p><a href="programozas/alonso/alonso.pdf" target="_blank"><img class="kepek" src="programozas/alonso/alonso.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+<p><a href="programozas/alonso/alonso2.pdf" target="_blank"><img class="kepek" src="programozas/alonso/alonso.png" alt="program minta"><br>Megoldás2 letöltése</a></p>
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Alonso program megoldás letöltése</a>
+                </div>              
+        </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                     <h1>RGB színek program</h1>
+ 
+ 
+<p><a href="programozas/rgb/rgb_szinek.pdf" target="_blank"><img class="kepek" src="programozas/rgb/rgb.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">RGB színek program megoldás letöltése</a>
+                </div>              
+        </div>
+
+        <div class="col mb-4">
+            <div class="card">
+                 <h1>RGB színek grafikus program</h1>
+
+
+<p><a href="programozas/rgbgui/rgbgui.pdf" target="_blank"><img class="kepek" src="programozas/rgbgui/rgbgui.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+<a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">RGB színek grafikus program megoldás letöltése</a>
+            </div>              
+    </div>
+                
+                
+                                                       <div class="col mb-4">
+                    <div class="card">
+                         <h1>Super Bowl program</h1>
+     
+     
+    <p><a href="programozas/superbowl/super_bowl_konzolos.pdf" target="_blank"><img class="kepek" src="programozas/superbowl/super_bowl_konzolos_minta.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Super Bowl program megoldás letöltése</a>
+                    </div>              
+            </div>
+                
+                                                       <div class="col mb-4">
+                    <div class="card">
+                         <h1>Super Bowl GUI program</h1>
+     
+     
+    <p><a href="programozas/superbowl/super_bowl_gui.pdf" target="_blank"><img class="kepek" src="programozas/superbowl/super_bowl_gui_minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Super Bowl GUI program megoldás letöltése</a>
+                    </div>              
+            </div>
+                
+                                       <div class="col mb-4">
+                    <div class="card">
+                         <h1>Opening Weekend program</h1>
+     
+     
+    <p><a href="programozas/openingweekend/openingweekend.pdf" target="_blank"><img class="kepek" src="programozas/openingweekend/openingweekend.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">OpeningWeekend program megoldás letöltése</a>
+                    </div>              
+            </div>
+                
+                         <div class="col mb-4">
+                    <div class="card">
+                         <h1>Sétahajók program</h1>
+     
+     
+    <p><a href="programozas/setahajok/setahajokGUI.pdf" target="_blank"><img class="kepek" src="programozas/setahajok/setahajokminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Sétahajók program megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                       
+                <h1>Oscar-díj program</h1>
+     
+     
+    <p><a href="programozas/oszkar/oscar-program-gui.pdf" target="_blank"><img class="kepek" src="programozas/oszkar/oszkarminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+     <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Oscar-díj program megoldás letöltése</a>     
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Cukrászda program</h1>
+     
+     
+    <p><a href="programozas/cukraszda-programozasfeladat/cukraszda.pdf" target="_blank"><img class="kepek" src="programozas/cukraszda-programozasfeladat/cukraszdaminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/cukraszda-programozasfeladat/cukraszda2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Cukrászda program megoldás letöltése</a>
+                    </div>              
+            </div>
+            
+            
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <h1>Cukrászda grafikus program</h1>
+     
+     
+    <p><a href="programozas/cukraszda-programozasfeladat/cukraszdagui.pdf" target="_blank"><img class="kepek" src="programozas/cukraszda-programozasfeladat/cukraszdamintagui.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Cukrászda grafikus program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Iskola grafikus program</h1>  
+     
+    <p><a href="programozas/iskola-programozasfeladat.pdf" target="_blank">
+        <img class="kepek" src="programozas/iskola-konzolos.png" alt="program minta">
+        <img class="kepek" src="programozas/iskola-gui.png" alt="program minta">
+        <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Iskola grafikus program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+          
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Osztálypénz nyilvántartó program</h1>
+     
+     
+    <p><a href="programozas/osztalpenznyilvantarto.pdf" target="_blank"><img class="kepek" src="programozas/osztalypenznyilvantarto.png" alt="program minta"><br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Osztálypénz nyilvántartó program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>A föld legnagyobb városai programozásfeladat </h1>
+    
+     
+    <p><a href="programozas/varosok_minta.pdf" target="_blank"><img class="kepek" src="programozas/varosok_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/varosok2_minta.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+         <a href="programozas/varosok.csv">A föld legnagyobb városai forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">A föld legnagyobb városai megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>A föld legnagyobb városai programozásfeladat grafikus változat</h1>
+    
+     
+    <p><a href="programozas/varosok_minta2.pdf" target="_blank"><img class="kepek" src="programozas/varosok_minta2.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+         <a href="programozas/varosok.csv">A föld legnagyobb városai forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">A föld legnagyobb városai megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+
+            
+
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <h1>Ultrabalaton programozásfeladat </h1>
+     
+     
+    <p><a href="programozas/Ultrabalaton_feladat.pdf" target="_blank"><img class="kepek" src="programozas/ultrabalaton_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+         <a href="programozas/ub2017egyeni.txt">Ultrabalaton forrás letöltése</a><br>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Ultrabalaton megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Oscar grafikus program</h1>
+     
+     
+    <p><a href="programozas/oszkar/oscar-program-gui.pdf" target="_blank"><img class="kepek" src="programozas/oszkar/oszkarminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Oscar grafikus program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Csincsilla grafikus program</h1>
+     
+     
+    <p><a href="programozas/csincsillagui/csincsillaform-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/csincsillagui/csincsillaguiminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Csincsilla grafikus program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Csincsilla <br>Mintafeladat</h1>
+    
+     
+          <p><a href="programozas/chi.txt" target="_blank">Forrás letöltése</a></p> 
+    <p><a href="programozas/csincsilla.pdf" target="_blank"><img class="kepek" src="programozas/csincsilla.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>       
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Csincsilla megoldás letöltése</a>
+         <p><a href="programozas/csincsilladolgozat1.pdf" target="_blank"><img class="kepek" src="programozas/csincsilla1.png" alt="program minta"> Dolgozatfeladat letöltése</a></p> 
+          <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Dolgozatfeladat forrás letöltése</a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Dolgozatfeladat megoldás letöltése</a>
+         <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Dolgozatfeladat 2 megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Egyszámjáték <br>Mintafeladat</h1>
+    
+     
+    <p><a href="programozas/egyszamjatek.pdf" target="_blank"><img class="kepek" src="programozas/egyszamjatek.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Egyszámjáték megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Torna <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/torna2008feladat.pdf" target="_blank"><img class="kepek" src="programozas/torna2008.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+        <p><a href="programozas/torna2008feladat2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">torna2008 megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Téli olimpia <br>Mintafeladat</h1>
+    
+     
+    <p><a href="programozas/teli_olimpia.pdf" target="_blank"><img class="kepek" src="programozas/olimpia.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">olimpia megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Könyvek <br>Mintafeladat</h1>
+    
+    <p>Készítsünk programot amely könyvek címét, íróját, kiadásának évét tartja nyilván összetett adatszerkezet
+       segítségével, a könyvek száma nem lehet több 999 darabnál. A könyvek adatait a billentyűzetről olvassuk be</p>
+     
+    <p><a href="programozas/konyvek_mintafeladat.pdf" target="_blank"><img class="kepek" src="programozas/konyvek.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">könyvek megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Stadionok <br>Mintafeladat</h1>
+          <a href="programozas/stadionok.txt">stadionok.txt letöltése</a><br>
+     
+    <p>Készítsünk programot, amely beolvassa a stadionok.txt fájlt, kilistázza az adatokat, meghatározza a legnagyobb befogadóképességű stadiont. Kérjen be a program egy stadion nevet, majd keresse meg az adatait. Listázza ki a Budapesti és a Londoni stadionokat is, határozza meg az átlagéletkorukat is.</p>
+     
+    <p><a href="programozas/stadionok_mintafeladat.pdf" target="_blank"><img class="kepek" src="programozas/stadion1.png" alt="program minta"><img class="kepek" src="programozas/stadion2.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">stadionok megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Grafikus programok</h1>
+    <h2>Szakasz felezőpontjának meghatározása</h2>
+    <a href="programozas/szakasz_felezopont.png" target="_blank"><img class="kepek" src="programozas/szakasz_felezopont.png"></a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">A program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="programozas/egyenes.pdf" target="_blank">Egyenes ábrázolása feladat</a>
+    <a href="programozas/egyenes.pdf" target="_blank"><img class="kepek" src="programozas/egyenes.png"></a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Egyenes ábrázolása program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                          <a href="programozas/egyenes2.pdf" target="_blank">Egyenesek metszéspontjának meghatározása feladat</a>
+    <a href="programozas/egyenes2.pdf" target="_blank"><img class="kepek" src="programozas/egyenesek.png"></a>
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Egyenesek metszéspontjának meghatározása program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <a href="programozas/haromszog.pdf" target="_blank">Háromszög oldalainak meghatározása feladat</a>
+    <a href="programozas/haromszog.pdf" target="_blank"><img class="kepek" src="programozas/haromszog.png"></a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Háromszög oldalainak meghatározása megoldás</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Shakespeare program</h1>   
+     
+    <p><a href="programozas/Shakespeare/shakespeareGUI.pdf" target="_blank"><img class="kepek" src="programozas/Shakespeare/Shakespeareminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>       
+        
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Shakespeare program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <h1>Agatha Christie program</h1>   
+     
+    <p><a href="programozas/ackiado-programozasfeladat/ackiado-konzolos-feladat.pdf" target="_blank"><img class="kepek" src="programozas/ackiado-programozasfeladat/ackiado-minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>       
+        <p><a href="programozas/ackiado-programozasfeladat/ackiado-konzolos-feladat2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+   <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Agatha Christie program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Elnökök program</h1>
+     
+     
+    <p><a href="programozas/elnokok-programozasfeladat/elnokok-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/elnokok-programozasfeladat/elnokok-minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Elnökök program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Étterem program</h1>
+     
+     
+    <p><a href="programozas/etterem-feladat/etterem-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/etterem-feladat/etterem-minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Étterem program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Válogatott program</h1>
+     
+     
+    <p><a href="programozas/valogatott-programozasfeladat/valogatott-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/valogatott-programozasfeladat/valogatottminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Válogatott program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Opel program</h1>
+     
+     
+    <p><a href="programozas/opel/opel-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/opel/opelminta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Opel program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <h1>Rekordlista program</h1>
+     
+     
+    <p><a href="programozas/rekordlista/rekordlista-programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/rekordlista/rekordlista-minta.jpg" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Rekordlista program megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>Dohányzás ára kalkulátor</h1>
+     
+     
+    <p><a href="programozas/dohanyzaskalkulator.pdf" target="_blank"><img class="kepek" src="programozas/doanyzasarakalkulator.png" alt="program minta"><br>Mintafeladat letöltése</a></p>        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Dohányzás ára kalkulátor megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>A föld legnagyobb tavai <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/tavak_programozasfeladat.pdf" target="_blank"><img class="kepek" src="programozas/tavak_minta.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       <p><a href="programozas/tavak.csv" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">A föld legnagyobb tavai megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <h1>A föld legnagyobb tavai <br>Mintafeladat grafikus változat</h1>
+     
+     
+    <p><a href="programozas/tavak_programozasfeladat2.pdf" target="_blank"><img class="kepek" src="programozas/tavak_minta2.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+    <p><a href="programozas/tavak_programozasfeladat2.pdf" target="_blank"><img class="kepek" src="programozas/tavak_minta3.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       <p><a href="programozas/tavak.csv" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">A föld legnagyobb tavai megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+     
+            
+
+            
+ 
+    
+            
+
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Footgolf <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/footgolf.pdf" target="_blank"><img class="kepek" src="programozas/footgolf.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/footgolf2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/fob2016.txt" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Footgolf megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Helsinki 1952 <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/helsinki.pdf" target="_blank"><img class="kepek" src="programozas/helsinki.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       <p><a href="programozas/helsinki.txt" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Helsinki 1952 megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Kalapácsvetés <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/kalapacsvetes2016.pdf" target="_blank"><img class="kepek" src="programozas/kalapacsvetes.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       <p><a href="programozas/kalapacsvetes2016.txt" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Kalapácsvetés megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Space Shuttle <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/spaceshuttle.pdf" target="_blank"><img class="kepek" src="programozas/ursiklo.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                        <p><a href="programozas/spaceshuttle2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/kuldetesek.csv" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Space Shuttle megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Települések <br>Mintafeladat</h1>
+     
+     
+    <p><a href="programozas/telepulesek_feladat.pdf" target="_blank"><img class="kepek" src="programozas/telepulesek.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+                         <p><a href="programozas/telepulesek_feladat2.pdf" target="_blank">2. megoldás letöltése Új!!!</a></p>
+       <p><a href="programozas/szszb.csv" target="_blank">Forrás letöltése</a></p> 
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Települések megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Játékosok <br>Mintafeladat</h1>
+     
+     <a href="programozas/jatekosok.txt">jatekosok.txt letöltése</a><br>
+    
+    <p>Készítsünk programot, amely beolvassa a jatekosok.txt fájlt, kilistázza az adatokat, meghatározza a legértékesebb, a legidősebb, a legfiatalabb és a legmagasabb játékos adatait. Írja ki az átlagéletkort valamint az átlagmagasságot is. Kérjen be a program egy játékos nevet, majd keresse meg az adatait. </p>
+     
+    <p><a href="programozas/jatekosok_mintafeladat.pdf" target="_blank"><img class="kepek" src="programozas/jatekosok1.png" alt="program minta"><img class="kepek" src="programozas/jatekosok2.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Játékosok megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h1>Testtömegindex <br>Mintafeladat</h1>
+     
+     <a href="programozas/nev_magassag_testsuly.csv">nev_magassag_testsuly.csv letöltése</a><br>
+     
+    <p>Készítsünk programot, amely beolvassa a nev_magassag_testsuly.csv fájlt, kilistázza az adatokat, meghatározza a legmagasabb tanuló adatait. Számolja ki a TTI jellemző adatot és írja ki minden adat mellé!
+TTI=testtömeg/(magasság*magasság)   a magasságot méterben kell megadni<br>
+30 és felette: elhízás<br>
+[25-30[: túlsúly<br>
+[18-25[: normális<br>
+18 alatt: kóros soványság
+</p>
+     
+    <p><a href="programozas/testtomegindex_mintafeladat.pdf" target="_blank"><img class="kepek" src="programozas/tti1.png" alt="program minta"><img class="kepek" src="programozas/tti2.png" alt="program minta"> <br>Mintafeladat letöltése</a></p>
+       
+        
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">testtömegindex megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h1>Grafikus programok</h1>
+    <a href="programozas/szamologep.pdf" target="_blank">Számológép program</a>
+    <a href="programozas/szamologep.pdf" target="_blank"><img class="kepek" src="programozas/szamologep.png"></a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Számológép program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h2>Színkeverő program</h2>
+    <a href="programozas/szinkevero.png" target="_blank"><img class="kepek" src="programozas/szinkevero.png"></a>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Színkeverő program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h2>Akasztófa játék program</h2>
+    <a href="programozas/akasztofa/akasztofajatek.png" target="_blank"><img class="kepek" src="programozas/akasztofa/akasztofajatek.png"></a><br>
+    <a href="programozas/akasztofa/akasztofajatek2.png" target="_blank"><img class="kepek" src="programozas/akasztofa/akasztofajatek2.png"></a><br>
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Akasztófa játék program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <h2>Lufilövészet játék program</h2>
+    <a href="programozas/lufiloveszet/lufiloveszet.png" target="_blank"><img class="kepek" src="programozas/lufiloveszet/lufiloveszet.png"></a><br>   
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Lufilövészet játék program megoldása</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <h2>Kő-papír-olló játék program</h2>
+    <a href="programozas/kopapirollo/kopapirollo.png" target="_blank"><img class="kepek" src="programozas/kopapirollo/kopapirollo.png"></a><br>   
+    <a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Kő-papír-olló játék program megoldása</a>
+                       
+                    </div>              
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                    <h2>Memóriajáték program</h2>
+<a href="programozas/memoriajatekminta.png" target="_blank"><img class="kepek" src="programozas/memoriajatekminta.png"></a><br>   
+<a href="https://drive.google.com/open?id=1FB0PtKo15JaBQuewYsjeoRUBT8Qrm-Lr" target="_blank">Memóriajáték program megoldása</a>
+                   
+                </div>              
+        </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+
+                       
+                    </div>              
+            </div>   
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            </div>
+    
+            
+     
+            
+
+            
+  
+            
+                
+ 
+
+          
+            
+        
+     
+  
+    </main>  
+
+    
+    <p class="kozepre"> Készítette: <a href="mailto:borsoslajos66@gmail.com"><img class="emailkep" src="email.jpg" alt="email"></a> &copy;  <span id="evszam"></span></p>
+<script>
+        var d=new Date();
+            var n=d.getFullYear();
+            document.getElementById("evszam").innerHTML=n;
+        </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>  
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+SELECT DISTINCT partnerek.telepules FROM partnerek ORDER BY partnerek.telepules
+
+SELECT COUNT(sorsz) AS legtobb 
+FROM partnerek INNER JOIN kiszallitasok ON kiszallitasok.partnerid=partnerek.id 
+WHERE partnerek.telepules="Vác"
+
+SELECT MAX(kiszallitasok.karton) AS legtobb FROM kiszallitasok WHERE kiszallitasok.datum BETWEEN '2016.05.01' AND '2016.05.31'
+
+SELECT partnerek.telepules FROM partnerek GROUP BY partnerek.telepules HAVING COUNT(partnerek.id>1)
+
+SELECT gyumolcslevek.gynev as ital,SUM(kiszallitasok.karton)*6 AS doboz FROM gyumolcslevek INNER JOIN kiszallitasok ON kiszallitasok.gyumleid=gyumolcslevek.id GROUP BY gyumolcslevek.gynev ORDER BY doboz DESC LIMIT 3

@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+    color: white;    
+}
+.menupontok{
+    font-weight: bold;
+    background-color: yellow;
+    color: blue;
+    border: 1px solid blue;
+    border-radius: 5px;
+    margin: 5px;
+}
+.menupontok:hover{   
+    background-color: blue;
+    color: yellow;    
+}
+#kutyakep{    
+    width: 400px;
+    height: 350px;
+}
+#kepgaleria{    
+    margin: 0 auto;
+}
+.gomb{
+    width: 50px;
+    height: 150px;
+    background-color: blue;
+    color: yellow;
+}
+.gomb:hover{
+    background-color: yellow;
+    color: blue;
+}

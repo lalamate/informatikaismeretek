@@ -1,0 +1,39 @@
+var rotate_delay = 2000; 
+akt = 1;
+function elozo(){
+akt=akt-1;
+if (akt<1) akt=33;
+document.kepek.src="kepgaleria/kep"+akt+".jpg";
+}
+function utolso(){
+akt=33;
+document.kepek.src="kepgaleria/kep"+akt+".jpg";
+}
+function kovetkezo(){
+akt=akt+1;
+if (akt>33) akt=1;
+document.kepek.src="kepgaleria/kep"+akt+".jpg";
+}
+function elso(){
+akt=1;
+document.kepek.src="kepgaleria/kep"+akt+".jpg";
+}
+function vetit() {
+if(document.playbutton.value == "Start")
+{
+   document.playbutton.value = "Stop";
+    rotate();
+} 
+    else{
+      document.playbutton.value = "Start";  
+    }
+
+}
+function rotate() {
+if (document.playbutton.value == "Stop") {
+akt=akt+1;
+if (akt>33) akt=1;
+document.kepek.src="kepgaleria/kep"+akt+".jpg";
+window.setTimeout("rotate()", rotate_delay);
+   }
+}

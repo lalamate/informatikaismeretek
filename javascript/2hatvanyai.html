@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<title>2 hatványai</title>
+    <meta charset="utf-8">
+    <style>
+        #tablazat{
+            width: 200px;
+            margin: 0 auto 0 auto;
+        }  
+        .cimsor{
+            background-color: #444;
+            color:#FFF;
+            text-align: center;
+        }
+        tr{
+             background-color: #DDD;
+            text-align:right;  
+        }
+        tr:hover {background-color: red;}
+        tr:nth-child(even) {background-color: blue;
+        color: white;}
+        
+    </style>
+</head>
+<body>
+  <script>
+    document.write("<table id='tablazat'>");
+      document.write("<tr class='cimsor'><th>hatvány</th><th>érték</th></tr>");
+      for(i=0;i<=16;i++){
+          if(i==0) ertek=1; else ertek=ertek*2;
+          document.write("<tr><td>2<sup>" +i+ "</sup></td><td>" +ertek+ "</td></tr>");
+      }
+      document.write("</table>");
+    </script>
+</body>
+</html>

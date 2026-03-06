@@ -1,0 +1,80 @@
+<HTML>
+<head>
+<script language=javascript>
+<!--
+var sorszam = 1;
+   
+
+    function frissitbal(){
+     sorszam=sorszam-1;
+	 if (sorszam<1)
+     {sorszam=9;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    dstring=sorszam+" / 9 kép";
+	 document.kepszam.mutat.value=dstring;
+    }
+ function frissitjobb(){
+     sorszam=sorszam+1;
+	 if (sorszam>9)
+     {sorszam=1;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    dstring=sorszam+" / 9 kép";
+	 document.kepszam.mutat.value=dstring;
+    }
+  function frissitelso(){
+     sorszam=1;
+	 document.kep.src=sorszam+0+".jpg";
+    dstring=sorszam+" / 9 kép";
+	 document.kepszam.mutat.value=dstring;
+    } 
+ function frissitutolso(){
+     sorszam=9;
+	 document.kep.src=sorszam+0+".jpg";
+	 dstring=sorszam+" / 9 kép";
+	 document.kepszam.mutat.value=dstring;
+    }
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('elso2.jpg','elo2.jpg','kov2.jpg','ut2.jpg')">
+  <p align=center>
+    <b>
+      <font face="Arial" size=3 color="#0000FF">Képgaléria Készítette: Borsos Lajos</font>    </b>  </p>
+  <p align="center"><a href="http://lalamate.uw.hu/" title="http://lalamate.uw.hu/" target="_blank">vissza a honlapomra</a></p>
+  <p align=center><a href="javascript:frissitelso();" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','elso2.jpg',1)"><img src="elso.jpg" name="Image6" width="62" height="62" border="0"></a><a href="javascript:frissitelso();"></a><a href="javascript:frissitbal();" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','elo2.jpg',1)"><img src="elo.jpg" name="Image5" width="62" height="61" border="0"></a><a href="javascript:frissitjobb();" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image7','','kov2.jpg',1)"><img src="kov.jpg" name="Image7" width="62" height="61" border="0"></a><a href="javascript:frissitutolso();" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','ut2.jpg',1)"><img src="ut.jpg" name="Image8" width="62" height="61" border="0"></a><br>
+   
+    <br>
+    <img src="1.jpg" width=50% name=kep><BR>
+<FORM NAME=kepszam>
+	
+	<CENTER><INPUT TYPE=text NAME=mutat value="1/9 kép" SIZE=12 ><BR>
+</CENTER></FORM>
+  </p>
+</body>
+</HTML>

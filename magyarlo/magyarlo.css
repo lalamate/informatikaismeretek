@@ -1,0 +1,89 @@
+#fejlec {
+    height: 100vh;
+    min-height: 500px;
+    background-image: url('magyar_lofajtak_main.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+.motto {
+    font-size: 2em;
+    text-align: center;
+}
+nav {
+    font-weight: 500;
+}
+a:link,
+a:visited {
+    color: rgb(236, 236, 236);
+    ;
+}
+
+a:hover,
+a:active {
+    color: white;
+    text-decoration: none;
+}
+.felkover{
+    font-weight: bold;
+}
+table{
+    border: 2px solid #a52a2a;
+}
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+.hasab {
+  max-width: 450px;
+    width: auto;
+}
+
+
+.footer {
+ max-width: 1000px;
+      width: auto;
+margin: 0 auto;
+    display: inline-block;
+}
+.bal{
+    float: left;
+}
+.jobb{
+    float: right;
+}
+body{
+    max-width: 1000px;
+    width: auto;
+    margin: 0 auto;
+    background-color: darkgoldenrod;
+}
+h1{
+    border-bottom: 2px solid #a52a2a;
+}
+
+h2{
+    width: 96%;
+    background-color: #cd853f;
+    font-style: italic;
+     padding: 3px;
+}
+p{
+    text-align: justify;
+}
+.kep{
+    border: 2px solid #a52a2a;
+    width: 100px;
+    float: left;
+    margin-right: 6px;
+}
+.kozepre{
+    text-align: center;
+}
+
+.lablec{
+    background-color:#a52a2a ;
+    color:white ;
+}
+

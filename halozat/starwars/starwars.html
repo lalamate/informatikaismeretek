@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>Star Wars Projekt feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+            background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+       td{
+           border: 1px solid yellow;
+            padding: 5px;
+       }
+       table{
+           border-collapse: collapse;
+           margin: 0 auto;
+       }
+       th{
+           border: 1px solid white;
+           background-color: yellow;
+           color: blue;
+       }
+       tr:hover {background-color:red;}
+       
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+       .kepek{
+           width: 40%;
+       }
+    </style>  
+ <script>
+    function kering() 
+    {
+      szelesseg = window.innerWidth                                 //  aktuális ablakszélessége
+      magassag  = window.innerHeight                                //  aktuális ablakmagasság
+     
+
+      document.body.style.backgroundPosition = bgX + 'px ' + bgY + 'px'
+
+      bgX=bgX+.25                                                   // háttér mozgatása jobbra
+      bgY=bgY-.125                                                  // háttér mozgatása felfele
+
+      setTimeout('kering()',15);                                    // a keringés sebessége itt állítható
+
+    }
+
+  </script>   
+   
+</head>
+    <body id='lap'  onLoad=' a=b=0; bgX=bgY=0; kering(); '>
+      
+             
+     <h1>Star Wars Projekt feladat</h1>
+        <p><a href="starwars_forras.pkt">Forrás letöltése</a></p>
+        <p><a href="starwars_kesz.pkt">Megoldás letöltése</a></p>
+         <h1>Topológia</h1>
+ <img src="topologia.png" alt="topológia" title="Topológia">
+ <p>A topológia egy része a felhőben található</p>
+         <img src="topologia2.png" alt="topológia" title="Topológia">
+    <h1>Feladatok</h1>
+        <p>A hálózatot át kell alakítani. Lazado1, Lazado2 Router rendelkezzen a megfelelő interfészekkel. 
+A vezeték nélküli kapcsolódásra egy Linksys WRT300N routert használunk, de csak Access Pointként (WirelessLazadoAP1). 
+            Lazado2 hálózatán ki kell alakítani egy új hálózatot is, amely vezeték nélküli elérést biztosít, és ide kerül egy webszerver is, vezetékes interfészen csatlakozva a Linksys routerhez(WirelessLazado2) </p>
+<h1>Instrukciók: </h1>
+<p>1. Az eszközök címzésére a 192.168.1.0 hálózat alhálózatait használjuk az alábbiak szerint.</p> 
+
+        <p>Első blokk: 192.168.1.0/26 LazadoSwitch1 teljes hálózata számára. (LazadoPC11, LazadoPC12)</p>
+        <p>Második blokk: 192.168.1.64/26 a LazadoSwitch2 hálózata (LazadoLaptop1, LazadoPC21, LazadoPC22).</p> 
+        <p>Harmadik blokk: 192.168.1.128/26 a LazadoSwitch3 számára (LazadoPC31). </p>
+        <p>Negyedik blokk: 192.168.1.192/27 a LazadoLaptop2  és a LazadoServer új hálózatának, a Linksys routernek a bekötésére.</p> 
+        <p>Ötödik blokk: 192.168.1.224/30 a WirelessLazado2 és a Lazado2 Router összekötésére. </p>
+        <p>Hatodik blokk: 192.168.1.224/30 a Lazado1 Router és a Lazado2 Router összekötésére. </p>
+        <h1>Címzési táblázat </h1>
+         <table>
+            <thead>
+        <tr><th>Hálózat</th><th>Hálózati cím</th><th>Maszk</th><th>címtartomány</th></tr></thead>
+        <tr><td>LazadoPC11, LazadoPC12</td><td>192.168.1.0/26</td><td>255.255.255.192</td><td>192.168.1.1-192.168.1.62</td></tr>
+        <tr><td>LazadoPC21, LazadoPC22, LazadoLaptop1</td><td>192.168.1.64/26</td><td>255.255.255.192</td><td>192.168.1.65-192.168.1.126</td></tr>
+        <tr><td>LazadoPC31</td><td>192.168.1.128/26</td><td>255.255.255.192</td><td>192.168.1.129-192.168.1.190</td></tr>
+        <tr><td>LazadoLaptop2, LazadoServer</td><td>192.168.1.192/27</td><td>255.255.255.224</td><td>192.168.1.193-192.168.1.222</td></tr>
+        <tr><td>Lazado2-WirelessLazado2</td><td>192.168.1.224/30</td><td>255.255.255.252</td><td>192.168.1.225-192.168.1.226</td></tr>
+        <tr><td>Lazado1-Lazado2</td><td>192.168.1.228/30</td><td>255.255.255.252</td><td>192.168.1.229-192.168.1.230</td></tr>
+       
+       
+        </table>
+        
+        <p>2. A címek megadásánál mindig a tartomány első címe legyen az átjáróé, a második a kapcsolóké! </p>
+         <img class="kepek" src="lazado11.png" alt="Lazado1 Router" title="Lazado1 Router">
+         <img class="kepek" src="lazado12.png" alt="Lazado1 Router" title="Lazado1 Router">
+         <img class="kepek" src="lazado13.png" alt="Lazado1 Router" title="Lazado1 Router">
+         <img class="kepek" src="lazado14.png" alt="Lazado1 Router" title="Lazado1 Router">
+         <img class="kepek" src="lazado21.png" alt="Lazado2 Router" title="Lazado2 Router">
+         <img class="kepek" src="lazado22.png" alt="Lazado2 Router" title="Lazado2 Router">
+         <img class="kepek" src="lazado23.png" alt="Lazado2 Router" title="Lazado2 Router">
+         <img class="kepek" src="wirelles21.png" alt="WirelessLazado2 Router" title="WirelessLazado2 Router">
+        <p>3. A routerek hostneve legyen az ábrán látható névvel egyező! </p>
+        <img class="kepek" src="lazado15.png" alt="Lazado1 Router" title="Lazado1 Router">
+         <img class="kepek" src="lazado24.png" alt="Lazado2 Router" title="Lazado2 Router">
+        
+        <p>4. Minden gép DHCP-vel kapja a címeket a routertől a következő beállításokkal:</p> 
+
+        <p>Pool neve: lazado1, lazado2 stb…. </p>
+        <p>Az router és a kapcsolók címe nem osztható ki. </p>
+        <p>DNS szerver: 172.20.0.254</p><br>
+        <p class="bekezdes">ip dhcp excluded-address 192.168.1.1 192.168.1.2</p>
+        <p class="bekezdes">ip dhcp excluded-address 192.168.1.65 192.168.1.66</p>
+<br>
+        <p class="bekezdes">ip dhcp pool lazado1</p>
+        <p class="bekezdes">network 192.168.1.0 255.255.255.192</p>
+        <p class="bekezdes">default-router 192.168.1.1</p>
+        <p class="bekezdes">dns-server 172.20.0.254</p>
+        <p class="bekezdes">exit</p><br>
+        <p class="bekezdes">ip dhcp pool lazado2</p>
+        <p class="bekezdes">network 192.168.1.64 255.255.255.192</p>
+        <p class="bekezdes">default-router 192.168.1.65</p>
+        <p class="bekezdes">dns-server 172.20.0.254</p>
+        <br>
+        <p>5. A vezeték nélküli kapcsolat beállításai a következők legyenek:</p> 
+
+        <p>SSID: LazadoWifi1 és LazadoWifi2</p>
+<p>Védelem: a legerősebb személyi változat 
+Key: LazadoWifi123
+            A WirelessLazadoAP1 legyen menedzselhető az adott tartomány utolsó címével.</p>
+        <img class="kepek" src="wirelles11.png" alt="WirelessLazado1 Router" title="WirelessLazado1 Router">
+        <img class="kepek" src="wirelles12.png" alt="WirelessLazado1 Router" title="WirelessLazado1 Router">
+        <img class="kepek" src="wirelles13.png" alt="WirelessLazado1 Router" title="WirelessLazado1 Router">
+        <img class="kepek" src="wirelles22.png" alt="WirelessLazado2 Router" title="WirelessLazado2 Router">
+        <img class="kepek" src="wirelles23.png" alt="WirelessLazado2 Router" title="WirelessLazado2 Router">
+        <p>6. A Lazado1  és a Lazado2 kapcsolatnál az első címet a Lazado1, a tartomány utolsó címét a Lazado2 router kapja. Az órajelet értéke 128000 legyen! </p>
+        <p>7. Állítsuk be a vezeték nélküli kapcsolatot és csatlakoztassuk a laptopokat vezeték nélküli hálózatokhoz </p>
+ <img class="kepek" src="laptop1.png" alt="LazadoLaptop1" title="LazadoLaptop1">
+ <img class="kepek" src="laptop2.png" alt="LazadoLaptop2" title="LazadoLaptop2">
+        <p>8. Csatlakoztassuk a LazadoServert a Linksys router 1-es belső portjához. Tegyük lehetővé, hogy érjék el a távoli helyekről is, de csak a megfelelő protokollal, a 192.168.1.224 címen, A szerver címe a tartomány utolsó címe legyen.</p>
+         <img class="kepek" src="lazadoszerver.png" alt="LazadoServer" title="LazadoServer">
+         <img class="kepek" src="dmz1.png" alt="DMZ beállítás" title="DMZ beállítás">
+         <img class="kepek" src="dmz2.png" alt="DMZ beállítás" title="DMZ beállítás">
+        
+        <p>9. Belső forgalomirányításra a RIP irányítóprotokollt használjuk. Állítsunk be mindkét routeren alapértelmezett útvonalat az birodalom.hu felé next hop használatával!</p><br>
+        <p class="bekezdes">hostname Lazado1</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 192.168.1.0</p>
+        <p class="bekezdes">default-information originate</p>
+        <p class="bekezdes">no auto-summary</p>
+
+        <p class="bekezdes" title="alapértelmezett útvonal">ip route 0.0.0.0 0.0.0.0 209.165.200.1</p> 
+        <p class="bekezdes" title="statikus útvonal">ip route 192.168.1.192 255.255.255.224 192.168.1.230</p> 
+        <br>
+        <p class="bekezdes">hostname Lazado2</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 192.168.1.0</p>
+        <p class="bekezdes">no auto-summary</p>
+        <br>
+        <p>10. Állítsuk be a jelszavakat a routereken és a kapcsolókon a következőképpen: </p>
+
+        <p>vonali jelszavak: lazado123</p>
+        <p>privilegizált szinthez titkosított jelszó: lazadoena123</p>
+        <br>
+        <p class="bekezdes">enable secret lazadoena123</p>
+        <p class="bekezdes">line con 0</p>
+        <p class="bekezdes">password lazado123</p>
+        <p class="bekezdes">login</p>
+        <p class="bekezdes">exit</p>
+<br>
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password lazado123</p>
+        <p class="bekezdes">login</p>
+        <br>
+        <p>11. Hálózatunk tesztjeként minden állomásról el kell érjük a birodalom.hu weboldalt. </p>
+        <img class="kepek" src="teszt1.png" alt="birodalom.hu weboldal tesztelése" title="birodalom.hu weboldal tesztelése">
+        <img class="kepek" src="teszt2.png" alt="birodalom.hu weboldal tesztelése" title="birodalom.hu weboldal tesztelése">
+
+        <p>Jó munkát kívánok! Az erő legyen veletek!</p>
+
+         
+    </body>
+</html>

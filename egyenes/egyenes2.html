@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egyenes ábrázolása</title>
+    <link rel="stylesheet" href="stilus2.css">
+    <script src="main.js"></script>
+</head>
+<body onload="rajzol();">
+<div id="keret">
+    <form id="urlap">
+        <h1>Egyenesek metszéspontja</h1>
+        <div class="zold">
+            <label for="meredekseg">y=m </label><input type="number" id="meredekseg" value="1" oninput="rajzol()">
+            <label for="metszespont">*x+b </label><input type="number" id="metszespont" value="0" oninput="rajzol()">
+        </div>
+        <br>
+        <div class="cian">
+            <label for="meredekseg2">y=m </label><input type="number" id="meredekseg2" value="-1" oninput="rajzol()">
+            <label for="metszespont2">*x+b </label><input type="number" id="metszespont2" value="0" oninput="rajzol()">
+        </div>
+        <br>
+        <span id="uzenet">Metszéspont</span>
+    </form>
+    <canvas id="rajzvaszon" width="500" height="500">
+    </canvas>
+</div>
+
+        
+</body>
+</html>

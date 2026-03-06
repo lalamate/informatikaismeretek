@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+<title>Időjárás</title>
+<link rel="stylesheet" href="ido.css">
+<script src="ido.js"></script>
+</head>
+<body>
+<div id="keret">
+    <h1 id="cim">2017. időjárása</h1>
+
+    <p>A Földön a 2017-es évet hőmérsékleti szempontból jelenleg a három legmelegebb év között tartjuk számon. A globálisan rekord meleg 2016 után, az elmúlt év 2015-tel megegyező értékkel került a 3. helyre. A 2017-es év hazánk területén is összességében az átlagosnál melegebb volt.
+    </p>
+    <p>Az évi középhőmérséklet szinte teljesen megegyezett 2016. évivel, azonban elmaradt az eddigi legmelegebb 2014-es évtől, melyet az 1. ábra szemléltet. Homogenizált, interpolált adatok alapján 2017-ben az országos középhőmérséklet mintegy 0,8 °C-kal haladta meg az 1981-2010-es sokévi átlagot és 11,14 °C-os középhőmérsékleti értékkel 1901 óta a tizenegyedik legmelegebbnek bizonyult. Az országos évi középhőmérséklet adatokhoz illesztett lineáris trend (1. ábra) egyértelmű emelkedést mutat. Az országos évi középhőmérséklet változása az elmúlt 117 évben +1,15 °C-nak, az elmúlt 30 évre vonatkozóan pedig +1,22 °C-nak adódik.
+    </p>
+    <hr>
+    <h2>Hőmérséklet</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="graikon1.gif" alt="Az országos havi középhőmérséklet eltérése a sokévi (1981-2010-es) átlagtól 2017-ben" title="Forrás: www.met.hu">
+
+            </td>
+        </tr>
+        <tr>
+            <td class="szurke">
+                Az országos havi középhőmérséklet eltérése a sokévi (1981-2010-es) átlagtól 2017-ben
+            </td>
+        </tr>
+    </table>
+    
+    <ul>
+        <li>Januári középhőmérséklet (-4,8 °C) jelentősen elmaradt az 1981-2010-es sokévi átlagtól</li>
+        <li>Ezt követően április és szeptember kivételével mindegyik hónap melegebb volt a megszokottnál.</li>
+        <li>Márciusban a havi átlag 3,6 °C kal magasabbnak adódott a normálnál.</li>
+        <li>Június +2,5 °C</li>
+        <li>Augusztus +2,2 °C</li>
+        <li>December +2,2 °C</li>
+        <li>2017-hez köthető az 5. legmelegebb nyár</li>
+        <li>Valamint a 12. legmelegebb tavasz</li>
+    </ul>
+   
+    
+    <hr>
+    <h2>Csapadék</h2>
+    <table>
+        <tr>
+            <td>
+                <img src="graikon2.gif" alt="Havi csapadékösszegek 2017-ben és az 1981-2010-es átlagértékek (mm)" title="Forrás: www.met.hu">
+
+            </td>
+        </tr>
+        <tr>
+            <td class="szurke">
+                Havi csapadékösszegek 2017-ben és az 1981-2010-es átlagértékek (mm)
+            </td>
+        </tr>
+    </table>
+    <dl>
+        <dt>
+            Március
+        </dt>
+        <dd>
+            2017 márciusa a szokásosnál szárazabb volt, az országos átlag 22,2 mm, ami az 1981-2010-es sokévi átlag csupán 64 %-a. A csapadék leginkább a középső országrészre koncentrálódott, 40-50 mm feletti értékeket eredményezve. Gerecse-tetőn regisztráltuk a legnagyobb havi összeget, 64 mm-rel. Az ország északkeleti és nyugati részein jelentkezett a legkisebb csapadékösszeg, az Őrség egyes részein 5 mm alatti értéket mértünk.
+        </dd>
+        <dt>
+            Szeptember
+        </dt>
+        <dd>
+            A hónap meglehetősen csapadékosnak bizonyult, homogenizált adatok szerint az országos havi csapadékösszeg meghaladta a 95 mm-t. A legcsapadékosabb területek a Dunántúl nyugati részén és a Duna-Tisza közén voltak, egyes helyeken a havi összeg elérte a 200 mm-t is. Ugyanakkor a Tiszántúlon és a Maros mentén mindössze 40 mm hullott.
+        </dd>
+    </dl>
+    <a class="szurke" href="#cim"><img id="fel" src="top.png"></a>
+    
+    
+    
+    
+    <a class="szurke" href="https://met.hu/eghajlat/magyarorszag_eghajlata/eghajlati_visszatekinto/elmult_evek_idojarasa/" target="_blank">Forrás: www.met.hu</a>
+    <hr>
+    <h2>Hőingás kiszámítása</h2>
+    <form>
+        <label for="minimumho">A mai legalacsonyabb hőmérésklet:</label>
+        <input type="number" id="minimumho" min="-25" max="50"><br>
+        <label for="maximumho">A mai legmagasabb hőmérésklet:</label>
+        <input type="number" id="maximumho" min="-25" max="50"><br>
+        <input type="button" value="Számolj!" onclick="szamol()"><br>
+        <p class="felkover">A mai napi hőingás <span id="eredmeny"></span> &#8451; volt.</p>
+
+    </form>
+     
+     
+    
+    
+    
+
+
+
+
+</div>
+
+
+</body>
+</html> 

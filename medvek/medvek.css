@@ -1,0 +1,45 @@
+body{
+    background-image: url(nyomok.jpg);
+    color: yellow;
+    width: 80%;
+    margin: 0 auto;
+}
+.tablazat{
+    background-color: #663300;
+    color: white;
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border-spacing: 5px;  
+}
+.tablazat td{
+    border: 3px solid white;
+    padding: 5px;
+}
+h1{
+    text-align: center;
+}
+.elso{
+     background-color:yellow;
+    color:  #663300;
+    text-align: center;
+}
+.kepek{
+    text-align: center;
+}
+.szoveg{
+    text-align: left;
+    vertical-align: top;
+}
+.kistabla{
+    background-color: yellow;
+    color: #663300;
+    width: 300px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border-spacing: 5px;
+}
+.kistabla td{
+    border: 1px solid white;
+    padding: 5px;
+}

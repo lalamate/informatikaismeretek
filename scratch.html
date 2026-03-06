@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+	<title>scratch programok</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+    <style>
+        .banner{
+   
+    height: 100px;
+
+}
+        nav{
+    background-color:  blue;   
+    position: fixed;
+    z-index: 5;
+}
+
+nav a{
+    color: white;   
+}
+
+nav a:hover{
+    color: white;
+    text-decoration: none;
+}
+        .kistabla{
+            
+            margin: 0 auto 0 auto;
+        }
+        .kistabla td{
+            height: 86px;
+            background-color: rgba(0,0,0, .1);
+        }
+        .orakepek{
+            height:50px;
+            width:29;
+          opacity: 0.4;
+        }
+        .nagytablazat{
+            width:auto;
+            border: 1px solid red;
+            border-radius: 8px;
+            box-shadow: 4px 4px 4px white;
+            margin: 0 auto 0 auto;
+            
+        }
+        tr,td{
+            padding: 20px;
+        }
+        body{
+            background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+           color: white;
+            
+        }
+        .kozepre{
+            text-align: center;
+        }
+        .card{
+            background-color: rgba(255,255,255, .3);
+        }
+        .card:hover {
+    box-shadow: 0px 0px 5px #1f5b25;
+}
+        a{
+            background-color: rgba(255,255,255, .3);
+            color: black;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 5px;
+           
+        }
+        a:hover{
+             background-color: rgba(255,0,0, .3);
+            color: white;
+            text-decoration: none;
+        }
+        p{
+             text-align: center;
+        }
+        
+        
+        
+        #fejlec img{
+            max-width: 400px;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        * {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+
+
+
+    </style>
+   <script>
+     function getTime() {
+c1 = new Image(); c1.src = "1c.gif";
+c2 = new Image(); c2.src = "2c.gif";
+c3 = new Image(); c3.src = "3c.gif";
+c4 = new Image(); c4.src = "4c.gif";
+c5 = new Image(); c5.src = "5c.gif";
+c6 = new Image(); c6.src = "6c.gif";
+c7 = new Image(); c7.src = "7c.gif";
+c8 = new Image(); c8.src = "8c.gif";
+c9 = new Image(); c9.src = "9c.gif";
+c0 = new Image(); c0.src = "0c.gif";
+Cc = new Image(); Cc.src = "Cc.gif";
+now = new Date();
+
+later = new Date("jun 15 2023 12:30:00");
+kulonbseg=later - now;
+if (kulonbseg>0) {
+days = (later - now) / 1000 / 60 / 60 / 24;
+daysRound = Math.floor(days);
+hours = (later - now) / 1000 / 60 / 60 - (24 * daysRound);
+hoursRound = Math.floor(hours);
+minutes = (later - now) / 1000 /60 - (24 * 60 * daysRound) - (60 * hoursRound);
+minutesRound = Math.floor(minutes);
+seconds = (later - now) / 1000 - (24 * 60 * 60 * daysRound) - (60 * 60 * hoursRound) - (60 * minutesRound);
+secondsRound = Math.round(seconds);
+
+if (secondsRound <= 9) {
+document.images.g.src = c0.src;
+document.images.h.src = eval("c"+secondsRound+".src");
+}
+else {
+document.images.g.src = eval("c"+Math.floor(secondsRound/10)+".src");
+document.images.h.src = eval("c"+(secondsRound%10)+".src");
+}
+if (minutesRound <= 9) {
+document.images.d.src = c0.src;
+document.images.e.src = eval("c"+minutesRound+".src");
+}
+else {
+document.images.d.src = eval("c"+Math.floor(minutesRound/10)+".src");
+document.images.e.src = eval("c"+(minutesRound%10)+".src");
+}
+if (hoursRound <= 9) {
+document.images.y.src = c0.src;
+document.images.z.src = eval("c"+hoursRound+".src");
+}
+else {
+document.images.y.src = eval("c"+Math.floor(hoursRound/10)+".src");
+document.images.z.src = eval("c"+(hoursRound%10)+".src");
+}
+
+
+if (daysRound <= 9) {
+document.images.nap1.src = c0.src;
+document.images.nap2.src = c0.src;
+document.images.nap3.src = eval("c"+daysRound+".src");
+}
+else { if (daysRound <= 99) {document.images.nap1.src = c0.src;
+document.images.nap2.src = eval("c"+Math.floor(daysRound/10)+".src");
+document.images.nap3.src = eval("c"+(daysRound%10)+".src");}
+else {
+document.images.nap1.src = eval("c"+Math.floor(daysRound/100)+".src");
+kul=daysRound%100;
+
+document.images.nap2.src = eval("c"+Math.floor(kul/10)+".src");
+document.images.nap3.src = eval("c"+(kul%10)+".src");
+}}
+
+
+newtime = window.setTimeout("getTime();", 1000);
+
+} else {
+document.images.y.src = c0.src;
+document.images.z.src = c0.src;
+document.images.d.src = c0.src;
+document.images.e.src = c0.src;
+document.images.g.src = c0.src;
+document.images.h.src = c0.src;
+
+}
+}
+       function kering() 
+    {
+      szelesseg = window.innerWidth                                 //  aktuális ablakszélessége
+      magassag  = window.innerHeight                                //  aktuális ablakmagasság
+     
+
+      document.body.style.backgroundPosition = bgX + 'px ' + bgY + 'px'
+
+      bgX=bgX+.25                                                   // háttér mozgatása jobbra
+      bgY=bgY-.125                                                  // háttér mozgatása felfele
+
+      setTimeout('kering()',15);                                    // a keringés sebessége itt állítható
+
+    }
+    </script>
+</head>
+<body id='lap'  onLoad=' a=b=0; bgX=bgY=0; kering();getTime(); '>
+           <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+       
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+             <a class="nav-link" href="javascript/lalamate/index.html" target="_blank" title="Javascript képgaléria készítés">Javascript</a>
+             <a class="nav-link" href="scratch.html" target="_blank" title="Scratch programok készítése">Scratch</a>
+            <a class="nav-link" href="kepgaleria_bessenyei/galeria.html" target="_blank" title="Bessenyei György Szakgimnázium képgaléria">Bessenyei képek</a>
+             <a class="nav-link" href="weblapfeladatok.html">Weblapfeladatok</a>
+               <a class="nav-link" href="adatbazis.html">Adatbáziskezelés</a>
+              <a class="nav-link" href="programozas.html">Programozás</a>
+               <a class="nav-link" href="halozat.html">Hálózat</a>
+               <a class="nav-link" href="irodaiinformatikus.html"  title="Irodai Informatikus mellékszakképesítés vizsgafeladatok">Irodai inf</a>
+               <a class="nav-link" href="https://drive.google.com/drive/folders/11PFIVXZGy_91BMoePV0JChAG9ZYkKiOs?usp=sharing"  title="Virtuális gépszerelés">Virtuális gépszerelés</a>
+          </div>
+         
+        </div>
+      </nav>
+    
+  <div class="banner"></div> 
+    
+        <main class="container">
+        <div class="row">
+            <div class="col-12">
+                <div id="fejlec"> 
+                   <h1>Programozás órán készített munkák, scratch programok</h1>
+        
+            
+            
+      
+                </div>
+                <h1>A 2022-23-as tanév végéig hátralevő idő (nap:óra:perc:másodperc)</h1>
+
+<table class="kistabla"><tr><td>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap1>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap2>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap3>
+<img class="orakepek" src="cc.gif" alt="kép" id=nap>
+<img class="orakepek" src="0c.gif" alt="kép" id=y>
+<img class="orakepek" src="0c.gif" alt="kép" id=z>
+<img class="orakepek" src="cc.gif" alt="kép" id=cz>
+<img class="orakepek" src="0c.gif" alt="kép" id=d>
+<img class="orakepek" src="0c.gif" alt="kép" id=e>
+<img class="orakepek" src="cc.gif" alt="kép" id=f>
+<img class="orakepek" src="0c.gif" alt="kép" id=g>
+<img class="orakepek" src="0c.gif" alt="kép" id=h>
+</td>
+</tr></table>
+                 <h1>A Scratch egy ingyenes programozási környezet, amellyel játékokat, animációkat vagy meséket is készíthetsz.</h1>
+            </div>
+        </div>
+
+            
+ 
+        <div class="row row-cols-1 row-cols-md-3">
+             
+            <div class="col mb-4">
+                    <div class="card">
+   <a href="scratch/kigyo.sb2">Egyszerű Snake játék<br>
+          <img class="img-fluid" src="scratch/kigyo.png" alt="Snake játék" title="Snake játék"></a>
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                       
+              <a href="scratch/urjatek.sb2">Támadás az űrből<br>
+          <img class="img-fluid" src="scratch/urjatek.png" alt="Támadás az űrből" title="Támadás az űrből"></a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                       <a href="scratch/macska-eger.sb2">Egyszerű macska egér játék<br>
+          <img class="img-fluid" src="scratch/macska.png" alt="Egyszerű macska egér játék" title="Egyszerű macska egér játék"></a>
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                 <p><a href="scratch/lotto.sb">lottó program letöltése</a></p>
+      <p><a href="scratch/lotto.jpg" target="_blank"><img class="img-fluid" src="scratch/lottok.jpg" alt="Lottó program" title="Lottó program"></a></p>
+      <p>A program bekéri a húzott számokat és a tippeket, majd
+megszámolja hány találatunk volt.<br>
+      </p>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                          <p><a href="scratch/szamologep.sb">számológép program letöltése</a></p>
+      <p><a href="scratch/szamologep.jpg" target="_blank"><img class="img-fluid" src="scratch/szamologepk.jpg" alt="Számológép program" title="Számológép program"></a></p>
+      <p>Egyszerű számológép program.<br>
+      </p>
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <p><a href="scratch/autoverseny02.sb">autóverseny program letöltése</a></p>
+      <p>Versenyzés 2 kocsival</p>
+      <p><a href="scratch/autoverseny02.jpg" target="_blank"><img class="img-fluid" src="scratch/autoverseny02k.jpg" alt="Autóverseny program" title="Autóverseny program"></a></p>
+      <p>Ebben a programban egymás ellen játszhatunk. 3 körös a verseny
+ezután eredményhirdetés következik.<br>
+      </p>
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                              <p><a href="scratch/lotto2.sb">módosított lottó program letöltése</a></p>
+      <p><a href="scratch/lotto2.jpg" target="_blank"><img class="img-fluid" src="scratch/lotto2k.jpg" alt="Lottó program" title="Lottó program"></a></p>
+      <p>A program bekéri a tippeket, majd megszámolja hány találatunk
+volt. A húzott számokat véletlen számokkal tölti fel.<br>
+      <a href="scratch/lotto3.sb">továbbfejlesztett lottó program letöltése</a></p>
+      <p>A program 5 különböző számot kér be, ha egy korábban már
+megadott számot próbálunk megadni újra bekéri azt.<br>
+      </p>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                          <p><a href="scratch/kepgaleria/kepgaleria.html" target="_blank">Fényképvetítő program, slideshow készítése</a></p>
+      <p><a href="scratch/kepgaleria/kepgaleria.sb">képgaléria program letöltése</a></p>
+      <p><a href="scratch/kepgaleria.png" target="_blank"><img class="img-fluid" src="scratch/kepgaleriak.png" alt="Képgaléria készítése" title="Képgaléria készítése"></a></p>
+      <p>Ebben a programban a háttérképeket változtatjuk a megfelelő
+gombokra való kattintással. Az előző, a következő, az első és az utolsó
+képre lehet váltani. Mutatja az aktuális képszámot is.<br>
+      </p>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <p><a href="scratch/autoverseny022.sb">autóverseny2 program letöltése</a></p>
+      <p>Versenyzés a számítógép ellen</p>
+      <p><a href="scratch/autoverseny022.jpg" target="_blank"><img class="img-fluid" src="scratch/autoverseny022k.jpg" alt="Autóverseny a számítógép ellen" title="Autóverseny a számítógép ellen"></a></p>
+      <p>Ebben a játékban a kék autó az "ideális íven" magától halad
+végig.<br>
+      </p>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                     <p><a href="scratch/jatek/csirke.html" target="_blank">Csirke lövészet játék készítése</a></p>
+      <p><a href="scratch/jatek/csirke.sb">Csirkelövészet program letöltése</a></p>
+      <p><a href="scratch/csirke.png" target="_blank"><img class="img-fluid" src="scratch/csirkek.png" alt="Csirkelövészet program" title="Csirkelövészet program"></a></p>
+      <p>A jól ismert játék leegyszerűsített változata. <br>
+      </p>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <p><a href="scratch/tenisz/teniszjatek.html" target="_blank">Teniszjáték készítése</a></p>
+      <p><a href="scratch/tenisz/tenisz.sb">Tenisz program letöltése</a></p>
+      <p><a href="scratch/tenisz/teniszszg.sb">Tenisz program a számítógép
+ellen letöltése</a></p>
+      <p><a href="scratch/tenisz/1.png" target="_blank"><img class="img-fluid" src="scratch/tenisz/1k.png" alt="Tenisz program" title="Tenisz program"></a></p>
+                       
+                    </div>              
+            </div>
+            
+  
+            <div class="col mb-4">
+                    <div class="card">
+                        
+                    </div>              
+            </div>
+                
+              
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        
+                       
+                    </div>              
+            </div>
+                
+  
+          
+            </div>
+        
+     
+  
+    </main>  
+
+    
+    <p class="kozepre"> Készítette: <a href="mailto:borsoslajos66@gmail.com"><img class="emailkep" src="email.jpg" alt="email"></a> &copy;  <span id="evszam"></span></p>
+<script>
+        var d=new Date();
+            var n=d.getFullYear();
+            document.getElementById("evszam").innerHTML=n;
+        </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>  
+
+</body>
+</html>

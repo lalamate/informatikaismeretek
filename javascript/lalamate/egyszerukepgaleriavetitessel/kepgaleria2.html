@@ -1,0 +1,108 @@
+<HTML>
+<head>
+<script language=javascript>
+<!--
+var sorszam = 1;
+     var akt = 1;
+
+    function frissitbal(){
+     sorszam=sorszam-1;
+	 if (sorszam<1)
+     {sorszam=9;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    frissitkepszam();
+    }
+ function frissitjobb(){
+     sorszam=sorszam+1;
+	 if (sorszam>9)
+     {sorszam=1;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    frissitkepszam();
+    }
+  function frissitelso(){
+     sorszam=1;
+	 document.kep.src=sorszam+0+".jpg";
+   frissitkepszam();
+    } 
+ function frissitutolso(){
+     sorszam=9;
+	 document.kep.src=sorszam+0+".jpg";
+	 frissitkepszam();
+    } 
+	function vetites(){
+  if (akt!=0)
+	{
+	sorszam=sorszam+1;
+	 if (sorszam>9)
+     {sorszam=1;
+     }
+	  document.kep.src=sorszam+0+".jpg";
+    frissitkepszam();
+	window.setTimeout("vetites()",2000);
+	}
+    }
+
+function stop(){
+    akt=0;
+    }
+
+
+function frissitkepszam(){
+     
+	 dstring=sorszam+"/ 9 kép";
+	 document.kepszam.mutat.value=dstring;
+    }
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('pause.jpg')">
+  <p align=center>
+    <b>
+      <font face="Arial" size=3 color="#0000FF">Képgaléria Készítette: Borsos Lajos</font>
+    </b>
+  </p>
+  <p align=center>
+  <a href="javascript:frissitelso();";';"><img src="elso.jpg" name=elso border=0 onMouseOver=document.elso.src="elso2.jpg" onMouseOut=document.elso.src="elso.jpg">    </a>
+<a href="javascript:frissitbal();"><img src="elö.jpg" name=kepbal border=0 onMouseOver=document.kepbal.src="elö2.jpg" onMouseOut=document.kepbal.src="elö.jpg">    </a>
+	<a href="javascript:frissitjobb()"><img src="köv.jpg" name=kepjobb border=0 onMouseOver=document.kepjobb.src="köv2.jpg" onMouseOut=document.kepjobb.src="köv.jpg">    </a>
+	 <a href="javascript:frissitutolso();"><img src="ut.jpg" name=utolso width="62" height="61" border=0 onMouseOver=document.utolso.src="ut2.jpg" onMouseOut=document.utolso.src="ut.jpg">    </a><a href="javascript:akt=1;vetites();"><img src="vetit.jpg" name=vetit border=0 onMouseOver=document.vetit.src="vetit2.jpg" alt="Play"title="Play" onMouseOut=document.vetit.src="vetit.jpg"></a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','pause.jpg',1)"></a><a href="javascript:akt=1;vetites();">
+     </a>
+	 <a href="javascript:stop();"><img src="pause.jpg" name=szunet border=0 onMouseOver=document.szunet.src="pause2.jpg" alt="Pause"title="Pause" onMouseOut=document.szunet.src="pause.jpg">    </a>
+<br>
+   
+    <br>
+<img src="1.jpg" width=50% name=kep></p>
+  <form name="kepszam">
+    <div align="center">
+      <input name="mutat" type="text" value="1/9 k&eacute;p" size="12">
+    </div>
+  </form>
+  <p align=center>&nbsp;</p>
+</body>
+</HTML>

@@ -1,0 +1,39 @@
+body{background-image: url(erdo.jpg);
+    color:#002200;}
+h1,h2	{
+		text-align: center;	}
+span	{
+	font-weight: 	bold;	}
+span.alahuzas	{
+	font-weight:normal;
+    text-decoration: underline;}
+#jobbra{
+   float: right;
+  text-align: center;   }
+#jobbra img{
+    width: 120px;}
+.kepek{
+    width: 20%;
+    text-align: center;}
+div#kozep{
+  margin: 0 auto 0 auto;
+   width: 800px;}
+div#kepkozep{
+  text-align: center;}
+table{
+  
+    padding-left: 40px;
+    padding-right: 40px;
+    text-align: center;}
+th,td{
+      border: 1px solid red;
+     border-collapse: collapse;
+}
+.jobbraigazit{
+    padding-left: 40px;
+    padding-right: 0px;
+    margin-right: 0px;}
+.tablakozep{ margin: 0 auto 0 auto;}
+#szovegkozep{    text-align: center;}
+#vonal{    height: 10px;
+    background-color: blue;}

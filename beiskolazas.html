@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+<title>Beiskolázás feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       
+      
+       
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+      <a href="index.html"> vissza a kezdőlapra</a>   
+    
+    <h1>Beiskolázás feladat</h1>
+<p>A középiskolákba történő jelentkezés során az iskolák határozzák meg, hogy a felvételi rangsort mi alapján döntik el. A Jószakma Szakgimnázium a felvételi során az általános iskolából hozott és a központi felvételin szerzett pontok alapján rangsorolja az iskolába jelentkezőket. A központi felvételit magyar nyelv és irodalom, illetve matematika tantárgyakból írják a jelentkezők. Mindkét tárgy esetén legfeljebb 50 pont szerezhető. A felvételiző hozott pontjait az általános iskolai év végi eredményei alapján számolják, ez a pontszám legfeljebb 50 pont lehet. A hozott pontokat duplázzák. A központi felvételin szerzett és a hozott pontok összege adja a felvételiző összesített pontszámát. A következő feladatban ennek az iskolának a következő évi beiskolázási adatait tartalmazó adatbázisával kell dolgoznia.
+Az adatbázis a következő táblákat tartalmazza:
+</p>
+<img src="adatbazis/beiskolazastablak.png" alt="Beiskolázás feladat">
+
+        <p>Az elsődleges kulcsokat PK-val, az idegenkulcsokat FK-val jelöltük.</p>
+        <p>A feladatok megoldására elkészített SQL parancsokat a megoldasok.sql állományba illessze be a feladatok végén zárójelben jelölt sor alá! A javítás során csak ennek az állománynak a tartalmát értékelik.</p>
+<p>Ügyeljen arra, hogy a lekérdezésben pontosan a kívánt mezők a megadott névvel szerepeljenek, és felesleges mezőt ne jelenítsen meg!</p>
+        <p>1. Hozzon létre a lokális SQL szerveren beiskolazas néven adatbázist! Az adatbázis alapértelmezett rendezési sorrendje a magyar szabályok szerinti legyen! Ha az Ön által választott SQL szervernél nem alapértelmezés az UTF-8 kódolás, akkor azt is állítsa be alapértelmezettnek az adatbázis létrehozásánál! (1. feladat:)</p>
+        <p>CREATE DATABASE beiskolazas DEFAULT CHARACTER SET utf8 COLLATE utf8_hungarian_ci;
+</p>
+        <p>2. A tablak.sql és az adatok.sql állományok tartalmazzák a táblákat létrehozó és az adatokat a táblába beszúró SQL parancsokat! Futtassa elsőként a tablak.sql, majd az adatok.sql parancsfájlt a beiskolazas adatbázisban!</p>
+        <a href="adatbazis/beiskolazasforras.zip"> a tablak.sql és az adatok.sql letöltése</a>
+<p>3. Állítsa be a következő ábra szerint és a fenti leírás alapján az idegenkulcsokat a jelentkezesek táblában! (3. feladat:)</p>
+        
+    <p>Az adattáblák közti kapcsolatot az alábbi ábra mutatja:</p>
+<img src="adatbazis/beiskolazaskapcsolatok.png" alt="Beiskolázás feladat kapcsolatok" title="Beiskolázás feladat kapcsolatok">
+<p>4. „Nagy Vince” (okt. azon: 0143302) egészségügyi okok miatt a pótnapon írta meg központi felvételijét, aminek a magyar irodalom és nyelv tantárgy pontszámát hibásan rögzítették. Javítsa a diakok táblában a vonatkozó rekordban a kpmagy mező értékét „43”-ra! Megoldásában figyeljen arra, hogy akár azonos nevű diákok is lehetnek a jelentkezők között! (4. feladat:)</p>
+        <p>UPDATE diakok SET diakok.kpmagy=43 WHERE diakok.oktazon=0143302</p>
+
+    <p>5. Készítsen lekérdezést, amely kilistázza azon felvételizők nevét, akik maximális pontszámú központi felvételit írtak mindkét központi felvételi tárgyból, és a hozott pontjuk az általános iskolából legalább 40 pont! A listát a felvételizők neve szerint ábécé rendben jelenítse meg! (5. feladat:)</p>
+<p>SELECT diakok.nev FROM diakok WHERE diakok.kpmagy=50 AND diakok.kpmat=50 AND diakok.hozott>=40 ORDER BY diakok.nev
+</p>
+   <img src="adatbazis/beiskolazas5.png" alt="Beiskolázás feladat 5" title="Beiskolázás feladat 5">
+    <p>6. Listázza ki ágazatonként, első helyen a Jószakma Szakgimnázium nyelvi előkészítő osztályába jelentkezők számát! A lekérdezésben jelenítse meg a jelentkezők hozott pontjainak terjedelmét is! (Terjedelem alatt a legtöbb és a legkevesebb hozott ponttal jelentkező pontszámkülönbségét értjük.) A számított mező címkéje „jelentkezoszam” és „terjedelem” legyen! A listát rendezze a jelentkezőszám szerint csökkenő sorrendbe! (6. feladat:)</p>
+        <img src="adatbazis/beiskolazas61.png" alt="Beiskolázás feladat 6" title="Beiskolázás feladat 6">
+        
+    <p>SELECT tagozatok.agazat,COUNT(jelentkezesek.diak) AS jelentkezoszam,MAX(diakok.hozott)-MIN(diakok.hozott) AS terjedelem FROM diakok INNER JOIN jelentkezesek ON jelentkezesek.diak=diakok.oktazon INNER JOIN tagozatok ON tagozatok.akod=jelentkezesek.tag WHERE jelentkezesek.hely=1 AND tagozatok.nyek=1 GROUP BY tagozatok.agazat ORDER BY jelentkezoszam DESC
+</p>
+        <img src="adatbazis/beiskolazas6.png" alt="Beiskolázás feladat 6" title="Beiskolázás feladat 6">
+   
+    <p>7. Az iskola szeretné elkészíteni a jelentkezők előzetes rangsorát. Lekérdezéssel listázza ki a felvételizők nevét, a jelentkezésben megjelölt ágazatot, a nyelvi előkészítő jelleget, a jelentkezés sorszámát és a felvételiző összesített pontszámát! A számított mező címkéje „osszpont” legyen! A listát rendezze az agazat mező szerint növekvő sorrendbe, azon belül pedig az osszpont mező szerint csökkenő sorrendbe! Ha a jelentkezők összpontszáma azonos, akkor pedig a hely mező szerint növekvő sorrendben jelenjenek meg a felvételizők adatai! (7. feladat:)</p>
+         <img src="adatbazis/beiskolazas71.png" alt="Beiskolázás feladat 7" title="Beiskolázás feladat 7">
+    <p>SELECT diakok.nev,tagozatok.agazat,tagozatok.nyek,jelentkezesek.hely,2*diakok.hozott+diakok.kpmagy+diakok.kpmat AS osszpont FROM diakok INNER JOIN jelentkezesek ON jelentkezesek.diak=diakok.oktazon INNER JOIN tagozatok ON tagozatok.akod=jelentkezesek.tag ORDER BY tagozatok.agazat, osszpont DESC,jelentkezesek.hely
+</p>
+   <img src="adatbazis/beiskolazas7.png" alt="Beiskolázás feladat 7" title="Beiskolázás feladat 7">   
+     
+              
+      
+    
+         
+    </body>
+</html>

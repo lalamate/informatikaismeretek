@@ -1,0 +1,31 @@
+#lista{
+    text-align: center;
+      width: 1000px;
+    margin: 0 auto 0 auto;
+    background-color: azure;
+}
+#lista img{
+    width:400px;
+    padding: 20px;
+}
+textarea{
+    background-color: aqua;
+    color: blue;
+}
+body{
+    background-color: aliceblue;
+    background-image: url(frame-left.gif);
+    background-repeat: no-repeat;
+}
+#kepnev{
+  font-style: italic;
+    background-color: aqua;
+    font-size: 120%;
+    width: 300px;
+}
+#keplista{
+   font-style: italic;
+    background-color: aqua;
+    font-size: 120%;
+    width: 300px; 
+}

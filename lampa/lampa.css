@@ -1,0 +1,33 @@
+﻿body{
+    max-width: 1000px;
+    width: auto;
+    margin: 0 auto;    
+}
+.felkover{
+    font-weight: bold;
+}
+.kozepre{
+    text-align: center;
+}
+p{
+    text-align: justify;
+}
+.balra{
+    float: left;    
+}
+.balra img{
+    max-width: 100px;
+    width: auto;
+    margin-right: 20px;
+}
+.doboz{
+    max-width: 200px;
+    width: auto;
+    background-color: dimgrey;
+    color: white;
+    padding: 10px;
+    float: right;
+    margin: 20px;
+    border: 2px solid black;
+    box-shadow: 10px 10px 30px yellow;
+}

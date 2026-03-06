@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+    
+    <head>
+        <meta charset="utf-8">
+       
+        <title>JS Hőmérséklet vizsgáló oldal</title>
+       <style>
+           p,ul{
+               font-size: 20px;
+           }
+          #valasz{
+  visibility:hidden;
+} 
+     input{
+    font-family:cursive; 
+    font-weight: bold;
+    border-radius: 5px; 
+    width: auto;
+    font-size: 18px;
+    color:forestgreen;   
+}
+        </style> 
+       <script>
+         var db=0;
+           var osszeg=0;
+           var atlag=0;
+           var i=0;
+           var j=0;
+           var homerseklet = new Array();
+        </script>
+    </head>
+    <body>
+        <form>
+  <p>Rögzített hőmérsékletek száma (max 24 db): <span id="dbszam">0</span></p>
+<p><span id="hom">Hőmérséklet értéke: </span> (C<sup>o</sup>)</p>
+  <input type="number" id="adat" min="-40" max="40" placeholder="-40 +40">
+  
+  <input type="button" value="Adat rögzítése" id="adatrogzitesgomb" onclick="szamol();">
+  <input type="button" value="új adatokat adok meg" id="ujadatgomb" onclick="ujra();">
+  <div id="valasz">
+    <p>Számított adatok:</p>
+    <ul>
+      <li>legalacsonyabb hőmérséklet: <span id="legkisebb"></span> C<sup>o</sup></li>
+      <li>leganagyobb hőmérséklet: <span id="legnagyobb"></span> C<sup>o</sup></li>
+      <li>átlag hőmérséklet: <span id="atlag"></span> C<sup>o</sup></li>
+      
+    </ul>
+    
+  </div>
+</form>
+        <script>
+         function ujra(){
+           document.getElementById('adatrogzitesgomb').style.visibility = "visible";
+             db=0;
+            osszeg=0;
+            atlag=0;
+            i=0;
+            j=0; 
+             document.getElementById('dbszam').innerHTML=db.toString();        
+     
+    document.getElementById('adat').value=0;
+              document.getElementById('hom').innerHTML="Rögzített hőmérséklet: "+ 0;
+             document.getElementById('valasz').style.visibility = "hidden";
+         }  
+        function szamol()
+            {
+            if(document.getElementById('adat').value!="")
+                {
+    //Űrlapadatok
+           db++;
+            document.getElementById('dbszam').innerHTML=db.toString();           
+            
+     homerseklet[i]= Number(document.getElementById('adat').value);
+    document.getElementById('hom').innerHTML="Rögzített hőmérséklet: "+homerseklet[i].toString();
+    i++; 
+    
+    //Megjelenítés
+            if(db>=24)
+            {
+                osszeg=0;
+                var max=homerseklet[0];
+                var min=homerseklet[0];
+                document.getElementById('hom').innerHTML="Rögzített hőmérsékletek: ";
+                for(j=0;j<24;j++)
+                {
+                    document.getElementById('hom').innerHTML+=" "+homerseklet[j];
+                    if(homerseklet[j]>max) max=homerseklet[j];
+                    if(homerseklet[j]<min) min=homerseklet[j];
+                    osszeg=osszeg+homerseklet[j];
+                }
+                document.getElementById('legkisebb').innerHTML=min.toString();
+    document.getElementById('legnagyobb').innerHTML=max.toString();
+                atlag=osszeg/24;
+    document.getElementById('atlag').innerHTML=atlag.toString();    
+    
+    document.getElementById('valasz').style.visibility = "visible";
+    document.getElementById('ujadatgomb').style.visibility = "visible";
+    document.getElementById('adatrogzitesgomb').style.visibility = "hidden";
+            }
+                }
+                else{
+                    alert("Kérem rögzitsen egy hőmérsékletet -40 és +40 fok között!")
+                }
+}
+
+
+        </script>
+    </body>
+</html>

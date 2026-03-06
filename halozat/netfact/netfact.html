@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>NetFact 16 feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+       td{
+           border: 1px solid yellow;
+            padding: 5px;
+       }
+       table{
+           border-collapse: collapse;
+           margin: 0 auto;
+       }
+       th{
+           border: 1px solid white;
+           background-color: yellow;
+           color: blue;
+       }
+       tr:hover {background-color:red;}
+       
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+       img{
+           width: 80%;
+       }
+       .kepek{
+         width: 40%;  
+       }
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+     <h1>NetFact 16 feladat</h1>
+        <p><a href="netfact16forras.pkt">Forrás letöltése</a></p>
+        <p><a href="netfact16kesz.pkt">Megoldás letöltése</a></p>
+<p>Egy műanyag alapanyagot gyártó cég hálózat tervezésében vesz részt. A cég két gyárteleppel rendelkezik, és egy irodája is van. Az irodában csak vezeték nélküli hozzáférést kell biztosítani. Feladata, hogy a megadott tervek alapján szimulációs programmal elkészítse a cég teszthálózatát. A munkáját netfact16 néven mentse az Ön által használt szimulációs program alapértelmezett formátumában!</p>
+        <h1>A hálózat topológiája</h1>
+
+ <img src="topologia.png" alt="topológia" title="Topológia">
+    <h1>Hálózati címzés</h1>
+ <img src="cimek.png" alt="Hálózati címzés" title="Hálózati címzés">
+     <h1>Beállítások</h1>
+        <p>1. A szimulációs programban válassza ki a feladat megoldásához szükséges eszközöket a következő információk alapján:</p>
+        <p>a. A forgalomirányítók rendelkezzenek minimum két Ethernet interfésszel, amelyek legalább 100 Mb/s sebességűek, valamint legalább egy szinkron soros interfésszel!</p>
+        <p>b. A kapcsolók legalább 8 portosak legyenek!</p>
+        <p>c. A vezeték nélküli hálózatot az irodában egy vezeték nélküli forgalomirányító (SOHO forgalomirányító) biztosítsa!</p>
+        <p>2. A kiválasztott eszközöket kösse össze a topológiai ábrának megfelelően!</p>
+        <p>3. A hálózati eszközökön (kapcsolók, forgalomirányítók) a konfigurációban megjelenő eszköznév a topológiai ábrának megfelelő név legyen (kivéve a vezeték nélküli forgalomirányítón)!</p>
+        <p>4. Állítsa be a forgalomirányítók és az SW11 kapcsoló, illetve az IRODA vezeték nélküli forgalomirányító IP-címeit a táblázatnak és a topológiai ábrának megfelelően!</p>
+        <img class="kepek" src="gyar11.png" alt="Gyar1 forgalomirányító" title="Gyar1 forgalomirányító">
+        <img class="kepek" src="gyar12.png" alt="Gyar1 forgalomirányító" title="Gyar1 forgalomirányító">
+        <img class="kepek" src="gyar13.png" alt="Gyar1 forgalomirányító" title="Gyar1 forgalomirányító">
+        <img class="kepek" src="gyar21.png" alt="Gyar2 forgalomirányító" title="Gyar2 forgalomirányító">
+        <img class="kepek" src="gyar22.png" alt="Gyar2 forgalomirányító" title="Gyar2 forgalomirányító">
+        <img class="kepek" src="gyar23.png" alt="Gyar2 forgalomirányító" title="Gyar2 forgalomirányító">
+        <img class="kepek" src="iroda1.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        <img class="kepek" src="iroda2.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        
+        <p>5. A GYAR1 forgalomirányítónál és az SW11 kapcsolónál biztosítani kell a távoli – telnet protokollon keresztüli – elérést. A távoli eléréshez használt jelszó Gyar1vty legyen!</p>
+        <p>6. A GYAR1 forgalomirányítónál és az SW11 kapcsolónál a privilegizált módot védő jelszó a Gyar1ena legyen!</p>
+         <p class="bekezdes">hostname GYAR1</p>
+        <p class="bekezdes">enable password Gyar1ena</p>
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password Gyar1vty</p>
+        <p class="bekezdes">login</p>
+       <br><br>
+        <p class="bekezdes">hostname SW11</p>
+        <p class="bekezdes">enable password Gyar1ena</p>
+        <p class="bekezdes">line vty 0 15</p>
+        <p class="bekezdes">password Gyar1vty</p>
+        <p class="bekezdes">login</p>
+        
+        <p>7. Állítsa be a PC11 számára az IP konfigurációt a táblázat alapján! A DNS szerver címe 4.4.8.8 legyen!</p>
+        <img class="kepek" src="pc11.png" alt="PC11 gép beállítása" title="PC11 gép beállítása">
+        <p>8. A 2-es gyárban a GYAR2 forgalomirányító a 172.19.10.0 és a 172.19.20.0 hálózatokban is DHCP szerverfunkciókat lát el. A DHCP szervernél a következő beállításokat kell elvégeznie mindkét hálózat esetén:</p>
+        <p>a. Az utolsó 5 (eszköz által használható) címet ne ossza ki a kliensek számára!</p>
+        <p>b. A DNS szerver címe: 4.4.8.8 legyen!</p>
+        <p class="bekezdes">ip dhcp excluded-address 172.19.10.250 172.19.10.254</p>
+        <p class="bekezdes">ip dhcp excluded-address 172.19.20.250 172.19.20.254</p>
+<br>
+        <p class="bekezdes">ip dhcp pool lan1</p>
+        <p class="bekezdes">network 172.19.10.0 255.255.255.0</p>
+        <p class="bekezdes">default-router 172.19.10.254</p>
+        <p class="bekezdes">dns-server 4.4.8.8</p>
+        <p class="bekezdes">ip dhcp pool lan2</p>
+        <p class="bekezdes">network 172.19.20.0 255.255.255.0</p>
+        <p class="bekezdes">default-router 172.19.20.254</p>
+        <p class="bekezdes">dns-server 4.4.8.8</p>
+        <p>9. Állítsa be a 2-es gyárban lévő számítógépeken, hogy IP-címüket automatikusan kapják a DHCP szervertől!</p>
+         <img class="kepek" src="gy2pc11.png" alt="GY2PC11 gép beállítása" title="GY2PC11 gép beállítása">
+         <img class="kepek" src="gy2pc12.png" alt="GY2PC12 gép beállítása" title="GY2PC12 gép beállítása">
+        <img class="kepek" src="gy2pc21.png" alt="GY2PC21 gép beállítása" title="GY2PC21 gép beállítása">
+         <img class="kepek" src="gy2pc22.png" alt="GY2PC22 gép beállítása" title="GY2PC22 gép beállítása">
+        <p>10. A cégnél dinamikus forgalomirányítás használata mellett döntött a tervezőcsapat. Állítsa be a RIP forgalomirányító protokoll 2-es verzióját a GYAR1 és a GYAR2 forgalomirányítókon!</p>
+        <p class="bekezdes">hostname GYAR1</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 10.0.0.0</p>
+        <p class="bekezdes">network 172.19.0.0</p>
+        <br>
+        <p class="bekezdes">hostname GYAR2</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">network 10.0.0.0</p>
+        <p class="bekezdes">network 172.19.0.0</p>
+
+        <p>11. Az IRODA vezeték nélküli forgalomirányító esetén a következő általános beállításokat kell elvégeznie:</p>
+        <p>a. A belső hálózatban a forgalomirányító DHCP szolgáltatást nyújt. Állítsa be úgy a DHCP szolgáltatást, hogy a 192.168.200.20-as IP-címtől a 192.168.200.50-es IP-címig osszon IP-címet a forgalomirányító! A DNS szerver címe 4.4.8.8 legyen!</p>
+        <img class="kepek" src="iroda2.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        <p>12. Az IRODA vezeték nélküli forgalomirányítón vezeték nélküli hozzáférést is biztosítanak. Állítsa be a vezeték nélküli hálózatot a következőképpen!</p>
+        <p>a. Az SSID irodawifi legyen!</p>
+        <img class="kepek" src="iroda3.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        <p>b. A hitelesítés WPA2/PSK, a titkosítás AES segítségével történjen! A kulcs Nagytitok123 legyen!</p>
+        <img class="kepek" src="iroda4.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        <p>13. Csatlakoztassa a Laptop klienst a vezeték nélküli hálózathoz, és állítsa be, hogy IP-címét automatikusan kapja az IRODA forgalomirányítótól!</p>
+        <img class="kepek" src="laptop.png" alt="Laptop beállítása" title="Laptop beállítása">
+        <p>14. Minden hálózati eszközön mentse el a konfigurációt, hogy azok újraindításuk után is megőrizzék a beállításokat!</p>
+
+<p class="bekezdes">copy running-config startup-config</p>
+   
+    
+         
+    </body>
+</html>

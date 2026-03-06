@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+	<title>Weblapfeladatok</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+    <style>
+        .banner{
+   
+    height: 100px;
+
+}
+        nav{
+    background-color:  blue;   
+    position: fixed;
+    z-index: 5;
+}
+
+nav a{
+    color: white;   
+}
+
+nav a:hover{
+    color: white;
+    text-decoration: none;
+}
+        .kistabla{
+            
+            margin: 0 auto 0 auto;
+        }
+        .kistabla td{
+            height: 86px;
+            background-color: rgba(0,0,0, .1);
+        }
+        .orakepek{
+            height:50px;
+            width:29;
+          opacity: 0.4;
+        }
+        .nagytablazat{
+            width:auto;
+            border: 1px solid red;
+            border-radius: 8px;
+            box-shadow: 4px 4px 4px white;
+            margin: 0 auto 0 auto;
+            
+        }
+        tr,td{
+            padding: 20px;
+        }
+        body{
+            background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+           color: white;
+            
+        }
+        .kozepre{
+            text-align: center;
+        }
+        .card{
+            background-color: rgba(255,255,255, .3);
+        }
+        .card:hover {
+    box-shadow: 0px 0px 5px #1f5b25;
+}
+        a{
+            background-color: rgba(255,255,255, .3);
+            color: black;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 5px;
+           
+        }
+        a:hover{
+             background-color: rgba(255,0,0, .3);
+            color: white;
+            text-decoration: none;
+        }
+        p{
+             text-align: center;
+        }
+        .kepek{
+            width: 200px;
+        }
+        .kepek:hover{
+            box-shadow: 3px 3px 5px green;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        * {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+
+
+
+    </style>
+    
+</head>
+<body id='lap'  onLoad=' a=b=0; bgX=bgY=0; kering();getTime(); '>
+           <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+       
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+             <a class="nav-link" href="javascript/lalamate/index.html" target="_blank" title="Javascript képgaléria készítés">Javascript</a>
+             <a class="nav-link" href="scratch.html" target="_blank" title="Scratch programok készítése">Scratch</a>
+            <a class="nav-link" href="kepgaleria_bessenyei/galeria.html" target="_blank" title="Bessenyei György Szakgimnázium képgaléria">Bessenyei képek</a>
+             <a class="nav-link" href="weblapfeladatok.html">Weblapfeladatok</a>
+               <a class="nav-link" href="adatbazis.html">Adatbáziskezelés</a>
+              <a class="nav-link" href="programozas.html">Programozás</a>
+               <a class="nav-link" href="halozat.html">Hálózat</a>
+               <a class="nav-link" href="irodaiinformatikus.html"  title="Irodai Informatikus mellékszakképesítés vizsgafeladatok">Irodai inf</a>
+               <a class="nav-link" href="https://drive.google.com/drive/folders/11PFIVXZGy_91BMoePV0JChAG9ZYkKiOs?usp=sharing"  title="Virtuális gépszerelés">Virtuális gépszerelés</a>
+          </div>
+         
+        </div>
+      </nav>
+    
+  <div class="banner"></div> 
+    
+        <main class="container">
+        <div class="row">
+            <div class="col-12">
+                 <p><a href="https://drive.google.com/open?id=1gEVP0mDPtXlruypNPXp9t7s5LDAWgYDX" target="_blank">A feladatok letölthetők innen</a></p>
+    <h1>Informatika ismeretek weblapfeladatok</h1>
+<p>
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/qSNAJqRaEbE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+        <a href="https://youtu.be/qSNAJqRaEbE" target="_blank">2020 Középszintű informatika érettségi mintafeladat megoldás - Weboldalak kodolasa feladat</a><br>
+</p>
+
+      <h1>A 2025-26-os tanév végéig hátralevő idő (nap:óra:perc:másodperc)</h1>
+
+<table class="kistabla"><tr><td>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap1>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap2>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap3>
+<img class="orakepek" src="cc.gif" alt="kép" id=nap>
+<img class="orakepek" src="0c.gif" alt="kép" id=y>
+<img class="orakepek" src="0c.gif" alt="kép" id=z>
+<img class="orakepek" src="cc.gif" alt="kép" id=cz>
+<img class="orakepek" src="0c.gif" alt="kép" id=d>
+<img class="orakepek" src="0c.gif" alt="kép" id=e>
+<img class="orakepek" src="cc.gif" alt="kép" id=f>
+<img class="orakepek" src="0c.gif" alt="kép" id=g>
+<img class="orakepek" src="0c.gif" alt="kép" id=h>
+</td>
+</tr></table>
+                 <h1>Informatikai ismeretek Érettségi mintafeladatok</h1>
+            </div>
+        </div>
+<h1>Szoftverfejlesztő és Rendszerüzemeltető vizsga feladatok</h1>
+        <div class="row row-cols-1 row-cols-md-3">
+             
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="buso/buso.html" target="_blank">Busójárás feladat<br><img class="kepek" src="buso/busominta.jpg" alt="Busójárás feladat" title="Busójárás feladat"><br></a>          
+                        
+                            <a href="https://drive.google.com/open?id=1AmJYg9LU9wRCnJuMsLxnHTtk-7uFflxg" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1Avdw0zcAiDS4ICebNdzsEZVTunpWs29t" target="_blank">Busójárás megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="oldat/oldat.html" target="_blank">Oldatok feladat<br><img class="kepek" src="oldat/oldatminta.jpg" alt="Oldatok feladat" title="Oldatok feladat"><br></a>
+                        <a href="https://drive.google.com/open?id=12F-yjIcpKTM74e-YASo_fxDaVhAQ7cQ6" target="_blank">Feladat leírása</a>
+                        <br><a href="https://drive.google.com/open?id=145TP-sCuNjMTBtvTY5htnXnpZu7qDsoq" target="_blank">Oldatok megoldás letöltése</a> 
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="sarkanyhajozas/sarkanyhajo.html" target="_blank">Sárkányhajózás feladat<br><img class="kepek" src="sarkanyhajozas/sarkanyhajozas_minta.jpg" alt="Sárkányhajózás feladat" title="Sárkányhajózás feladat"><br></a>
+            <a href="https://drive.google.com/open?id=1j-88j2tGHmyTPYc7_7ysZD1KJFJ4tKUJ" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1QkFbbXqaK-ZYNbkgVuE7NeYzMPMHpqxG" target="_blank">Sárkányhajózás megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="hszamok/hszamok.html" target="_blank">Háromszögszámok feladat<br><img class="kepek" src="hszamok/hszamok_minta.png" alt="Háromszögszámok feladat" title="Háromszögszámok feladat"><br></a>
+            <a href="https://drive.google.com/open?id=1tLBeg6-L76k2qctFlzoH6lHptLzSEdiE" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=14X4hCi_OTErZkn-lYWaHNvaPe3pRErrh" target="_blank">Háromszögszámok megoldás letöltése</a> 
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="heraldika/cimertan.html" target="_blank">Heraldika feladat<br><img class="kepek" src="heraldika/heraldika_minta.jpg" alt="Heraldika feladat" title="Heraldika feladat"><br></a>
+            <a href="https://drive.google.com/open?id=1gSFVhqBu94-zy49CZJX4-eId34-eyuit" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=10CuU0uNOnKSHA41qeKI96AyNk3XGI5EX" target="_blank">Heraldika megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+            <a href="teve/teve.html" target="_blank">Teve feladat<br><img class="kepek" src="teve/teve_minta.png" alt="Teve feladat" title="Teve feladat"><br></a>
+            <a href="https://drive.google.com/open?id=1Ifpn5Kq5qYM1qsxlKj9ofY8_v6PnHlw3" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=11vIAu3yMmWzY-RVFpXYN3N0htjHxsBXX" target="_blank">Teve megoldás letöltése</a> 
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="mohacs/mohacs.html" target="_blank">Mohácsi busójárás<br><img class="kepek" src="mohacs/mohacsminta.jpg" alt="Mohácsi busójárás feladat" title="Mohácsi busójárás feladat"><br></a>
+            
+            <br><a href="https://drive.google.com/open?id=1WiazZva7KS7fuQuttj640Eh5ne34DkWZ" target="_blank">Mohácsi busójárás forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="hev/hevfeladat.html" target="_blank">Gödöllői HÉV feladat<br><img class="kepek" src="hev/hevminta.jpg" alt="Gödöllői HÉV feladat" title="Gödöllői HÉV feladat"><br></a>
+            <a href="hev/hev.html" target="_blank">Gödöllői HÉV feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1TDBzKzVumMbgOhktOCbyaekI1gb_HgBq" target="_blank">Gödöllői HÉV forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="rubik/rubikfeladat.html" target="_blank">Rubik-kocka feladat<br><img class="kepek" src="rubik/rubikminta.jpg" alt="Rubik-kocka feladat" title="Rubik-kocka feladat"><br></a>
+            <a href="rubik/rubik.html" target="_blank">Rubik-kocka feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1cdgWz5YkJPFpEDghMU4ndYOHeQUqfAN6" target="_blank">Rubik forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                         <a href="tgrafok/tgrafokfeladat.html" target="_blank">Teljes gráfok feladat<br><img class="kepek" src="tgrafok/tgrafokminta.jpg" alt="Teljes gráfok feladat" title="Teljes gráfok feladat"><br></a>
+            <a href="tgrafok/tgrafok.html" target="_blank">Teljes gráfok feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=17Pxu6BNu8rwZ8uhyojPgz9WeEmuH5HPP" target="_blank">Teljes gráfok forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="papirbrikett/papirbrikettfeladat.html" target="_blank">Papírbrikett feladat<br><img class="kepek" src="papirbrikett/papirbrikettminta.jpg" alt="Papírbrikett feladat" title="Papírbrikett feladat"><br></a>
+            <a href="papirbrikett/papirbrikett.html" target="_blank">Papírbrikett feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1eJ2bbApHFjJ8ml-iWT8KOnGanBFyHNE2" target="_blank">Papírbrikett forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="https://drive.google.com/open?id=1p2tpLukZSDerjlPdt5bB0Y2hyY8r-IHP" target="_blank">Francois Viéte  feladat<br><img class="kepek" src="viete/vieteminta.jpg" alt="Francois Viéte  feladat" title="Francois Viéte  feladat"><br></a>
+            <a href="viete/viete.html" target="_blank">Francois Viéte feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1CcFs9MgXv6LafBK8COLGP1Ch_aI0mmz8" target="_blank">Francois Viéte forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="bubosbanka/bubosbanka.html" target="_blank">Búbos banka feladat<br><img class="kepek" src="bubosbanka.jpg" alt="Búbos banka feladat" title="Búbos banka feladat"><br></a>
+             <a href="https://drive.google.com/open?id=1f1C3PyhXGWLCY_DhJv1DSUnU2QKU4MLn" target="_blank">Feladatleírás megoldással</a><br>
+            <a href="bubosbanka/bubosbanka.html" target="_blank">Búbos banka feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1mbTOf8NJegO4pba3gHIAmrasCK-Utybl" target="_blank">Búbos banka forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="sargaturo/sargaturo.html" target="_blank">Sárgatúró feladat<br><img class="kepek" src="sargaturo.jpg" alt="Sárgatúró feladat" title="Sárgatúró feladat"><br></a>
+             <a href="https://drive.google.com/open?id=1ry5jyoLjdiKVMFD5H6VqOhvZ6JQXUfRs" target="_blank">Feladatleírás</a><br>
+            <a href="sargaturo/sargaturo.html" target="_blank">Sárgatúró feladat megoldása</a>
+            <br><a href="https://drive.google.com/open?id=1YhOb8Hn32OjkmKT8xlQvqkfDTfHREKDa" target="_blank">Sárgatúró forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            </div>
+        
+                <h1>Informatikai rendszerüzemeltető Weboldal kódolása feladat</h1>
+           <div class="row row-cols-1 row-cols-md-3">
+             
+             <div class="col mb-4">
+                    <div class="card">
+                        <a href="https://drive.google.com/open?id=1ZqftzmrJ_Vz2NEfQwmphW35LSl6RtVus" target="_blank">Yoko konyhája feladat leírás</a><br>
+                 <a href="yoko/index.html" target="_blank">Yoko konyhája  feladat<br><img class="kepek" src="yoko/minta.jpg" alt="Yoko konyhája  feladat" title="Yoko konyhája  feladat"></a><br>
+            
+            <br><a href="https://drive.google.com/open?id=1fyv2XAYGfgI1qjeydY_1EuQvotXa7fIb" target="_blank">Yoko konyhája  forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="https://drive.google.com/open?id=1uBEhJpzarGXNge190DfPe112drV9W6ft" target="_blank">Telekocsi leírás</a><br>
+            <a href="telekocsi/telekocsi.html" target="_blank">Telekocsi feladat<br><img class="kepek" src="telekocsi/telekocsiminta.jpg" alt="Telekocsi szolgáltatást népszerűsítő weboldal feladat" title="Telekocsi szolgáltatást népszerűsítő weboldal feladat"></a><br>
+            
+            <br><a href="https://drive.google.com/open?id=1aL31yFKvqNa83l94Eey07h6EtaXTx5Se" target="_blank">Telekocsi forrás és megoldás letöltése</a> 
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="zoor/index.html" target="_blank">Zoor utazási naplói feladat<br><img class="kepek" src="zoor.jpg" alt="Zoor utazási naplói feladat" title="Zoor utazási naplói feladat"></a><br>
+            
+            <br><a href="https://drive.google.com/open?id=1N4-Iz6BtxxcoOm5LZYrJC7HTmfGLxGio" target="_blank">Zoor utazási naplói forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="fuge/fuge.pdf" target="_blank">Füge feladat leírás</a><br>
+            <a href="fuge/fuge.html" target="_blank">Füge feladat<br><img class="kepek" src="fuge/fuge.png" alt="Füge feladat" title="Füge feladat"></a><br>
+            
+            <br><a href="https://drive.google.com/open?id=12ZDCVXh3uUNdbEckqlU87UqGaxw7S-RN" target="_blank">Füge forrás és megoldás letöltése</a>   
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="balatongyorok/balatongyorok.html" target="_blank">Balatongyörök kilátói feladat<br><img class="kepek" src="balatongyorok/balatongyorokminta.jpg" alt="Balatongyörök kilátói feladat" title="Balatongyörök kilátói feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1mVMqjPS47Vv0LKPn4WjDlpZLLFQ9vWMM" target="_blank">Balatongyörök kilátói mintafeladat letöltése</a>
+            <br><a href="https://drive.google.com/open?id=1btfASy5ZBF4oiIxgCXi6LrqdInx6QgRb" target="_blank">Balatongyörök forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="pitagorasz/pita.html" target="_blank"><img class="kepek" src="pitagorasz/minta.jpg" alt="A Pitagorasz-tétel és bizonyítása feladat" title="A Pitagorasz-tétel és bizonyítása feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1GmGPWKpq1b0JKMfPmOXZKkdKwRl_d2sq" target="_blank">Pitagorasz feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="hortobagy/hortobagy.html" target="_blank">Hortobágy nevezetességei feladat<br><img class="kepek" src="hortobagy/minta.jpg" alt="Hortobágy nevezetességei feladat" title="Hortobágy nevezetességei feladat"></a><br>
+            <a href="https://drive.google.com/open?id=18i58M5VPGCOsBDHtaX-FyHv3LoEeiIy5" target="_blank">Hortobágy forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="ubuntu/ubuntuphone.html" target="_blank">Ubuntu telefon feladat<br><img class="kepek" src="ubuntu/minta.png" alt="Ubuntu telefon feladat" title="Ubuntu telefon feladat"></a><br>
+            <a href="https://drive.google.com/open?id=19QyDrKelvRvO4S21TvD200XERRizpj-j" target="_blank">Ubuntu forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="paprika/paprika.html" target="_blank">Paprika feladat<br><img class="kepek" src="paprika/minta.png" alt="Paprika feladat" title="Paprika feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1sfbq-vz0swGvUBW7OU1SmO7mRGOok43N" target="_blank">Paprika forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="kerekparoskresz/kerekparalkatresz.html" target="_blank">Kerékpáros KRESZ feladat<br><img class="kepek" src="kerekparoskresz/minta.jpg" alt="Kerékpáros KRESZ feladat" title="Kerékpáros KRESZ feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1fyByF7NIHIhYmePVVAH28IbAdjRQwBZe" target="_blank">Kerékpáros KRESZ forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="tartomanynev/index.html" target="_blank">Tartománynév feladat<br><img class="kepek" src="tartomanynev/tartomanynev_minta.jpg" alt="Tartománynév feladat" title="Tartománynév feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1cqWvNDAubI5TWdrAmgSQuTtiu4sWsfXh" target="_blank">Tartománynév forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="zengohegy/index.html" target="_blank">Zengőhegy feladat<br><img class="kepek" src="zengohegy/zengohegy_minta.jpg" alt="Zengőhegy feladat" title="Zengőhegy feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1ylfDLxRKLUL0HBxdmD069xHQqAggVVif" target="_blank">Zengőhegy forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="taxi/index.html" target="_blank">Chicagói sárga taxik feladat<br><img class="kepek" src="taxi/taxi_minta.jpg" alt="Chicagói sárga taxik feladat" title="Chicagói sárga taxik feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1EE4TPrAr1dPeAAJMhoWfylVBzkvrIonb" target="_blank">Chicagói sárga taxik forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="lemans/index.html" target="_blank">LeMans feladat<br><img class="kepek" src="lemans/lemans_minta.jpg" alt="LeMans feladat" title="LeMans feladat"></a><br>
+            <a href="https://drive.google.com/open?id=1FVodUniZZMDJOG83N7d3v-pzn9JknJrI" target="_blank">LeMans forrás és megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="kosar/kosar.html" target="_blank">Kosárlabda Weblapkészítés feladat <br><img class="kepek" src="kosar/minta.jpg" alt="Kosárlabda Weblapkészítés feladat " title="Kosárlabda Weblapkészítés feladat "></a><br>
+            <a href="https://drive.google.com/file/d/11AtX9hj_R_3tWlqq24n3JpBe4_7Wl9jE/view?usp=sharing" target="_blank">Kosárlabda Weblapkészítés feladat megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+            </div>
+           
+            
+                <h1>Programozás órán készített weblapfeladatok</h1>
+            <div class="row row-cols-1 row-cols-md-3">
+      
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="orarend/orarend.html" target="_blank"><img class="kepek" src="orarend/minta.png" alt="Órarend feladat" title="Órarend feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1mlo-4Tsd3sovBurFVfmc8LpZZwkgzvX1" target="_blank">Órarend letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="szgneme/nem.html" target="_blank"><img class="kepek" src="szgneme/minta.png" alt="Számítógép neme feladat" title="Számítógép neme feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1egUhthbHCNwp6hNEziN1M_TiG-A0O1Ek" target="_blank">Számítógép neme letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="depeche/depeche.html" target="_blank"><img class="kepek" src="depeche/minta.png" alt="Depeche Mode feladat" title="Depeche Mode feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1LOsptbzSvBTfbZ_2xivCsgIltJ8vpaUy" target="_blank">Depeche Mode letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                          <a href="borzsony/borzsony.html" target="_blank"><img class="kepek" src="borzsony/minta.png" alt="Börzsöny feladat" title="Börzsöny feladat"></a>
+       <br><a href="https://drive.google.com/open?id=1mhs9cEtu-EVZxETIVMY_YsfN_XVK4NmY" target="_blank">Börzsöny feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="matra/matra.html" target="_blank"><img class="kepek" src="matra/matraminta.jpg" alt="Mátra feladat" title="Mátra feladat"></a>
+       <br><a href="https://drive.google.com/open?id=1hL3Bv1fk-quRSPtGub8aKQkhxiRe5S0Q" target="_blank">Mátra feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="homoktovis/homoktovis.html" target="_blank"><img class="kepek" src="homoktovis/homoktovisminta.jpg" alt=" Homoktövis feladat" title="Homoktövis feladat"></a>
+       <br><a href="https://drive.google.com/open?id=1PvGfkkjGyUux4Bsya5a6SHmimhTIj7N0" target="_blank">Homoktövis feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="sikeres/sikeres.html" target="_blank"><img class="kepek" src="sikeres/minta.png" alt="Sikertelen vagy sikeres feladat" title="Sikertelen vagy sikeres feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1aN7RyUp4RwGT5OqOdpxdEYcRSwPQNyGP" target="_blank">Sikertelen vagy sikeres letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="pecsito/pecsi-to.html" target="_blank"><img class="kepek" src="pecsito/pecsitominta.jpg" alt="Pécsi-tó feladat" title="Pécsi-tó feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1Pk180GbbAvn4m0I6TolH2L5Vc7THuWJX" target="_blank">Pécsi tó feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+            
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="parizs/parizss.html" target="_blank"><img class="kepek" src="parizs/parizsminta.jpg" alt=" Párizsi látnivalók feladat" title="Párizsi látnivalók feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1BJy8BQJm3uBaPA44ZdlVV0tL9rRGbVE7" target="_blank">Párizs feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="tippelos/tippeles.html" target="_blank"><img class="kepek" src="tippelos/minta.png" alt="Számkitaláló játék feladat" title="Számkitaláló játék feladat"></a>
+         <br><a href="https://drive.google.com/open?id=102d-tfEM9YCdCQ15Yp_bevj9rPAZ40yw" target="_blank">Számkitaláló játék letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="meeting/workmeetinghu.html" target="_blank"><img class="kepek" src="meeting/minta.png" alt="Work meeting feladat" title="Work meeting feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1tvD-gliR9AGGrlNf48N7CoflaRpEy6R-" target="_blank">Workmeeting feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="sipalya/sipalya.html" target="_blank"><img class="kepek" src="sipalya/minta.png" alt="White Valley sípálya feladat" title="White Valley sípálya feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1jLMfy4bLvpegjhIFjOvcEB0xTXKiWKzx" target="_blank">Sípálya feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                    <div class="card">
+                        <a href="dinok/dinok.html" target="_blank"><img class="kepek" src="dinok/minta.png" alt="Képválasztás listából feladat" title="Képválasztás listából feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1vXiPdU4VACsfL3c95ZiD1_AjcDSKh-W_" target="_blank">Dínók feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="nap/nap.html" target="_blank"><img class="kepek" src="nap/minta.png" alt="A föld keringésének bemutatása feladat" title="A föld keringésének bemutatása feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1vGuW_qo69aqHF2aATkwBsRXlUWaupa-k" target="_blank">Nap-föld feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="neptunusz/bolygo2.html" target="_blank"><img class="kepek" src="neptunusz/minta.png" alt="Neptunusz bemutatása feladat" title="Neptunusz bemutatása feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1-WUgfswetxFgtflhrqKsprl5ZkaFYLvP    " target="_blank">Neptunusz feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="javascript/primszamok.html" target="_blank"><img class="kepek" src="javascript/primszamok.png" alt="Prímszámok kiíratása feladat" title="Prímszámok kiíratása feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1-2Sq5alnLojrQojC53-0RjD_CsfuN3CV" target="_blank">Prímszámok feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="javascript/2hatvanyai.html" target="_blank"><img class="kepek" src="javascript/hatvany.png" alt="2 hatványai feladat" title="2 hatványai feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1HZmyN1jtRBFVl1tW4pDixf10DC5_0vx0" target="_blank">2 hatványai feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="javascript/szorzotabla.html" target="_blank"><img class="kepek" src="javascript/szorzotabla.png" alt="Szorzótábla bemutatása feladat" title="Szorzótábla bemutatása feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1AaCtp2O-0s8D0tjnxpBBIp3F9izUZDcW" target="_blank">Szorzótábla feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="pitagorasz/pita.html" target="_blank"><img class="kepek" src="pitagorasz/minta.jpg" alt="A Pitagorasz-tétel és bizonyítása feladat" title="A Pitagorasz-tétel és bizonyítása feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1GmGPWKpq1b0JKMfPmOXZKkdKwRl_d2sq" target="_blank">Pitagorasz feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="javascript/digiora.html" target="_blank"><img class="kepek" src="javascript/digiora.png" alt="Digitális óra feladat" title="Digitális óra bemutatása feladat"></a>
+         <br><a href="https://drive.google.com/open?id=1dWsu1tcItxtOJ_kKDvOndt5rNoyrYjgt" target="_blank">Digitális óra feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="medvek/barnamedve.html" target="_blank"><img class="kepek" src="medvek/medvek.jpg" alt="Barna medve feladat" title="Barna medve feladat"></a>
+        <br><a href="https://drive.google.com/open?id=14iR3-yl_3VxCLvSu8trVJng_TOtP-Shu" target="_blank">Medvék feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="parlagfu/parlagfu.html" target="_blank"><img class="kepek" src="parlagfu/parlagfu.jpg" alt="A parlagfűről feladat" title="A parlagfűről feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1aKjury_keQl20XPwUpZ8Iz8ErbBy4yeD" target="_blank">A parlagfűről feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="napelem/napelem.html" target="_blank"><img class="kepek" src="napelem/napelem_minta.jpg" alt="A napelem feladat" title="A napelem feladat"></a>
+        <br><a href="https://drive.google.com/open?id=11jRGybfLRCD65VOD1Ta36OQmbfNrnUxX" target="_blank">A napelem feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="ozlabgomba/ozlabgomba.html" target="_blank"><img class="kepek" src="ozlabgomba/ozlabgomba.jpg" alt="Az őzlábgomba feladat" title="Az őzlábgomba feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1dezZ9lXwhKptzABj8VkXdOf25R0vsw0B" target="_blank">Az őzlábgomba feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="palacsinta/palacsinta.html" target="_blank"><img class="kepek" src="palacsinta/palacsinta_minta.jpg" alt="A palacsinta feladat" title="A palacsinta feladat"></a>
+        <br><a href="https://drive.google.com/open?id=12j_xbjRlPCqWPSmL9l4ihAJkQc1xa5oL" target="_blank">A palacsinta feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="magyarkutya/magyarkutyak.html" target="_blank"><img class="kepek" src="magyarkutya/magyarkutya_minta.jpg" alt="A magyarkutya feladat" title="A magyarkutya feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1DN5C3EmAWXsk6A3iIeobmN_WbH9uLAUA" target="_blank">A magyarkutya feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="elsosegely/elsosegely.html" target="_blank"><img class="kepek" src="elsosegely/elsosegely_minta.jpg" alt="Elsősegély feladat" title="Elsősegély feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1BPPteLt_U_dFf98qz8uSgJD_fnMZeRxe" target="_blank">Elsősegély feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="magyarlo/magyarlo.html" target="_blank"><img class="kepek" src="magyarlo/magyarlo_minta.jpg" alt="A magyarló feladat" title="A magyarló feladat"></a>
+        <br><a href="https://drive.google.com/open?id=16yrcoZbB_QSUqqutjyQZM0KzSrlJsUlJ" target="_blank">A magyarló feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="izzocsere/izzocsere.html" target="_blank"><img class="kepek" src="izzocsere/izzocsere_minta.png" alt="Az Izzócsere feladat" title="Az Izzócsere feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1_J41hwNtaH41v2BypojA9HVF-zMYZF8V" target="_blank">Az Izzócsere feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                    <div class="card">
+                         <a href="haj/haj.html" target="_blank"><img class="kepek" src="haj/haj_minta.png" alt="A haj feladat" title="A haj feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1e9e7UiHw9gkyY8fqwqMgqrmHcq7g7xTC" target="_blank">A haj feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="lampa/lampa.html" target="_blank"><img class="kepek" src="lampa/lampa_minta.png" alt="A lámpa feladat" title="A lámpa feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1vZsHRYyQA_9VE8GdITmUnNmlacanLJPS" target="_blank">A lámpa feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="asztalterites/asztalterites.html" target="_blank"><img class="kepek" src="asztalterites/asztalterites_minta.jpg" alt="Az asztalterítés feladat" title="Az asztalterítés feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1qwan260BMXlrdoIHVuwszjCVEZmspFuy" target="_blank">Az asztalterítés feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="dohanyzas/dohanyzasara.html" target="_blank"><img class="kepek" src="dohanyzas/dohanyzasminta.jpg" alt="Dohányzás ára feladat" title="Dohányzás ára feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1yBPzTWVrmH8ghSvrYyt9xwAAlF_IeJP8" target="_blank">Dohányzás ára feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="rendelesek/rendelesek.html" target="_blank"><img class="kepek" src="rendelesek/rendelesekminta.jpg" alt="Rendelések feladat" title="Rendelések feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1zQBXHhZKU3qJR6BNR0RhuKALPA9m_R64" target="_blank">Rendelések feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="si/si.html" target="_blank"><img class="kepek" src="si/siminta.jpg" alt="SI-n kívüli mértékegységek feladat" title="SI-n kívüli mértékegységek feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1jLMfy4bLvpegjhIFjOvcEB0xTXKiWKzx" target="_blank">SI-n kívüli mértékegységek feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="valutavalto/valutavalto.html" target="_blank"><img class="kepek" src="valutavalto/minta.jpg" alt="Valutaváltó feladat" title="Valutaváltó feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1jATVo6u1uSnV8WImJF6XAJq9sWyZli8G" target="_blank">Valutaváltó feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="masodfok/masodfok.html" target="_blank"><img class="kepek" src="masodfok/masodfokminta.jpg" alt="Rendelések feladat" title="Rendelések feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1tiKJ9IsCICqzhXq6KPy995ZevnWxkbW9" target="_blank">Másodfokú egyenlet megoldása feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="kepcsere_javascript/2Cellos.html" target="_blank"><img class="kepek" src="kepcsere_javascript/hauser.jpg" alt="Egyszerű képcsere" title="Egyszerű képcsere"><br>Egyszerű képcsere</a>
+                       
+                    </div>              
+            </div>
+
+            <div class="col mb-4">
+                <div class="card">
+                     <a href="kepgaleria/kepgaleria.html" target="_blank"><img class="kepek" src="kepgaleria/kepgaleriaminta.png" alt="Képgaléria for ciklussal" title="Képgaléria for ciklussal"><br>Képgaléria for ciklussal</a>
+                   
+                </div>              
+        </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="javascript/jshomersekletek2.html" target="_blank"><img class="kepek" src="javascript/homersekletekminta.jpg" alt="Hőmérséklet vizsgáló oldal" title="Hőmérséklet vizsgáló oldal"><br>Hőmérséklet vizsgáló oldal javascript</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="forma1kepgaleria/forma1kepgaleria.html" target="_blank"><img class="kepek" src="forma1kepgaleria/kepgaleriaminta.jpg" alt="Képgaléria for ciklussal" title="Képgaléria for ciklussal"><br>Képgaléria for ciklussal</a> 
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="tavbeszelo/index.html" target="_blank"><img class="kepek" src="tavbeszelo/minta.jpg" alt="A távbeszélő Weblapkészítés feladat" title="A távbeszélő Weblapkészítés feladat"><br>A távbeszélő Weblapkészítés feladat</a> 
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="bluetooth/index.html" target="_blank"><img class="kepek" src="bluetooth/minta.jpg" alt="Bluetooth feladat" title="Bluetooth feladat"><br>Bluetooth feladat</a> 
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="visszaszamlalas/visszaszamlalas.html" target="_blank"><img class="kepek" src="visszaszamlalas/visszaszamlalasminta.jpg" alt="Érettségi visszaszámlálás feladat" title="Érettségi visszaszámlálás feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1lMt8W3ZkAhuYlaSp50NzCSQWuYK-RfBS" target="_blank">Érettségi visszaszámlálás feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="kriptovalutak/index.html" target="_blank"><img class="kepek" src="kriptovalutak/kriptovalutakminta.jpg" alt="Kriptovaluták feladat" title="Kriptovaluták feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1FowR8tUiUwZDfLF8y84k7YMtWeRxs6Ml" target="_blank">Kriptovaluták feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="baseball/index.html" target="_blank"><img class="kepek" src="baseball/minta.jpg" alt="Baseball-labda feladat" title="Baseball-labda feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1EoJCZUIIDHime66HYOS2Smz3DJfoV9tX" target="_blank">Baseball-labda feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="egyenletrendszer/egyenletrendszer.html" target="_blank"><img class="kepek" src="egyenletrendszer/egyenletrendszerminta.jpg" alt="Egyenletrendszer megoldás feladat" title="Egyenletrendszer megoldás feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1d7uowQWP2V_5z-doTwfPGXDFPE8hj3s3" target="_blank">Egyenletrendszer megoldás feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="gulyas/index.html" target="_blank"><img class="kepek" src="gulyas/gulyasminta.jpg" alt="Gulyás feladat" title="Gulyás feladat"></a>
+        <br><a href="https://drive.google.com/open?id=1tuijfrEDC9i7Bsnvmhj-7hHEOzJeI2Ik" target="_blank">Gulyás feladat letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="vitilabda/index.html" target="_blank">Vizilabda feladat<br><img class="kepek" src="vitilabda/vizilabdaminta.jpg" alt="Vizilabda feladat" title="Vizilabda feladat"><br></a>
+             <a href="vitilabda/jegy.html" target="_blank">Jegy feladat<br><img class="kepek" src="vitilabda/jegyminta.jpg" alt="Jegy feladat" title="Jegy feladat"><br></a>
+            <a href="https://drive.google.com/open?id=1ugmoHdwu1d9ZNjIPd8PNajmiF7BFInwr" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1wN18vEXtGTrYMBMEhAWDXiJ-obRHIgaX" target="_blank">Vizilabda megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="2Cellos/2Cellos.html" target="_blank">2Cellos feladat<br><img class="kepek" src="2Cellos/minta.jpg" alt="2Cellos feladat" title="2Cellos feladat"><br></a>
+           
+            <a href="https://drive.google.com/open?id=1VtTGYv5Cf9z5WPLwL3WtAceQ_uXs-P2J" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1qKiE1plmnKVD5MYckFnjM645Flvy9Bp7" target="_blank">2Cellos megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="Agatha-Christie/ac.html" target="_blank">Agatha-Christie feladat<br><img class="kepek" src="Agatha-Christie/minta.jpg" alt="Agatha-Christie feladat" title="Agatha-Christie feladat"><br></a>
+           
+            <a href="Agatha-Christie/feladat.pdf" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1mJRpccHnekJ-tH9MKyQZjC98xSyU79BA" target="_blank">Agatha-Christie megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                         <a href="honfoglalo/honfoglalo.html" target="_blank">Honfoglaló feladat<br><img class="kepek" src="honfoglalo/minta.jpg" alt="Honfoglaló feladat" title="Honfoglaló feladat"><br></a>
+           
+            <a href="https://drive.google.com/open?id=1WYfgvS25QqtboYygptPAMFq2SlPk5sl7" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1DfYv1tLBJO3mfY-zcyO8HALr-ZJiKSJN" target="_blank">Honfoglaló megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                         <a href="idojaras/index.html" target="_blank">Időjárás feladat<br><img class="kepek" src="idojaras/minta.jpg" alt="Időjárás feladat" title="Időjárás feladat"><br></a>
+           
+            <a href="https://drive.google.com/open?id=1R_4CNQcG0yJW-YDrrKieqzlW6L4o1W3E" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1Mgo8JD4D53HJRI_NKeFZckBDB8dN7is6" target="_blank">Időjárás megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="FormulaOneweblap/index.html" target="_blank">Formula One feladat<br><img class="kepek" src="FormulaOneweblap/FormulaOneweblap.jpg" alt="Formula One feladat" title="Formula One feladat"><br></a>
+           
+            <a href="https://drive.google.com/open?id=1vuICQbWWi3_g1CsKGvjTaStG5pOjFKk4" target="_blank">Feladat leírása</a><br>
+            
+            <a href="https://drive.google.com/open?id=1wE_yfqBOcEWuyq4kmRk4ih3X4BB1XCzP" target="_blank">Feladat leírása megoldási útmutatóval</a>
+            <p>
+ <iframe width="300" height="200" src="https://www.youtube.com/embed/FVv4YVs9f6U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+        <a href="https://youtu.be/qSNAJqRaEbE" target="_blank">weblapfeladat megoldása videóval:</a><br>
+</p>
+
+            <br><a href="https://drive.google.com/open?id=1kfIdaHK7gf8zCdYBhWk0Y9SrwO1k-UoG" target="_blank">Formula One megoldás letöltése</a><br><br>
+            
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                        <a href="https://drive.google.com/open?id=1vuICQbWWi3_g1CsKGvjTaStG5pOjFKk4" target="_blank"><img class="kepek" src="adatbazis/FormulaOne-adatbazis-megoldasok/formula1-adatbazisminta.png" alt="formula1 adatbázis feladat" title="formula1 adatbázis feladat"></a><br>
+            <p>
+ <iframe width="300" height="200" src="https://www.youtube.com/embed/juuiI11m_o4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+        <a href="https://youtu.be/qSNAJqRaEbE" target="_blank">adatbázisfeladat megoldása videóval:</a><br>
+</p>
+            <br><a href="adatbazis/FormulaOne-adatbazis-megoldasok/megoldasok.zip" target="_blank">formula1 adatbázis megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                        <a href="magyarkutya2/index.html" target="_blank">Magyar kutyafajták feladat<br><img class="kepek" src="magyarkutya2/magyarkutyaminta.jpg" alt="Magyar kutyafajták feladat" title="Magyar kutyafajták feladat"><br></a>
+           
+            <a href="https://drive.google.com/open?id=1F_sY237ylx55LK14S-HAI_sxq1-bXwW1" target="_blank">Feladat leírása</a>
+            <br><a href="https://drive.google.com/open?id=1MQMCgae2206tvjafctQbMJ2UWRPMdgHT" target="_blank">Magyar kutyafajták megoldás letöltése</a>
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+                <a href="teglharomsz/teglalap.html" target="_blank">Téglalap kerülete, területe feladat<br><img class="kepek" src="teglharomsz/teglalapminta.jpg" alt="Téglalap kerülete, területe feladat" title="Téglalap kerülete, területe feladat"><br></a>
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+                <a href="teglharomsz/haromszog.html" target="_blank">Háromszög kerülete, területe feladat<br><img class="kepek" src="teglharomsz/haromszogminta.jpg" alt="Háromszög kerülete, területe feladat" title="Háromszög kerülete, területe feladat"><br></a>
+
+                       
+                    </div>              
+            </div>
+                
+                <div class="col mb-4">
+                    <div class="card">
+ <a href="kopapirolloweblap/kopapirollo.html" target="_blank">Kő-papír-olló játék feladat<br><img class="kepek" src="kopapirolloweblap/kopapirollo.png" alt="Kő-papír-olló játék feladat" title="Kő-papír-olló játék feladat"><br></a>
+                       
+                    </div>              
+            </div>
+          
+                 <div class="col mb-4">
+                    <div class="card">
+ <a href="szamologep/szamologep.html" target="_blank">Számológép feladat<br><img class="kepek" src="szamologep/szamologepminta.jpg" alt="Számológép feladat" title="Számológép feladat"><br></a>
+                       
+                    </div>              
+            </div>
+                
+            <div class="col mb-4">
+                <div class="card">
+<a href="tti/tti3.html" target="_blank">Testtömegindex számítása feladat<br><img class="kepek" src="tti/ttiminta.jpg" alt="Testtömegindex számítása feladat" title="Testtömegindex számítása feladat"><br></a>
+                   
+                </div>              
+        </div>
+                
+        <div class="col mb-4">
+            <div class="card">
+<a href="memoriajatek/index.html" target="_blank">Memóriajáték feladat<br><img class="kepek" src="memoriajatek/memoriajatek.png" alt="Memóriajáték feladat" title="Memóriajáték feladat"><br></a>
+               
+            </div>              
+    </div>
+
+    <div class="col mb-4">
+        <div class="card">
+<a href="memoria-jatek-weblap2/index.html" target="_blank">Memóriajáték feladat 2<br><img class="kepek" src="memoria-jatek-weblap2/memoriajatekminta2.jpg" alt="Memóriajáték feladat 2" title="Memóriajáték feladat 2"><br></a>
+           
+        </div>              
+</div>
+
+    <div class="col mb-4">
+        <div class="card">
+<a href="egyenes/egyenes.html" target="_blank">Egyenes ábrázolása feladat<br><img class="kepek" src="egyenes/egyenesminta.png" alt="Egyenes ábrázolása feladat" title="Egyenes ábrázolása feladat"><br></a>
+           
+        </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="egyenes/egyenes2.html" target="_blank">Egyenesek metszéspontja feladat<br><img class="kepek" src="egyenes/egyenesminta2.png" alt="Egyenesek metszéspontja feladat" title="Egyenesek metszéspontja feladat"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="szakaszfelezopontweblap/szakaszfelezopont.html" target="_blank">Szakasz felezőpontja feladat<br><img class="kepek" src="szakaszfelezopontweblap/szakaszfelezopont.png" alt="Szakasz felezőpontja feladat" title="Szakasz felezőpontja feladat"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="haromszogweblap/haromszog.html" target="_blank">Háromszög oldalai feladat<br><img class="kepek" src="haromszogweblap/haromszogoldalai.png" alt="Háromszög oldalai feladat" title="Háromszög oldalai feladat"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="egyenesiranyvektoros/egyenes.html" target="_blank">Egyenes (irányvektoros) feladat<br><img class="kepek" src="egyenesiranyvektoros/iranyvektorosminta.jpg" alt="Egyenes (irányvektoros) feladat" title="Egyenes (irányvektoros) feladat"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="egyenesnormalvektoros/egyenes.html" target="_blank">Egyenes (normálvektoros) feladat<br><img class="kepek" src="egyenesnormalvektoros/normalvektorosminta.jpg" alt="Egyenes (normálvektoros) feladat" title="Egyenes (normálvektoros) feladat"><br></a>
+       
+    </div>              
+</div>
+
+
+<div class="col mb-4">
+    <div class="card">
+<a href="koregyenlet/kor.html" target="_blank">Kör ábrázolása feladat<br><img class="kepek" src="koregyenlet/korminta.png" alt="Kör ábrázolása feladat" title="Kör ábrázolása feladat"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="magyarkutyafajtakbemutatasa/index.html" target="_blank">Magyar kutyafajták bemutatása<br><img class="kepek" src="magyarkutyafajtakbemutatasa/magyarkutyafajtakbemutatasa.jpg" alt="Magyar kutyafajták bemutatása" title="Magyar kutyafajták bemutatása"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="szokitalalo/index.html" target="_blank">Szókitaláló játék<br><img class="kepek" src="szokitalalo/minta.jpg" alt="Szókitaláló játék" title="Szókitaláló játék"><br></a>
+       
+    </div>              
+</div>
+
+<div class="col mb-4">
+    <div class="card">
+<a href="forma1bajnokok/index.html" target="_blank">Forma 1 világbajnokai<br><img class="kepek" src="forma1bajnokok/forma1bajnokominta.jpg" alt="Forma 1 világbajnokai" title="Forma 1 világbajnokai"><br></a>
+       
+    </div>              
+</div>
+
+                 <div class="col mb-4">
+                    <div class="card">
+ 
+                       
+                    </div>              
+            </div>
+                
+                 <div class="col mb-4">
+                    <div class="card">
+ 
+                       
+                    </div>              
+            </div>
+            
+        </div>
+    </main>  
+
+    
+    <p class="kozepre"> Készítette: <a href="mailto:borsoslajos66@gmail.com"><img class="emailkep" src="email.jpg" alt="email"></a> &copy;  <span id="evszam"></span></p>
+<script>
+        var d=new Date();
+            var n=d.getFullYear();
+            document.getElementById("evszam").innerHTML=n;
+        </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>  
+<script src="ido.js">   </script>
+</body>
+</html>

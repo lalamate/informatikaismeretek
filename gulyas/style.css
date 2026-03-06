@@ -1,0 +1,48 @@
+.row p{
+    margin-bottom: 4px;
+}
+
+.col-12 {
+    border: 4px solid #ddd;
+}
+
+
+.kepalairas{
+    font-style: italic;
+    text-align: right;
+}
+.bg-ddd{
+    background-color: #ddd;
+}
+p{
+    text-align: justify;
+}
+a{
+    color: #f8f9fa;
+}
+a:hover{
+    color: #f8f9fa;
+}
+
+.jobb{
+    max-width: 400px;
+    width: auto;
+    float: right;
+    margin-left: 20px;
+    padding: 10px;
+}
+.jobb img{
+    max-width: 400px;
+    width: auto;    
+}
+.bal{
+    max-width: 400px;
+    width: auto;
+    float: left;
+    margin-right: 20px;
+    padding: 10px;
+}
+.bal img{
+    max-width: 400px;
+    width: auto;    
+}

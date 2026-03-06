@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>képgaléria legördülo listából</title>
+<script language="JavaScript" type="text/javascript">
+var ind;
+	var Kepek=new Array("pic_large_allosaurus.gif","pic_large_ankylosaurus.gif","pic_large_brachiosaurus.gif","pic_large_liliensternus.gif","pic_large_ornithocheirus.gif","pic_large_plateosaurus.gif","pic_large_stegosaurus.gif","pic_large_torosaurus.gif","pic_large_trex.gif");
+
+
+function kepfrissit() {
+
+	ind=document.imgs.keplista.options[document.imgs.keplista.selectedIndex].value;
+	document.imgs.kep.src = Kepek[ind];
+	   document.imgs.mutat.value=Kepek[ind];
+
+}
+function GetDay(intDay){
+    var DayArray = new Array("Vasárnap", "Hétfo", "Kedd", "Szerda", 
+                         "Csütörtök", "Péntek", "Szombat")
+    return DayArray[intDay]
+    }
+
+  function GetMonth(intMonth){
+    var MonthArray = new Array("Január", "Február", "Március",
+                               "Április", "Május", "Június",
+                               "Július", "Augusztus", "Szeptember",
+                               "Október", "November", "December") 
+    return MonthArray[intMonth] 	  	 
+    }
+  function getDateStrWithDOW(){
+    var today = new Date()
+    var year = today.getYear()
+    if(year<1000) year+=1900
+    var todayStr = "Ma " + year + ". "+ GetMonth(today.getMonth()) + " " + today.getDate()
+    todayStr += ", " + GetDay(today.getDay())+ " van "
+    return todayStr
+    }
+	function jsClockGMT(){
+  // Copyright 1999 - 2001 by Ray Stott
+  // OK to use if this copyright is included
+  // Script available at http://www.crays.com/jsc
+  var today = new Date()
+    var year = today.getYear()
+    if(year<1000) year+=1900
+    var todayStr = "Ma " + year + ". "
+    todayStr += GetMonth(today.getMonth()) + " " + today.getDate()
+    todayStr += ", " + GetDay(today.getDay())+ " van"
+   var time = new Date()
+   var hour = time.getHours()
+   var minute = time.getMinutes()
+   var second = time.getSeconds()
+   var temp = "" + ((hour < 10) ? "0" : "") + hour
+   temp += ((minute < 10) ? ":0" : ":") + minute
+   temp += ((second < 10) ? ":0" : ":") + second
+   document.clockFormGMT.digits.value = temp
+   document.title =todayStr+" Pontos ido:"+temp
+   setTimeout("jsClockGMT()",1000)
+   }  
+</script>
+
+<style type="text/css">
+<!--
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	color: #CCFF33;
+	font-weight: bold;
+	font-style: italic;
+}
+body {
+	background-color: #000099;
+}
+a:link {
+	color: #FFFF66;
+}
+a:visited {
+	color: #FFFF99;
+}
+a:hover {
+	color: #FFFFFF;
+}
+a:active {
+	color: #FFCCFF;
+}
+-->
+</style>
+<script type="text/javascript" language="JavaScript" src="nevnap2.js"></script>
+  
+</head>
+
+<BODY ONLOAD="jsClockGMT()">
+
+ <SCRIPT Language="JavaScript">
+<!-- hide from old browsers
+
+    document.write(getDateStrWithDOW())
+	kiir();
+//-->
+</SCRIPT><FORM NAME="clockFormGMT">
+  
+ 
+
+
+
+  <INPUT TYPE="text" NAME="digits" SIZE=8 VALUE="Loading">
+Pontos ido
+</FORM>
+<p align="center">V&aacute;lassz egy k&eacute;pet a list&aacute;b&oacute;l </p>
+ <p align="center"><a href="http://lalamate.uw.hu/" title="http://lalamate.uw.hu/" target="_blank">vissza a honlapomra</a></p>
+<form action="" name="imgs" id="imgs">
+  <p align="center">
+    <select name="keplista" id="keplista" onchange="kepfrissit()">
+      <option value="0">allosaurus</option>
+      <option value="1">ankylosaurus</option>
+      <option value="2">brachiosaurus</option>
+      <option value="3">liliensternus</option>
+      <option value="4">ornithocheirus</option>
+      <option value="5">plateosaurus</option>
+      <option value="6">stegosaurus</option>
+      <option value="7">torosaurus</option>
+      <option value="8">trex</option>
+    </select>
+</p>
+  <p align="center"><img src="pic_large_allosaurus.gif" name="kep" width="500" height="400" id="kep" /> </p>
+  <p align="center">
+    <input type="text" name="mutat" value="pic_large_allosaurus.gif" />
+  </p>
+</form>
+<p>&nbsp;</p>
+</body>
+</html>

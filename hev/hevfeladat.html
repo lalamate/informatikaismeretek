@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+<title>Gödöllői HÉV feladat</title>   
+ <style>
+     body{
+         width: 80%;
+         background-color: blue;
+         color: white;
+         margin: 0 auto;
+     }
+     img{
+         width: 70%;
+     }
+     .bekezdes{
+         margin-left: 30px;
+     }
+    </style>
+   
+</head>
+    <body>
+       <h1>Gödöllői HÉV feladat</h1> 
+        <h2>Minta</h2>
+        <img src="minta.png" alt="Minta" title="Minta">
+        <img src="minta2.png" alt="Minta" title="Minta">
+<p>A következő feladatban egy weboldalt kell készítenie a Gödöllői HÉV rövid
+bemutatására a feladatleírás és a minta szerint. A feladat megoldása során a következő
+állományokat kell felhasználnia: forras.txt, varo.jpg, m72.jpg, sin.png,
+megallolista.txt, hev.css. Ahol a feladat másként nem kéri, a formázási beállításokat
+a hev.css stílusállományban végezze el!
+</p>
+<p>1. Hozzon létre HTML oldalt hev.html néven! Állítsa be az oldal nyelvét magyarra és a
+kódolását UTF-8-ra!
+</p>
+        <img src="feladat1.png" alt="feladat 1" title="feladat 1">
+        
+        <p>2. A böngésző címsorában megjelenő cím „Gödöllői HÉV” legyen!</p>
+        <img src="feladat2.png" alt="feladat 2" title="feladat 2">
+       
+        <p>3. A weboldal fejrészében helyezzen el hivatkozást a hev.css stíluslapra!</p>
+         <img src="feladat3.png" alt="feladat 3" title="feladat 3">
+       
+<p>4. Az oldal törzsébe másolja be az UTF-8 kódolású forras.txt állomány tartalmát!</p>
+         
+        
+        <p>5. Alakítsa ki az alcímeket és a kiemeléseket a minta szerint! A weboldal alcímei
+(„Történet”, „Érdekességek”) 1-es szintű címsorok, a kiemelések („Gödöllői Királyi
+Váró”, „Csak angolosan”) 2-es szintű címsorok legyenek! A forrás utolsó bekezdését
+(„Menetidő számítás”) alakítsa 3-as szintű címsorrá!
+</p>
+<p>6. Alakítsa ki a szöveg bekezdéseit a minta szerint!</p>
+<p7. „A villamos üzemmóddal” kezdetű bekezdés mellé helyezze el az m72.jpg képet! Ha
+a kép fölé visszük az egeret, vagy a kép valamiért nem jeleníthető meg, akkor mindkét
+esetben a „Keleti pu. végállomás” szöveg jelenjen meg!
+</p>
+          <img src="feladat7.png" alt="feladat 7" title="feladat 7">
+<p>8. A „Gödöllői Királyi Váró” 2-es szintű címsor mellé helyezze el a varo.jpg képet! Ha
+a kép fölé visszük az egeret, vagy a kép valamiért nem jeleníthető meg, akkor mindkét
+esetben a „Királyi váró” szöveg jelenjen meg!
+</p>
+        <img src="feladat8.png" alt="feladat 8" title="feladat 8">
+<p>9. A váróról szóló bekezdésben található „Magyar Műszaki és Közlekedési Múzeum”
+szövegrészre készítsen hiperhivatkozást, amely a http://www.mmkm.hu/ weboldalt
+nyitja meg új ablakban!
+</p>
+        <img src="feladat9.png" alt="feladat 9" title="feladat 9"> 
+<p>10. A dokumentum végén található 3-as címsort („Menetidő számítás”) helyezze egy
+keretbe!
+</p>
+        
+<p>11. A következő beállításokat, módosításokat a stíluslap megfelelő kijelölőinél végezze el!</p>
+<p>a. Állítsa be a stíluslapon, hogy a weboldal háttérképe a sin.png kép legyen!</p>
+         <img src="feladata.png" alt="feladat a" title="feladat a">
+<p>b. Bővítse a stíluslapot úgy, hogy a bekezdések sorkizárt igazításúak legyenek!</p>
+        <img src="feladatb.png" alt="feladat b" title="feladat b"> 
+<p>c. Mindkét képet formázza a stíluslap kepek osztályának felhasználásával! A
+stíluslap bővítésével a kepek osztályba sorolt képi elemeket igazítsa jobbra!
+</p>
+       <img src="feladatc.png" alt="feladat c" title="feladat c">   
+<p>d. A „Menetidő számítás” résznél létrehozott keretet formázza a stíluslap urlap
+azonosítójának felhasználásával!
+</p>
+  <img src="feladatd.png" alt="feladat d" title="feladat d"> 
+<p>12. A „Menetidő számítás” címsor alá (még a keretbe) készítsen űrlapot a minta szerinti
+űrlapelemekkel és parancsgombbal úgy, hogy a választás feldolgozható legyen a
+parancsgombra kattintás után!
+</p>
+<img src="feladat12.png" alt="feladat 12" title="feladat 12">
+<img src="feladat121.png" alt="feladat 12" title="feladat 12">
+  <p>13. A megállók kiválasztását biztosító legördülő lista HTML kódját a megallolista.txt
+állományban találja. (A value értékek az első állomástól mért menetidőket tartalmazzák
+percekben.) Az első megállólistában tegye alapértelmezetten kiválasztottá „Gödöllő”
+megállót, a másodikban pedig „Örs vezér tere” megállót!
+</p>      
+        <p>14. Készítsen alprogramot, amely meghatározza és felugró ablakban megjeleníti a két
+kiválasztott megálló közti menetidőt percben az alábbi formában, például:
+„Menetidő: 48 perc!”! A két megállóhoz tartozó menetidő különbségét menetiránytól
+függetlenül, pozitív számként jelenítse meg! Ha azonos megállókat választ ki, akkor a
+„Hiba: Azonos megállókat választott ki!” szöveget jelenítse meg a felugró ablakban!
+
+</p>
+<img src="feladat14.png" alt="feladat 14" title="feladat 14">
+    </body>
+</html>

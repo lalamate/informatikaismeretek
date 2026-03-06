@@ -1,0 +1,27 @@
+#kep{
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    height: 400px;
+}
+input{
+    padding: 5px;
+    
+    margin: 10px;
+    width: 75px;
+    border-radius: 5px;
+    box-shadow: 4px 4px 4px green;
+}
+.lekerekit{
+    border-radius: 30px;
+    box-shadow: 4px 4px 4px grey;
+}
+input:hover{
+    box-shadow: -4px -4px 4px grey;
+}
+.kepalairas{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+    color: red;
+}

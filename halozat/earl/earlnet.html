@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+<title>Earl-Net feladat</title>   
+   <style>
+       h1{
+        font-weight:normal;
+           color:#29B6E6;
+           text-align: center;
+               
+       }
+       body{
+           background-color: blue;
+           color: white;
+       }
+       a{
+           color: yellow;
+           text-decoration:none;
+           font-weight: bold;
+       }
+       a:hover{
+           color: yellow;
+           background-color: black;
+       }
+       .bekezdes{
+           margin-left: 20px;
+       }
+       td{
+           border: 1px solid yellow;
+            padding: 5px;
+       }
+       table{
+           border-collapse: collapse;
+           margin: 0 auto;
+       }
+       th{
+           border: 1px solid white;
+           background-color: yellow;
+           color: blue;
+       }
+       tr:hover {background-color:red;}
+       
+tr:nth-child(even) {
+
+    background-color: #f2f2f2;
+color: blue;
+}
+    </style>  
+    
+   
+</head>
+    <body>
+      
+             
+     <h1>Earl-Net feladat</h1>
+        <p><a href="earlnet_alap.pkt">Forrás letöltése</a></p>
+        <p><a href="earlnet_kesz.pkt">Megoldás letöltése</a></p>
+
+<p>Ön egy magyarországi nagykereskedelmi cég rendszergazdája. A cég három fő
+telephellyel rendelkezik az országban és most terveznek egy nagyobb átalakítást, fejlesztést.
+Feladata, hogy a telephelyek IP-címzési rendszerét megtervezze és a szimulációs
+programmal elkészítse a cég teszthálózatát. A feladat megoldásához az
+earlnet_alap.pkt állományt használja! Munkáját earlnet néven mentse az Ön által
+használt program alapértelmezett formátumában!</p>
+        <h1>Earl-Net topológiája</h1>
+ <img src="topologia.png" alt="topológia" title="Topológia">
+ 
+    <h1>Hálózati címzés</h1>
+<p>A cég kiépítésre kerülő hálózatában az IP-címek meghatározása lesz az első feladata.
+A fejlesztési csapat VLSM (változó hosszúságú alhálózati maszkok) használatával kívánja
+megoldani az IP-címtartományok kiosztását. A fejlesztési csapat meghatározása alapján a
+172.20.10.0/24 címtartományból kell a címeket kiosztania az alábbi táblázat alapján.</p>
+ <img src="cimzestablazat.png" alt="Hálózati címzés" title="Hálózati címzés">
+<p>1. Számítsa ki az egyes hálózatok IP-címét a VLSM használatával! (Amennyiben a VLSM
+számítást nem képes elvégezni, akkor az alábbi táblázat címeivel dolgozzon tovább!)</p>
+ <img src="cimzestablazat2.png" alt="Hálózati címzés" title="Hálózati címzés">
+        <h1>Tervezett hálózati címzés</h1>
+        <table>
+            <thead>
+        <tr><th>Hálózat</th><th>Hálózati cím</th><th>Maszk</th><th>címtartomány</th></tr></thead>
+        <tr><td>A telephely (1)</td><td>172.20.10.0/26</td><td>255.255.255.192</td><td>172.20.10.1-172.20.10.62</td></tr>
+        <tr><td>A telephely (2)</td><td>172.20.10.64/26</td><td>255.255.255.192</td><td>172.20.10.65-172.20.10.126</td></tr>
+        <tr><td>B telephely</td><td>172.20.10.128/27</td><td>255.255.255.224</td><td>172.20.10.129-172.20.10.158</td></tr>
+        <tr><td>C telephely</td><td>172.20.10.160/28</td><td>255.255.255.240</td><td>172.20.10.161-172.20.10.174</td></tr>
+        <tr><td>Iroda</td><td>172.20.10.176/30</td><td>255.255.255.252</td><td>172.20.10.177-172.20.10.178</td></tr>
+        </table>
+<h1>Beállítások</h1>
+        <p>2. Töltse be az earlnet_alap.pkt állományt a szimulációs programba! A teszthálózat már tartalmazza a cég összes hálózati eszközét. A cég szerverén (Szerver) már a DNS- és webszerver szolgáltatások is be lettek állítva. Továbbá az internetszolgáltató (ISP) és az internetelérés teszteléséhez használható szerver (Teszt) is be lett állítva.</p>
+        <p>3. A hálózati eszközökön (kapcsolók, forgalomirányítók) az eszköznév a topológiaábrának megfelelő név legyen (kivéve a WRT300N forgalomirányítón)!</p>
+        <p>4. A forgalomirányítók közötti kapcsolatok IP-címeit már beállították. Az IP-címtervezésnek megfelelően állítsa be a forgalomirányítók megfelelő FastEthernet csatlakozásainak IP-címeit! Minden hálózatban a forgalomirányító kapja a hálózathoz rendelt IP-címtartományból az első IP-címet!</p>
+         <img src="ra1.png" alt="RA forgalomirányító" title="RA forgalomirányító">
+         <img src="ra2.png" alt="RA forgalomirányító" title="RA forgalomirányító">
+         <img src="rb1.png" alt="RB forgalomirányító" title="RB forgalomirányító">
+         <img src="rc1.png" alt="RC forgalomirányító" title="RC forgalomirányító">
+         <img src="rc2.png" alt="RC forgalomirányító" title="RC forgalomirányító">
+         <img src="iroda1.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">
+        <p>5. Az SC kapcsoló számára felügyeleti célból szintén IP-címet kell beállítani. A kapcsolónak az adott hálózatban kiosztható második IP-címet állítsa be!</p>
+        <p class="bekezdes">interface Vlan1</p>
+        <p class="bekezdes">ip address 172.20.10.162 255.255.255.240</p>
+        <p class="bekezdes">no shutdown</p>
+        <p class="bekezdes">exit</p>
+        <p class="bekezdes">ip default-gateway 172.20.10.161</p>
+
+        <p>6. Az RC forgalomirányítónál és az SC kapcsolónál biztosítani kell a távoli – telnet protokollon keresztüli – elérést. A távoli eléréshez használt jelszó VtyTitok123 legyen!</p>
+       
+        <p>7. Az RC forgalomirányítónál és az SC kapcsolónál a privilegizált módot védő jelszó az EnaTitok123 legyen!</p>
+        
+         <p class="bekezdes">hostname RC</p>
+        <p class="bekezdes">enable password EnaTitok123</p>
+        <p class="bekezdes">line vty 0 4</p>
+        <p class="bekezdes">password VtyTitok123</p>
+        <p class="bekezdes">login</p>
+       <br><br>
+        <p class="bekezdes">hostname SC</p>
+        <p class="bekezdes">enable password EnaTitok123</p>
+        <p class="bekezdes">line vty 0 15</p>
+        <p class="bekezdes">password VtyTitok123</p>
+        <p class="bekezdes">login</p>
+<p>8. Az AdminPC és a Szerver számára a hálózatban a kiosztható 3. és 5. címet állítsa be (a
+    5. cím a szerveré legyen)! A teljes céges hálózatban a DNS szerver címe a Szerver címe legyen! (Amennyiben a VLSM címzés helyett a megadott címzést használja, úgy a céges weboldal earl.net DNS névfeloldása nem fog működni.)</p>
+    <img src="adminpc.png" alt="AdminPC" title="AdminPC">
+    <img src="server.png" alt="Szerver" title="Szerver">
+    
+        <p>9. Az RA forgalomirányítón állítson be PAT szolgáltatást, amely az ISP felé menő interfész IP-címére fordítja a teljes belső hálózatból az internet felé menő csomagok IP-címét!</p>
+        <p>10. Az RA forgalomirányítón állítson be statikus NAT szolgáltatást is, amellyel biztosítja, hogy a Szerver a cég hálózatán kívülről (pl. a Teszt szerverről) a 100.100.200.3 IP-címmel legyen elérhető!</p>
+        <br><br>
+        <p class="bekezdes">hostname RA</p>
+        <p class="bekezdes">interface FastEthernet0/0</p>
+        <p class="bekezdes">ip address 172.20.10.1 255.255.255.192</p>
+        <p class="bekezdes">ip nat inside</p>
+ <br><br>
+        <p class="bekezdes">interface FastEthernet0/1</p>
+        <p class="bekezdes">ip address 172.20.10.65 255.255.255.192</p>
+        <p class="bekezdes">ip nat inside</p>
+<br><br>
+        <p class="bekezdes">interface Serial0/0/0</p>
+        <p class="bekezdes">ip address 192.168.168.1 255.255.255.252</p>
+        <p class="bekezdes">ip nat inside</p>
+        <p class="bekezdes">clock rate 128000</p>
+<br><br>
+        <p class="bekezdes">interface Serial0/0/1</p>
+        <p class="bekezdes">ip address 192.168.168.5 255.255.255.252</p>
+        <p class="bekezdes">ip nat inside</p>
+        <p class="bekezdes">clock rate 128000</p>
+<br><br>
+        <p class="bekezdes">interface Serial0/1/0</p>
+        <p class="bekezdes">ip address 100.100.200.2 255.255.255.248</p>
+        <p class="bekezdes">ip nat outside</p>
+<br><br>
+        <p class="bekezdes">ip nat inside source list 1 interface Serial0/1/0 overload</p>
+        <p class="bekezdes">ip nat inside source static 172.20.10.165 100.100.200.3 </p>
+<br><br>
+        <p class="bekezdes">ip route 0.0.0.0 0.0.0.0 Serial0/1/0</p> 
+<br><br>
+        <p class="bekezdes">access-list 1 permit any</p>
+        
+        
+        <p>11. Az RA forgalomirányítón DHCP szerverszolgáltatást kell beállítania mindkét hálózatba! A DHCP szerver a Fa0/0 és a Fa0/1 interfészhez kapcsolódó hálózatba osszon a klienseknek IP-címet! A forgalomirányítón az IP konfigurációs beállításokat a következőképpen végezze el:</p>
+        <p>a. A rendelkezésre álló címtartományokból az első két kiosztható címet tiltsa le a DHCP-vel kiosztható címek közül!</p>
+   <p> b. A DNS szolgáltatásokat a hálózatban a Szerver biztosítja.</p>
+        <p class="bekezdes"> hostname RA</p>
+<br><br>
+        <p class="bekezdes">ip dhcp excluded-address 172.20.10.1 172.20.10.2</p>
+        <p class="bekezdes">ip dhcp excluded-address 172.20.10.65 172.20.10.66</p>
+<br><br>
+        <p class="bekezdes">ip dhcp pool LANA1</p>
+        <p class="bekezdes">network 172.20.10.0 255.255.255.192</p>
+        <p class="bekezdes">default-router 172.20.10.1</p>
+        <p class="bekezdes">dns-server 172.20.10.165</p>
+        <br><br>
+        <p class="bekezdes">ip dhcp pool LANA2</p>
+        <p class="bekezdes">network 172.20.10.64 255.255.255.192</p>
+        <p class="bekezdes">default-router 172.20.10.65</p>
+        <p class="bekezdes">dns-server 172.20.10.165</p>
+        <br><br>
+        <p>12. Állítsa be az A telephely számítógépei számára, hogy az IP-címüket automatikusan kapják a DHCP szervertől!</p>
+        <img src="pca11.png" alt="PCA11" title="PCA11">
+        <img src="pca12.png" alt="PCA12" title="PCA12"><br>
+        <img src="pca21.png" alt="PCA21" title="PCA21">
+        <img src="pca22.png" alt="PCA22" title="PCA22">
+        
+        <p>13. A B telephely számítógépeinek állítson be statikus IP-címet a rendelkezésre álló IP-címtartományból! (A DNS szerver címét is állítsa be!)</p>
+         <img src="pcb1.png" alt="PCB1" title="PCB1">
+        <img src="pcb2.png" alt="PCB2" title="PCB2"><br>
+        <p>14. A cégnél a RIP irányítóprotokoll 2-es verziójának használata mellett döntöttek. A forgalomirányítókon állítsa be a forgalomirányítást a következőképpen!</p>
+        <p>a. Az RA forgalomirányító az ISP felé menő hálózatát ne hirdesse!</p>
+<p>b. Az RA forgalomirányítón állítson be alapértelmezett útvonalat az ISP felé!
+    Biztosítsa, hogy az alapértelmezett útvonalat a többi forgalomirányító a RIP protokoll segítségével megtanulja!</p>
+        
+        <p class="bekezdes">hostname RA</p>
+        <p class="bekezdes">router rip</p>
+        <p class="bekezdes">version 2</p>
+        <p class="bekezdes">passive-interface Serial0/1/0</p>
+        <p class="bekezdes">passive-interface FastEthernet0/0</p>
+        <p class="bekezdes">passive-interface FastEthernet0/1</p>
+        <p class="bekezdes">network 172.20.0.0</p>
+        <p class="bekezdes">network 192.168.168.0</p>
+        <p class="bekezdes">default-information originate</p>
+        <br><br>
+        <p class="bekezdes">hostname RB</p>
+        <p class="bekezdes">router rip</p>
+ <p class="bekezdes">version 2</p>
+        <p class="bekezdes">passive-interface FastEthernet0/0</p>
+ <p class="bekezdes">network 172.20.0.0</p>
+ <p class="bekezdes">network 192.168.168.0</p>
+        <br><br>
+        <p class="bekezdes">hostname RC</p>
+        <p class="bekezdes">router rip</p>
+ <p class="bekezdes">version 2</p>
+        <p class="bekezdes">passive-interface FastEthernet0/0</p>
+ <p class="bekezdes">network 172.20.0.0</p>
+ <p class="bekezdes">network 192.168.168.0</p>
+     <br><br>   
+        
+        
+<p>15. Az irodában egy WRT300N forgalomirányítóval biztosítják a hálózati elérést. Az irodai forgalomirányító az internet interfészén keresztül csatlakozik az RC forgalomirányítóhoz.
+Csatlakoztassa a leírásnak és a topológiai ábrának megfelelően az Iroda forgalomirányítót, és az RC-hez csatlakozó interfészének IP-címét állítsa be statikusan!
+    Az IP-címek megadásakor az RC kapja az első és az Iroda forgalomirányító a második kiosztható címet!</p>
+      <img src="rc2.png" alt="RC forgalomirányító" title="RC forgalomirányító">
+         <img src="iroda1.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">  
+        
+<p>16. Az Iroda forgalomirányítónak állítsa be a belső hálózaton a 192.168.100.100 IP-címet!
+    Állítsa be a forgalomirányítót DHCP szervernek úgy, hogy az a 192.168.100.200 IP-címtől osszon címeket legfeljebb 10 kliens számára!</p>
+         <img src="iroda2.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító">  
+        <p>17. Állítsa be az IPC1 számára, hogy az IP-címét automatikusan kapja a DHCP szervertől!</p>
+         <img src="ipc1.png" alt="IPC1" title="IPC1"> 
+        <p>18. Az Iroda WRT300N forgalomirányítón állítsa be a vezeték nélküli hálózatot a következőképpen!</p>
+        <p>a. Az SSID Iroda legyen!</p>
+        <img src="iroda3.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító"> 
+        <p>b. A hitelesítés WPA2/PSK, a titkosítás AES segítségével történjen! A kulcs Iroda123 legyen!</p>
+        <img src="iroda4.png" alt="Iroda forgalomirányító" title="Iroda forgalomirányító"> 
+        <p>19. Csatlakoztassa a Laptop klienst a vezeték nélküli hálózathoz! Állítsa be, hogy az eszköz az IP-címét automatikusan kapja!</p>
+        <img src="laptop.png" alt="Laptop" title="Laptop">
+<p>20. Az RA, RB, RC és SC eszközön mentse el a konfigurációt, hogy azok az újraindításuk után is megőrizzék a beállításokat!</p>
+        <p class="bekezdes">copy running-config startup-config</p>
+    <p>A hálózat működését a következőképpen tesztelheti:</p>
+        <p>•Az internet elérését tesztelheti a belső hálózat kliens gépeiről, a webböngészőbe írt teszt.hu URL címmel, vagy a 100.100.100.100 IP-címmel.</p>
+        <img src="teszt1.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt2.png" alt="Internet tesztelése" title="Internet tesztelése">
+        <img src="teszt3.png" alt="Internet tesztelése" title="Internet tesztelése">
+        
+        <p>•A céges weboldal elérését a Teszt szerver webböngészőjében a earl.net (100.100.200.3) címmel tesztelheti.</p>
+<img src="teszt4.png" alt="Internet tesztelése" title="Internet tesztelése">     
+    
+         
+    </body>
+</html>

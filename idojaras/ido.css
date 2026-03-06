@@ -1,0 +1,87 @@
+
+
+body
+{
+	background-image: url(background.jpg);
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	line-height: 1.5em;
+	background-size:100% auto;
+}
+
+#keret
+{
+	position:absolute;
+	left:20%;
+	top:5%;
+	box-shadow: 10px -5px 20px 0px rgba(0,0,0,0.5);
+	padding: 2%;
+	width: 60%;
+	background-color: rgba(255,255,255,0.7) ;
+}
+h1,h2{
+	color: #243f84 ;
+	text-transform: uppercase;
+}
+.szurke{
+	font-size: small;
+	text-align: center;
+	color: #808183;
+	font-weight: bold;
+	text-decoration: none;
+}
+p
+{
+	text-align:justify;
+}
+
+table
+{
+	border:outset;
+	margin: 0 auto;
+	padding: 0px;
+	width: 80%;
+}
+td{
+	border-width: 3px;
+}
+hr
+{
+	background-color:#243f84;
+	height:2px;
+	width:100%;
+}
+
+img
+{
+	width:100%;
+}
+
+ul
+{
+	font-size:small ;
+}
+li{
+	list-style-image: url(nap.png);
+	margin-left: 10%;
+}
+dt{
+	color: #243f84 ;
+	text-decoration: underline;
+}
+input
+{
+	font-size:medium;
+	margin-top:2%;
+}
+.felkover{
+	font-weight: bold;
+}
+input:focus{
+	background-color: #808183 ;
+}
+#fel{
+	width: 5%;
+	float: right;
+}

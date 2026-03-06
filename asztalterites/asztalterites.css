@@ -1,0 +1,41 @@
+#fejlec{
+    background-image: url(hatter.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+   height: 200px;
+   background-position: center;
+    text-align: center;
+   padding-top: 50px;
+}
+body{
+    background-image: url(abrosz.png);
+  
+}
+.kulsokeret{
+    width: auto;
+    max-width: 800px;
+     margin: 0 auto;
+}
+.keret{
+    width: auto;
+    max-width: 800px;
+       display: inline-block;
+}
+
+.hasab{    
+     width: auto;
+    max-width: 350px;
+     margin: 10px;
+}
+
+.hasab img{
+     width: auto;
+    max-width: 350px;
+   
+}
+.bal{
+   float: left; 
+}
+.jobb{
+    float: right;
+}

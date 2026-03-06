@@ -1,0 +1,37 @@
+body{
+    max-width: 800px;
+    width: auto;
+    margin: 0 auto;
+}
+h1{
+    text-transform: uppercase;
+}
+.kepek{
+    float: right;
+    margin-left: 10px;
+    max-width: 200px;
+    width: auto;
+}
+p{
+    text-align: justify;
+}
+.keret{
+    max-width: 800px;
+    width: auto;
+    margin: 0 auto;
+    display: inline-block;
+}
+.hasab{
+    max-width: 350px;
+    width: auto;
+    margin: 15px;
+}
+.bal{
+    float: left;
+}
+.jobb{
+    float: right;
+}
+.felkover{
+    font-weight: bold;
+}

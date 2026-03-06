@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta name="viewport" content="width=device-width,initial-scale=1.0" charset="UTF-8">
+    <meta charset="utf-8">
+	<title>Weblapfeladatok</title>
+    <style>
+        .kistabla{
+            
+            margin: 0 auto 0 auto;
+        }
+        .kistabla td{
+            height: 86px;
+            background-color: rgba(0,0,0, .1);
+        }
+        .orakepek{
+            height:50px;
+            width:29;
+          opacity: 0.4;
+        }
+        .nagytablazat{
+            width:auto;
+            border: 1px solid red;
+            border-radius: 8px;
+            box-shadow: 4px 4px 4px white;
+            margin: 0 auto 0 auto;
+            
+        }
+        tr,td{
+            padding: 20px;
+        }
+        body{
+            background          : black url('sky.jpg') ;
+        background-repeat   : repeat               ;
+        background-position : 0 0                  ;
+           color: white;
+            
+        }
+        a{
+            background-color: rgba(255,255,255, .3);
+            color: black;
+            font-size: 24px;
+            text-decoration: none;
+           
+        }
+        a:hover{
+             background-color: rgba(255,0,0, .3);
+            color: white;
+        }
+        p{
+             text-align: center;
+        }
+        .kepek{
+            width: 200px;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        * {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+
+    </style>
+   <script>
+     function getTime() {
+c1 = new Image(); c1.src = "1c.gif";
+c2 = new Image(); c2.src = "2c.gif";
+c3 = new Image(); c3.src = "3c.gif";
+c4 = new Image(); c4.src = "4c.gif";
+c5 = new Image(); c5.src = "5c.gif";
+c6 = new Image(); c6.src = "6c.gif";
+c7 = new Image(); c7.src = "7c.gif";
+c8 = new Image(); c8.src = "8c.gif";
+c9 = new Image(); c9.src = "9c.gif";
+c0 = new Image(); c0.src = "0c.gif";
+Cc = new Image(); Cc.src = "Cc.gif";
+now = new Date();
+
+later = new Date("jun 25 2018 08:00:01");
+kulonbseg=later - now;
+if (kulonbseg>0) {
+days = (later - now) / 1000 / 60 / 60 / 24;
+daysRound = Math.floor(days);
+hours = (later - now) / 1000 / 60 / 60 - (24 * daysRound);
+hoursRound = Math.floor(hours);
+minutes = (later - now) / 1000 /60 - (24 * 60 * daysRound) - (60 * hoursRound);
+minutesRound = Math.floor(minutes);
+seconds = (later - now) / 1000 - (24 * 60 * 60 * daysRound) - (60 * 60 * hoursRound) - (60 * minutesRound);
+secondsRound = Math.round(seconds);
+
+if (secondsRound <= 9) {
+document.images.g.src = c0.src;
+document.images.h.src = eval("c"+secondsRound+".src");
+}
+else {
+document.images.g.src = eval("c"+Math.floor(secondsRound/10)+".src");
+document.images.h.src = eval("c"+(secondsRound%10)+".src");
+}
+if (minutesRound <= 9) {
+document.images.d.src = c0.src;
+document.images.e.src = eval("c"+minutesRound+".src");
+}
+else {
+document.images.d.src = eval("c"+Math.floor(minutesRound/10)+".src");
+document.images.e.src = eval("c"+(minutesRound%10)+".src");
+}
+if (hoursRound <= 9) {
+document.images.y.src = c0.src;
+document.images.z.src = eval("c"+hoursRound+".src");
+}
+else {
+document.images.y.src = eval("c"+Math.floor(hoursRound/10)+".src");
+document.images.z.src = eval("c"+(hoursRound%10)+".src");
+}
+
+
+if (daysRound <= 9) {
+document.images.nap1.src = c0.src;
+document.images.nap2.src = c0.src;
+document.images.nap3.src = eval("c"+daysRound+".src");
+}
+else { if (daysRound <= 99) {document.images.nap1.src = c0.src;
+document.images.nap2.src = eval("c"+Math.floor(daysRound/10)+".src");
+document.images.nap3.src = eval("c"+(daysRound%10)+".src");}
+else {
+document.images.nap1.src = eval("c"+Math.floor(daysRound/100)+".src");
+kul=daysRound%100;
+
+document.images.nap2.src = eval("c"+Math.floor(kul/10)+".src");
+document.images.nap3.src = eval("c"+(kul%10)+".src");
+}}
+
+
+newtime = window.setTimeout("getTime();", 1000);
+
+} else {
+document.images.y.src = c0.src;
+document.images.z.src = c0.src;
+document.images.d.src = c0.src;
+document.images.e.src = c0.src;
+document.images.g.src = c0.src;
+document.images.h.src = c0.src;
+
+}
+}
+       function kering() 
+    {
+      szelesseg = window.innerWidth                                 //  aktuális ablakszélessége
+      magassag  = window.innerHeight                                //  aktuális ablakmagasság
+     
+
+      document.body.style.backgroundPosition = bgX + 'px ' + bgY + 'px'
+
+      bgX=bgX+.25                                                   // háttér mozgatása jobbra
+      bgY=bgY-.125                                                  // háttér mozgatása felfele
+
+      setTimeout('kering()',15);                                    // a keringés sebessége itt állítható
+
+    }
+    </script>
+</head>
+<body id='lap'  onLoad=' a=b=0; bgX=bgY=0; kering();getTime(); '>
+    <p><a href="index.html">vissza a kezdőlapra</a></p>
+    <p><a href="https://drive.google.com/open?id=1gEVP0mDPtXlruypNPXp9t7s5LDAWgYDX" target="_blank">A feladatok letölthetők innen</a></p>
+    <h1>Informatika ismeretek weblapfeladatok</h1>
+    <div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 5</div>
+  <img src="rubikminta.png" style="width:100%">
+  <div class="text">Rubik kocka</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 5</div>
+  <img src="tgrafokminta.png" style="width:100%">
+  <div class="text">Teljes gráfok</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 5</div>
+  <img src="papirbrikettminta.png" style="width:100%">
+  <div class="text">papirbrikett</div>
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">4 / 5</div>
+  <img src="hevminta.png" style="width:100%">
+  <div class="text">Gödöllői hév</div>
+</div>
+        <div class="mySlides fade">
+  <div class="numbertext">5 / 5</div>
+  <img src="bubosbanka.png" style="width:100%">
+  <div class="text">bubosbanka</div>
+</div>
+        
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+     <span class="dot"></span> 
+     <span class="dot"></span> 
+</div>
+
+<script>
+var slideIndex = 0;
+showSlides();
+
+function showSlides() {
+    var i;
+    var slides = document.getElementsByClassName("mySlides");
+    var dots = document.getElementsByClassName("dot");
+    for (i = 0; i < slides.length; i++) {
+       slides[i].style.display = "none";  
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1}    
+    for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+    slides[slideIndex-1].style.display = "block";  
+    dots[slideIndex-1].className += " active";
+    setTimeout(showSlides, 2000); // Change image every 2 seconds
+}
+</script>
+
+     <h1>Szóbeli érettségi időpontjáig a hátralevő idő (nap:óra:perc:másodperc)</h1>
+
+<table class="kistabla"><tr><td>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap1>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap2>
+<img class="orakepek" src="0c.gif" alt="kép" id=nap3>
+<img class="orakepek" src="cc.gif" alt="kép" id=nap>
+<img class="orakepek" src="0c.gif" alt="kép" id=y>
+<img class="orakepek" src="0c.gif" alt="kép" id=z>
+<img class="orakepek" src="cc.gif" alt="kép" id=cz>
+<img class="orakepek" src="0c.gif" alt="kép" id=d>
+<img class="orakepek" src="0c.gif" alt="kép" id=e>
+<img class="orakepek" src="cc.gif" alt="kép" id=f>
+<img class="orakepek" src="0c.gif" alt="kép" id=g>
+<img class="orakepek" src="0c.gif" alt="kép" id=h>
+</td>
+</tr></table>
+    <h1>Informatikai ismeretek Érettségi mintafeladatok</h1>
+    <table  class="nagytablazat">
+    <tr><th>Középszintű feladatok</th><th>Emeltszintű feladatok</th></tr>
+        <tr>
+        <td><a href="mohacs/mohacs.html" target="_blank">Mohácsi busójárás<br><img class="kepek" src="mohacs/mohacsminta.png" alt="Mohácsi busójárás feladat" title="Mohácsi busójárás feladat"><br></a>
+            
+            <br><a href="mohacs/mohacs.zip">Mohácsi busójárás forrás és megoldás letöltése</a>
+            </td>
+          <td><a href="hev/hevfeladat.html" target="_blank">Gödöllői HÉV feladat<br><img class="kepek" src="hev/minta.png" alt="Gödöllői HÉV feladat" title="Gödöllői HÉV feladat"><br></a>
+            <a href="hev/hev.html" target="_blank">Gödöllői HÉV feladat megoldása</a>
+            <br><a href="megoldasok/hev.zip">Gödöllői HÉV forrás és megoldás letöltése</a>
+            </td>
+        </tr>
+        <tr> 
+            
+            
+            <td><a href="rubik/rubikfeladat.html" target="_blank">Rubik-kocka feladat<br><img class="kepek" src="rubik/minta.png" alt="Rubik-kocka feladat" title="Rubik-kocka feladat"><br></a>
+            <a href="rubik/rubik.html" target="_blank">Rubik-kocka feladat megoldása</a>
+            <br><a href="megoldasok/rubikfeladat.zip">Rubik forrás és megoldás letöltése</a>
+            </td>
+            <td><a href="tgrafok/tgrafokfeladat.html" target="_blank">Teljes gráfok feladat<br><img class="kepek" src="tgrafok/tgafokminta.png" alt="Teljes gráfok feladat" title="Teljes gráfok feladat"><br></a>
+            <a href="tgrafok/tgrafok.html" target="_blank">Teljes gráfok feladat megoldása</a>
+            <br><a href="megoldasok/teljesgrafokfeladat.zip">Teljes gráfok forrás és megoldás letöltése</a>
+            </td></tr>
+        <tr><td><a href="papirbrikett/papirbrikettfeladat.html" target="_blank">Papírbrikett feladat<br><img class="kepek" src="papirbrikett/minta.png" alt="Papírbrikett feladat" title="Papírbrikett feladat"><br></a>
+            <a href="papirbrikett/papirbrikett.html" target="_blank">Papírbrikett feladat megoldása</a>
+            <br><a href="megoldasok/papirbrikett.zip">Papírbrikett forrás és megoldás letöltése</a>
+            </td>
+            
+          <td></td></tr>
+        
+    </table>
+    <h1>Informatikai rendszerüzemeltető Weboldal kódolása feladat</h1>
+    <table  class="nagytablazat">
+   
+        <tr><td><a href="balatongyorok/balatongyorok.html" target="_blank">Balatongyörök kilátói feladat<br><img class="kepek" src="balatongyorok/minta.png" alt="Balatongyörök kilátói feladat" title="Balatongyörök kilátói feladat"></a><br>
+            <a href="balatongyorok/54_481_06_mintafeladat.pdf" target="_blank">Balatongyörök kilátói mintafeladat letöltése</a>
+            <br><a href="megoldasok/balatongyorok.zip">Balatongyörök forrás és megoldás letöltése</a>
+            </td>
+           <td><a href="pitagorasz/pita.html" target="_blank"><img class="kepek" src="pitagorasz/minta.jpg" alt="A Pitagorasz-tétel és bizonyítása feladat" title="A Pitagorasz-tétel és bizonyítása feladat"></a>
+        <br><a href="pitagorasz/pitagorasz.zip">Pitagorasz feladat letöltése</a>
+        </td></tr>
+        <tr>
+            <td><a href="hortobagy/hortobagy.html" target="_blank">Hortobágy nevezetességei feladat<br><img class="kepek" src="hortobagy/minta.png" alt="Hortobágy nevezetességei feladat" title="Hortobágy nevezetességei feladat"></a><br>
+            <a href="megoldasok/hortobagy.zip">Hortobágy forrás és megoldás letöltése</a>
+            </td>
+        <td><a href="ubuntu/ubuntuphone.html" target="_blank">Ubuntu telefon feladat<br><img class="kepek" src="ubuntu/minta.png" alt="Ubuntu telefon feladat" title="Ubuntu telefon feladat"></a><br>
+            <a href="megoldasok/ubuntu.zip">Ubuntu forrás és megoldás letöltése</a></td>
+        </tr>
+        <tr>
+        <td><a href="paprika/paprika.html" target="_blank">Paprika feladat<br><img class="kepek" src="paprika/minta.png" alt="Paprika feladat" title="Paprika feladat"></a><br>
+            <a href="megoldasok/paprika.zip">Paprika forrás és megoldás letöltése</a></td>
+        <td><a href="kerekparoskresz/kerekparalkatresz.html" target="_blank">Kerékpáros KRESZ feladat<br><img class="kepek" src="kerekparoskresz/minta2.png" alt="Kerékpáros KRESZ feladat" title="Kerékpáros KRESZ feladat"></a><br>
+            <a href="megoldasok/kerekparoskresz.zip">Kerékpáros KRESZ forrás és megoldás letöltése</a></td>
+        </tr>
+    </table>
+     <h1>Programozás órán készített weblapfeladatok</h1>
+<table class="nagytablazat">
+    <caption>Programozás órán készített weblapfeladatok</caption>
+    <tr><td><a href="orarend/orarend.html" target="_blank"><img class="kepek" src="orarend/minta.png" alt="Órarend feladat" title="Órarend feladat"></a>
+         <br><a href="megoldasok/orarend.zip">Órarend letöltése</a>
+        </td>
+        <td><a href="szgneme/nem.html" target="_blank"><img class="kepek" src="szgneme/minta.png" alt="Számítógép neme feladat" title="Számítógép neme feladat"></a>
+         <br><a href="megoldasok/szgneme.zip">Számítógép neme letöltése</a>
+        </td>
+        <td><a href="depeche/depeche.html" target="_blank"><img class="kepek" src="depeche/minta.png" alt="Depeche Mode feladat" title="Depeche Mode feladat"></a>
+         <br><a href="megoldasok/depeche.zip">Depeche Mode letöltése</a>
+        </td>
+        
+    </tr>
+   <tr><td><a href="borzsony/borzsony.html" target="_blank"><img class="kepek" src="borzsony/minta.png" alt="Börzsöny feladat" title="Börzsöny feladat"></a>
+       <br><a href="megoldasok/borzsony.zip">Börzsöny feladat letöltése</a>
+       </td>
+        <td><a href="matra/matra.html" target="_blank"><img class="kepek" src="matra/minta.png" alt="Mátra feladat" title="Mátra feladat"></a>
+       <br><a href="megoldasok/matra.zip">Mátra feladat letöltése</a>
+       </td>
+        <td><a href="homoktovis/homoktovis.html" target="_blank"><img class="kepek" src="homoktovis/minta.png" alt=" Homoktövis feladat" title="Homoktövis feladat"></a>
+       <br><a href="megoldasok/homoktovis.zip">Homoktövis feladat letöltése</a>
+       </td>
+        
+    </tr>
+     <tr><td><a href="sikeres/sikeres.html" target="_blank"><img class="kepek" src="sikeres/minta.png" alt="Sikertelen vagy sikeres feladat" title="Sikertelen vagy sikeres feladat"></a>
+         <br><a href="megoldasok/sikeres.zip">Sikertelen vagy sikeres letöltése</a>
+         </td>
+        <td><a href="pecsito/pecsi-to.html" target="_blank"><img class="kepek" src="pecsito/minta.png" alt="Pécsi-tó feladat" title="Pécsi-tó feladat"></a>
+         <br><a href="megoldasok/pecsito.zip">Pécsi tó feladat letöltése</a>
+         </td>
+        <td><a href="parizs/parizss.html" target="_blank"><img class="kepek" src="parizs/minta.png" alt=" Párizsi látnivalók feladat" title="Párizsi látnivalók feladat"></a>
+         <br><a href="megoldasok/parizs.zip">Párizs feladat letöltése</a>
+         </td>
+        
+    </tr>
+     <tr><td><a href="tippelos/tippeles.html" target="_blank"><img class="kepek" src="tippelos/minta.png" alt="Számkitaláló játék feladat" title="Számkitaláló játék feladat"></a>
+         <br><a href="megoldasok/tippelos.zip">Számkitaláló játék letöltése</a>
+         </td>
+        <td><a href="meeting/workmeetinghu.html" target="_blank"><img class="kepek" src="meeting/minta.png" alt="Work meeting feladat" title="Work meeting feladat"></a>
+         <br><a href="megoldasok/meeting.zip">Workmeeting feladat letöltése</a>
+         </td>
+        <td><a href="sipalya/sipalya.html" target="_blank"><img class="kepek" src="sipalya/minta.png" alt="White Valley sípálya feladat" title="White Valley sípálya feladat"></a>
+         <br><a href="megoldasok/sipalya.zip">Sípálya feladat letöltése</a>
+         </td>
+        
+    </tr>
+     <tr><td><a href="dinok/dinok.html" target="_blank"><img class="kepek" src="dinok/minta.png" alt="Képválasztás listából feladat" title="Képválasztás listából feladat"></a>
+         <br><a href="megoldasok/dinok.zip">Dínók feladat letöltése</a>
+         </td>
+        <td><a href="nap/nap.html" target="_blank"><img class="kepek" src="nap/minta.png" alt="A föld keringésének bemutatása feladat" title="A föld keringésének bemutatása feladat"></a>
+         <br><a href="megoldasok/nap.zip">Nap-föld feladat letöltése</a>
+         </td>
+        <td><a href="neptunusz/bolygo2.html" target="_blank"><img class="kepek" src="neptunusz/minta.png" alt="Neptunusz bemutatása feladat" title="Neptunusz bemutatása feladat"></a>
+         <br><a href="megoldasok/neptunusz.zip">Neptunusz feladat letöltése</a>
+         </td>
+        
+    </tr>
+     <tr><td><a href="javascript/primszamok.html" target="_blank"><img class="kepek" src="javascript/primszamok.png" alt="Prímszámok kiíratása feladat" title="Prímszámok kiíratása feladat"></a>
+         <br><a href="megoldasok/primszamok.zip">Prímszámok feladat letöltése</a>
+         </td>
+        <td><a href="javascript/2hatvanyai.html" target="_blank"><img class="kepek" src="javascript/hatvany.png" alt="2 hatványai feladat" title="2 hatványai feladat"></a>
+         <br><a href="megoldasok/2hatvanyai.zip">2 hatványai feladat letöltése</a>
+         </td>
+        <td><a href="javascript/szorzotabla.html" target="_blank"><img class="kepek" src="javascript/szorzotabla.png" alt="Szorzótábla bemutatása feladat" title="Szorzótábla bemutatása feladat"></a>
+         <br><a href="megoldasok/szorzotabla.zip">Szorzótábla feladat letöltése</a>
+         </td>
+        
+    </tr>
+    <tr><td><a href="pitagorasz/pita.html" target="_blank"><img class="kepek" src="pitagorasz/minta.jpg" alt="A Pitagorasz-tétel és bizonyítása feladat" title="A Pitagorasz-tétel és bizonyítása feladat"></a>
+        <br><a href="pitagorasz/pitagorasz.zip">Pitagorasz feladat letöltése</a>
+        </td>
+        <td><a href="javascript/digiora.html" target="_blank"><img class="kepek" src="javascript/digiora.png" alt="Digitális óra feladat" title="Digitális óra bemutatása feladat"></a>
+         <br><a href="megoldasok/digiora.zip">Digitális óra feladat letöltése</a></td>
+        <td><a href="medvek/barnamedve.html" target="_blank"><img class="kepek" src="medvek/medvek.png" alt="Barna medve feladat" title="Barna medve feladat"></a>
+        <br><a href="megoldasok/medvek.zip">Medvék feladat letöltése</a>
+        </td></tr>
+    </table>
+</body>
+</html>
